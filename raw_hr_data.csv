@@ -1,0 +1,1046 @@
+employee_id,first_name,last_name,email,gender,date_of_birth,hire_date,termination_date,department,job_title,employment_status,location,salary_usd,performance_rating,engagement_score,training_hours,last_review_date,phone
+E1362,Ananya,Chen,ananya.chen362@acmecorp.com,Female,1970-05-04,2014-04-29,,Engineering,Tech Lead,Active,Mumbai,115900.0,5.0,62.6,32.0,2024-12-10,+91-9603143585
+E1803,  OLIVIA ,silva  ,olivia.silva803@acmecorp.com,F,1986-09-17,01-05-2014,,Marketing,Marketing Analyst,active,Bengaluru,63k,4.0,61.3,57.0,"July 16, 2024",+91-9206458993
+E1266,Sophia,Tanaka,sophia.tanaka266@acmecorp.com,Male,09-30-2001,25 Dec 2023,,Engineering,QA Engineer,Active,Hyderabad,78900.0,3.0,66.5,63.0,16 Aug 2024,+91-9338682162
+E1822,Arjun,Patel,,,1982-11-21,2014-03-14,,Engineering,Software Engineer,Active,London,113900.0,4.0,66.4,36.0,2024-01-21,+91-9474486453
+E1570,Fatima,Wilson,fatima.wilson570@acmecorp.com,FEMALE,08/10/1997,13/10/2021,,Engineering,Tech Lead,Active,Singapore,117400.0,3.0,55.8,28.0,2024-08-14,+91-9927373087
+E1571,Aarav,Reddy,aarav.reddy571@acmecorp.com,Female,26/09/2000,2022-01-03,,Operations,Logistics Coordinator,Active,London,52800.0,3.0,82.4,-,16/02/2025,+91-9361311395
+E1507,  EMMA ,Menon,emma.menon507@acmecorp.com,Non-binary,06-09-1977,09/10/2020,,Operations,Operations Manager,Active,London,57100.0,1.0,65.1,28.0,29 Oct 2024,+91-9362470920
+E1255,Olivia,Reddy,olivia.reddy255@acmecorp.com,FEMALE,1995-11-05,2021-11-15,,Operations,Logistics Coordinator,Active,New York,"59,300 USD",2.0,79.9,19.0,02/02/2025,+91-9564844354
+E1522,  ANANYA ,Wang,ananya.wang522@acmecorp.com,Male,1982-06-21,2019-10-28,,Eng,Software Engineer,Active,London,95500.0,0,91.5,8.0,22/08/2024,+91-9120487709
+E1940,Ava,chen  ,ava.chen940@acmecorp.com,MALE,1978-06-29,2014-07-02,,Engineering,QA Engineer,Active,London,"$87,400",4.0,55.0,23.0,23/05/2024,+91-9751703812
+E1645,Fatima,Iyer,fatima.iyer645@acmecorp.com,Female,1983-10-04,2020-06-10,,Operations,Operations Associate,Active,Hyderabad,USD 52700,5.0,63.3,42.0,2024-04-11,+91-9996234222
+E1815,Omar,Wilson,omar.wilson815@acmecorp.com,Female,1981-03-26,2012-02-05,22/05/2016,Customer Support,Support Agent,terminated,Singapore,30k,3.0,91.7,31.0,11 Nov 2024,+91-9647107204
+E1987,  WEI ,Nair,wei.nair987@acmecorp.com,FEMALE,15/04/1969,2013-06-09,,Human Resources,HRBP,Active,Hyderabad,"56,900 USD",5.0,87.3,11.0,2024-11-28,+91-9960971819
+E1772,Yuki,Johnson,yuki.johnson772@acmecorp.com,Male,10 Mar 1968,"August 13, 2013",,marketing,Marketing Analyst,Active,New York,49900.0,2.0,77.7,60.0,2025-04-19,N/A
+E1614,Ananya,Davis,ananya.davis614@acmecorp.com,Female,09/05/1971,07 Oct 2020,,Engineering,Software Engineer,Active,Singapore,96000.0,5.0,52.3,1.0,02-21-2024,
+E1931,Emma,Martinez,emma.martinez931@acmecorp.com,Male,1985-09-20,2023-05-15,2025-06-30,Engineering,QA Engineer,Terminated,Hyderabad,107100.0,3.0,69.1,45.0,05 Dec 2024,+91-9155421484
+E1759,  YUKI ,Khan,yuki.khan759@acmecorp.com,Male,29/05/1998,2019-12-05,,Sales,Account Manager,Active,Hyderabad,51300.0,3.0,83.6,8.0,2024-04-16,
+E1702,Priya,Taylor,priya.taylor702@acmecorp.com,F,1982-04-17,"November 05, 2022",,Engineering,Software Engineer,Active,Bengaluru,117200.0,3.0,67.3,77.0,2024-10-14,+91-9627986282
+E1569,Diego,rao  ,diego.rao569@acmecorp.com,Female,1986-06-01,2020-10-29,,Sales,Sales Manager,On Leave,Singapore,64000.0,4.0,83.5,27.0,2025-03-17,+91-9661072352
+E1155,Ethan,Gupta,ethan.gupta155@acmecorp.com,Male,11/04/1976,08/08/2023,,Finance,Financial Analyst,Active,Singapore,78900.0,4.0,96.3,47.0,2024-02-18,+91-9532436132
+E1745,Priya,Rao,priya.rao745@acmecorp.com,male,04-30-1975,2012-04-24,2015-04-14,Sales,Account Manager,terminated,London,66300.0,-,71.6,7.0,05/11/2024,+91-9307566043
+E1197,  OMAR ,Sharma,omar.sharma197acmecorp.com,f,1976-10-15,2018-05-27,,Customer Support,Customer Success Manager,Active,Mumbai,32800.0,3.0,,33.0,2025-01-03,+91-9407370429
+E1189,Liam,Menon,liam.menon189@acmecorp.com,Male,1994-06-16,2020-08-26,,Engineering,QA Engineer,Active,Mumbai,83100.0,3.0,77.5,4.0,2024-09-11,+91-9709817923
+E1913,Lucas,kim  ,lucas.kim913@acmecorp.com,Female,1984-02-22,04/02/2018,,customer support,Support Agent,Active,Singapore,"61,800 USD",1.0,76.2,13.0,n/a,+91-9300558502
+E1304,Ethan,Nair,ethan.nair304@acmecorp.com,Female,"September 28, 1989",2017-01-28,05-10-2022,Operations,Logistics Coordinator,terminated,Mumbai,47000.0,,56.3,73.0,"March 02, 2024",+91-9480565866
+E1880,Vikram,Tanaka,vikram.tanaka880@acmecorp.com,Male,03-24-1997,03/05/2022,2024-12-31,Sales,Sales Executive,active,New York,88600.0,3.0,89.0,25.0,2024-08-05,+91-9809177826
+E1646,Layla,Wang,layla.wang646@acmecorp.com,Female,1980-06-09,06-03-2018,,Human Resources,HR Manager,ACTIVE,New York,"77,600 USD",3.0,76.7,44.0,2024-01-28,+91-9460079348
+E1766,Liam,Rao,liam.rao766@acmecorp.com,Male,18/03/1975,2017-03-30,,Engineering,Senior Engineer,Active,mumbai,98k,2.0,73.0,28.0,2024-08-02,+91-9968194207
+E1004,Fatima,Silva,fatima.silva4@acmecorp.com,m,"October 07, 1972",2016-09-05,,engineering,Tech Lead,Active,Singapore,111900.0,5.0,74.2,60.0,16/02/2025,+91-9483464653
+E1596,Priya,menon  ,PRIYA.MENON596@ACMECORP.COM,F,1977-10-28,13/09/2014,19/08/2018,Fin,Financial Analyst,Terminated,?,65600.0,,47.9,Unknown,?,-
+E1247,Noah,khan  ,noah.khan247@acmecorp.com,Female,03 Jul 1992,2014-09-20,06-05-2018,sales,Sales Executive,Terminated,London,"$73,300",3.0,88.8,38.0,24 Dec 2024,+91-9810692607
+E1506,Layla,Singh,layla.singh506@acmecorp.com,Female,06/12/1963,2013-02-24,,Engineering,Senior Engineer,Active,NA,99100.0,5.0,93.1,48.0,05-20-2024,+91-9750639424
+E1741,Ethan,Patel,ethan.patel741@acmecorp.com,Female,26 Feb 1992,2019-02-15,,Engineering,Software Engineer,Active,New York,92000.0,4.0,77.6,42.0,05-17-2024,+91-9416984109
+E1199,Aarav,Patel,aarav.patel199@acmecorp.com,Female,1981-02-25,2022-01-15,,Engineering,Software Engineer,Active,Hyderabad,97200.0,4.0,75.6,12.0,2024-12-05,+91-9724071722
+E1051,Hiro,Rao,hiro.rao51@acmecorp.com,Male,28 Apr 1979,2018-08-15,,Human Resources,Recruiter,active,New York,68100.0,3.0,69.9,62.0,29 Mar 2024,+91-9248389390
+E1180,  MIA ,Kim,mia.kim180@acmecorp.com,F,07 Dec 1988,2018-05-16,,Support,Customer Success Manager,Active,Singapore,35300.0,,66.6,0.0,2024-10-17,+91-9752392558
+E1227,Kavya,Garcia,kavya.garcia227@acmecorp.com,F,1991-10-12,13/06/2016,2016-09-28,Marketing,Brand Manager,TERMINATED,Mumbai,67900.0,3.0,60.6,68.0,2024-01-02,+91-9532684253
+E1671,Yuki,Tanaka,yuki.tanaka671@acmecorp.com,MALE,10 Aug 1984,2016-11-21,,marketing,Brand Manager,Actv,Hyderabad,92400.0,4.0,77.6,,09/06/2024,+91-9906443482
+E1065,James,Patel,james.patel65@acmecorp.com,M,14/02/1990,08-07-2024,,Marketing,Content Strategist,ACTIVE,Unknown,77600.0,3.0,80.7,77.0,2024-02-27,+91-9903504599
+E1893,Emma,sharma  ,emma.sharma893@acmecorp.com,Female,"January 17, 1988",11 May 2022,,Engineering,Tech Lead,Active,Bengaluru,USD 98400,1.0,85.2,37.0,2025-03-31,+91-9249246521
+E1190,Lucas,Martinez,lucas.martinez190@acmecorp.com,Female,1991-06-04,2012-09-02,,Customer Support,Support Lead,Active,mumbai,43600.0,4.0,48.4,72.0,2025-03-01,+91-9275899725
+E1058,  NEHA ,Iyer,neha.iyer58@acmecorp.com,Female,05 May 1989,10-15-2022,,engineering,Senior Engineer,Active,London,"$89,600",3.0,60.2,21.0,2024-12-26,+91-9138099526
+E1073,Ava,Taylor,ava.taylor73@acmecorp.com,Female,1972-03-13,"January 22, 2019",,Eng,Senior Engineer,Active,Singapore,75100.0,3.0,76.0,1.0,23/04/2024,+91-9888658527
+E1147,Diego,Smith,diego.smith147@acmecorp.com,Male,"September 04, 1979",26/02/2014,,Sales Dept,Sales Manager,Active,London,72500.0,4.0,78.7,74.0,24/04/2025,+91-9728085634
+E1128,Vikram,Iyer,vikram.iyer128@acmecorp.com,m,2000-05-06,"January 26, 2024",2024-12-31,Engineering,Software Engineer,Active,bengaluru,USD 78200,1.0,57.9,32.0,2024-10-02,+91-9269323603
+E1057,Carlos,Gupta,carlos.gupta57@acmecorp.com,Female,1972-07-12,30 May 2016,,Marketing,Brand Manager,Active,Singapore,80400.0,4.0,70.9,28.0,2025-05-28,?
+E1270,Layla,Rao,layla.rao270@acmecorp.com,Female,1984-10-11,03-17-2014,12/05/2020,Human Resources,Recruiter,Terminated,Bengaluru,61000.0,3.0,72.4,,2025-04-22,+91-9260986014
+E1121,Sophia,Reddy,sophia.reddy121@acmecorp.com,Male,05 Oct 1972,2019-01-30,,Finance,Finance Manager,Active,New York,70000.0,3.0,,31.0,2025-02-06,+91-9276339297
+E1288,Aarav,Wilson,aarav.wilson288@acmecorp.com,Male,1975-04-23,12-24-2018,,Sales,Sales Manager,On Leave,Bengaluru,63800.0,Needs Improvement,81.0,79.0,2025-02-15,+91-9840973874
+E1336,Lucas,Kumar,lucas.kumar336@acmecorp.com,Female,1970-07-23,2015-07-19,,Engineering,Senior Engineer,Active,London,89400.0,3.0,n/a,76.0,05 May 2024,+91-9570768410
+E1619,Sneha,Reddy,sneha.reddy619@acmecorp.com,Male,1980-05-21,06-01-2024,,Human Resources,HRBP,Active,Mumbai,"$51,800",3.0,,25.0,2024-12-15,+91-9184919662
+E1726,Priya,Lopez,priya.lopez726@acmecorp.com,n/a,1973-09-19,2013-11-14,,ENGINEERING,Software Engineer,Active,London,92900.0,3.0,74.1,44.0,2024-03-15,+91-9487719277
+E1119,Layla,wilson  ,layla.wilson119@acmecorp.com,Male,"April 19, 1981",28/09/2022,,Marketing,Brand Manager,Active,Mumbai,69000.0,2.0,74.5,74.0,2024-06-20,+91-9192334214
+E1145,Sneha,Tanaka,sneha.tanaka145@acmecorp.com,Female,1989-12-15,2016-05-05,,Engineering,Senior Engineer,Active,Bengaluru,118200.0,3.0,100.0,77.0,2024-06-20,+91-9863438822
+E1385,  MEI ,Reddy,mei.reddy385@acmecorp.com,Non-binary,04-07-2002,2023-08-05,,Support,Customer Success Manager,Active,New York,30400.0,3.0,73.6,9.0,2025-02-11,+91-9626814150
+E1061,Yuki,Garcia,yuki.garcia61@acmecorp.com,Female,11/07/1976,08 Nov 2018,,Sales,Account Manager,Active,New York,35400.0,3.0,75.2,52.0,"July 25, 2024",+91-9164947296
+E1796,Kavya,Chen,kavya.chen796@acmecorp.com,Female,1981-11-25,2018-09-17,,Human Resources ,HRBP,Active,Bengaluru,65700.0,Meets Expectations,67.6,58.0,05/05/2024,+91-9942317782
+E1411,Omar,Iyer,omar.iyer411@acmecorp.com,MALE,10-03-1988,2019-03-25,,Finance,Accountant,Active,New York,64700.0,3.0,76.2,17.0,14/04/2025,+91-9209786378
+E1813,Sneha,Lopez,sneha.lopez813@acmecorp.com,Male,08 Oct 1979,2024-12-25,,Marketing,Brand Manager,Active,bengaluru,"75,600 USD",3.0,68.4,12.0,2025-02-12,+91-9359185051
+E1968,Fatima,Patel,fatima.patel968@acmecorp.com,Male,1992-05-20,02-06-2023,,marketing,Brand Manager,Active,Bengaluru,64800.0,2.0,91.1,5.0,2025-02-19,+91-9264761191
+E1321,Arjun,Silva,arjun.silva321@acmecorp.com,female,09/10/1978,24 Jul 2019,,Sales,Sales Executive,Active,Hyderabad,71200.0,Meets Expectations,86.4,19.0,08/05/2025,+91-9993239169
+E1782,James,Garcia,james.garcia782@acmecorp.com,F,1976-02-28,30/08/2020,,Sales,Sales Manager,Active,Mumbai,52400.0,2.0,-,31.0,"June 11, 2025",+91-9703877159
+E1636,Liam,Singh,liam.singh636@acmecorp.com,Male,1977-04-26,2019-02-06,03/05/2021,Finance,Financial Analyst,Terminated,New York,83300.0,,64.5,23.0,28 Dec 2024,+91-9842235700
+E1524,Hiro,Kim,hiro.kim524@acmecorp.com,Male,09/01/1994,2020-07-09,,Engineering,Software Engineer,Active,Hyderabad,81600.0,3.0,84.0,46.0,2024-10-14,+91-9193704557
+E1651,Sneha,Davis,sneha.davis651@acmecorp.com,FEMALE,1976-04-23,2012-08-04,,Customer Support,Customer Success Manager,Active,Bengaluru,52300.0,4.0,86.1,7.0,"November 28, 2024",+91-9505976765
+E1649,Yuki,reddy  ,yuki.reddy649@acmecorp.com,Male,1987-01-13,29/10/2016,,human resources,Recruiter,Active,New York,64400.0,5.0,100.0,3.0,"May 22, 2024",+91-9487461750
+E1851,Sophia,Sharma,sophia.sharma851@acmecorp.com,Male,1974-01-20,2012-02-23,,Engg.,Senior Engineer,Active,bengaluru,99800.0,5.0,45.5,17.0,2025-04-28,+91-9710300794
+E1354,Omar,Garcia,omar.garcia354@acmecorp.com,Female,25/10/1978,2017-01-18,,sales,Sales Executive,Active,New York,72100.0,3.0,81.5,32.0,2024-03-24,+91-9155217508
+E1488,Kavya,Lopez,kavya.lopez488@acmecorp.com,FEMALE,1990-10-26,2018-10-30,,marketing,Content Strategist,Active,Bengaluru,54800.0,3.0,89.4,79.0,17/06/2025,+91-9801524785
+E1810,Layla,Wang,layla.wang810@acmecorp.com,Male,02 Nov 1992,2015-08-11,,Human Resources,HR Manager,active,Hyderabad,66600.0,4.0,56.4,56.0,2025-04-02,+91-9908655178
+E1825,Kavya,Garcia,,Female,"May 09, 1997",2020-11-19,,Human Resources,HRBP,Active,Bengaluru,66100.0,3.0,85.8,40.0,2025-02-26,+91-9482188216
+E1446,Liam,Garcia,liam.garcia446@acmecorp.com,Male,1984-04-07,2012-09-27,,Customer Support,Customer Success Manager,Active,Hyderabad,48300.0,Meets Expectations,50.6,56.0,16 Apr 2025,+91-9196167633
+E1880,VIKRAM,Tanaka,VIKRAM.TANAKA880@ACMECORP.COM,Male,03-24-1997,03/05/2022,2024-12-31,Sales,Sales Executive,active,New York,88600.0,3.0,89.0,25.0,2024-08-05,+91-9809177826
+E1600,Neha,Johnson,neha.johnson600@acmecorp.com,Female,20/01/1984,08/10/2017,,Sales,Sales Manager,Active,New York,51800.0,3.0,46.2,26.0,01-13-2025,+91-9963812284
+E1193,Wei,Wilson,wei.wilson193@acmecorp.com,Female,1993-11-12,2023-07-09,,Operations,Operations Associate,Active,mumbai,54000.0,4.0,77.0,30.0,,+91-9511006416
+E1977,Ananya,Davis,ananya.davis977acmecorp.com,MALE,"May 01, 1993",2015-03-07,2020-08-06,Sales,Sales Manager,Terminated,Singapore,73500.0,3.0,65.9,66.0,08/06/2025,+91-9131784491
+E1537,Carlos,Garcia,carlos.garcia537acmecorp.com,Male,"May 10, 1991",2020-04-14,,Engineering,Senior Engineer,Active,Mumbai,,5.0,58.9,62.0,2024-08-22,+91-9647884288
+E1243,  ROHAN ,Patel,rohan.patel243@acmecorp.com,Male,07-05-1974,2017-07-26,,sales,Sales Executive,Active,Hyderabad,40700.0,5.0,81.2,,2025-03-09,+91-9440563950
+E1099,Priya,singh  ,priya.singh99@acmecorp.com,Female,12/07/1972,"September 17, 2018",,Customer Support,Support Agent,active,Bengaluru,46700.0,3.0,73.2,16.0,13/08/2024,Unknown
+E1856,Arjun,Wang,arjun.wang856@acmecorp.com,FEMALE,11-18-1990,2013-09-12,,Finance,Financial Analyst,Active,New York,68300.0,3.0,70.0,14.0,"April 30, 2025",+91-9931582129
+E1487,Hiro,Chen,hiro.chen487@acmecorp.com,Male,10-19-1991,27 Jan 2021,,Engineering,Software Engineer,Active,Hyderabad,79500.0,5.0,65.8,14.0,"January 10, 2024",+91-9208860192
+E1070,Ananya,Davis,ananya.davis70@acmecorp.com,Male,1980-12-09,07 Mar 2024,,Engineering,Software Engineer,Active,Hyderabad,104500.0,4.0,59.6,26.0,22/06/2024,+91-9748067518
+E1702,Priya,Taylor,priya.taylor702@acmecorp.com,F,1982-04-17,"November 05, 2022",,Engineering,Software Engineer,Active,Bengaluru,117200.0,3.0,67.3,77.0,2024-10-14,+91-9627986282
+E1763,James,Taylor,james.taylor763@acmecorp.com,Non-binary,13/07/1965,23/02/2013,,Engg.,Software Engineer,Active,New York,81400.0,5.0,79.2,22.0,10/06/2025,+91-9462674283
+E1654,Mei,Taylor,mei.taylor654@acmecorp.com,Male,01/02/1974,"December 11, 2016",07-29-2020,Operations,Logistics Coordinator,Terminated,London,63100.0,Outstanding,54.8,58.0,07 Sep 2024,+91-9917064460
+E1946,Kavya,Tanaka,KAVYA.TANAKA946@ACMECORP.COM,Male,1995-05-21,07/07/2024,,finance,Financial Analyst,Active,Singapore,"$75,800",5.0,49.7,34.0,2024-12-03,+91-9309089164
+E1962,Hiro,Sharma,hiro.sharma962@acmecorp.com,Male,1975-05-29,2012-08-24,,Engineering,Tech Lead,Active,Bengaluru,"121,500 USD",4.0,66.4,30.0,30 Apr 2024,+91-9576769708
+E1994,Hiro,Silva,hiro.silva994@acmecorp.com,Female,1977-02-17,15/02/2016,,Customer Support,Customer Success Manager,Active,Mumbai,44500.0,Meets Expectations,63.9,60.0,06 Apr 2025,+91-9731158911
+E1901,Mia,Rao,mia.rao901@acmecorp.com,Male,12-31-1972,05/05/2015,2018-04-27,Engineering,Tech Lead,Terminated,New York,77900.0,4.0,50.7,56.0,2024-10-14,+91-9175525404
+E1833,Mia,Iyer,mia.iyer833@acmecorp.com,Female,1982-03-11,2019-09-20,,Finance,Financial Analyst,Active,Mumbai,66500.0,3.0,97.1,8.0,02/04/2024,+91-9276060464
+E1593,Neha,Silva,NEHA.SILVA593@ACMECORP.COM,f,1964-01-07,2012-08-01,,MKTG,Marketing Analyst,Active,Bengaluru,98400.0,,91.7,66.0,25/08/2024,+91-9936314979
+E1821,Sneha,Garcia,sneha.garcia821@acmecorp.com,Non-binary,"July 29, 1987",11/10/2012,2014-07-01,Marketing,Brand Manager,Terminated,London,65200.0,4.0,93.6,25.0,26 Feb 2025,+91-9884687877
+E1083,Carlos,Patel,carlos.patel83@acmecorp.com,Non-binary,1985-03-16,2020-12-31,,Engineering,QA Engineer,Active,Singapore,0.0,5.0,n/a,NA,2024-01-05,+91-9107986308
+E1290,Arjun,Iyer,arjun.iyer290@acmecorp.com,Female,1987-05-17,2021-11-27,,Operations,Operations Manager,Active,New York,49900.0,4.0,90.1,59.0,2024-04-19,+91-9672150838
+E1876,Omar,Reddy,omar.reddy876@acmecorp.com,Male,1974-10-24,2014-06-10,,Sales,Account Manager,Active,Bengaluru,104900.0,4.0,52.7,75.0,27 Apr 2024,+91-9244207145
+E1087,Rahul,Smith,rahul.smith87@acmecorp.com,Male,1989-06-27,2015-05-30,,Sales,Account Manager,Active,Mumbai,59900.0,3.0,78.7,71.0,2024-06-22,+91-9396219465
+E1698,James,Sharma,james.sharma698@acmecorp.com,Female,18/10/1972,2018-10-20,,Finance,Accountant,Active,Singapore,80800.0,2.0,63.1,1.0,03/05/2024,+91-9402440068
+E1330,Liam,Rao,liam.rao330@acmecorp.com,Male,24/12/1989,2012-11-08,,Fin,Accountant,Active,Hyderabad,50k,2.0,86.1,74.0,28/03/2025,+91-9852379454
+E1287,Fatima,Singh,fatima.singh287@acmecorp.com,Male,06 Dec 1996,2019-05-07,,Eng,Tech Lead,Active,Hyderabad,100400.0,3.0,72.4,46.0,2024-05-07,+91-9924206672
+E1360,Layla,Garcia,layla.garcia360@acmecorp.com,MALE,1991-03-18,2018-06-11,,Customer Support,Support Lead,Actv,Hyderabad,"30,000 USD",3.0,,25.0,2025-03-24,+91-9361870462
+E1350,Olivia,Kumar,olivia.kumar350@acmecorp.com,Male,1980-12-18,2018-04-24,,Marketing,Content Strategist,Active,Singapore,42200.0,3.0,75.4,36.0,25/08/2024,+91-9823252350
+E1630,Mia,Wang,mia.wang630@acmecorp.com,Female,"February 23, 1981",2018-10-13,,Customer Support,Customer Success Manager,Active,Hyderabad,49700.0,3.0,,79.0,20 Jun 2024,+91-9720275338
+E1081,  ARJUN ,khan  ,arjun.khan81@acmecorp.com,Male,1977-06-01,2015-09-15,,Sales,Sales Executive,Active,Mumbai,80600.0,3.0,69.0,23.0,2024-01-25,+91-9834685450
+E1886,Mei,Smith,mei.smith886acmecorp.com,FEMALE,1992-09-06,2018-10-24,,Sales,Sales Manager,Active,new york,67800.0,1.0,58.4,27.0,2025-03-15,+91-9763047300
+E1293,Olivia,Lopez,olivia.lopez293@acmecorp.com,Female,1973-09-17,12-03-2022,,Engineering,QA Engineer,active,Mumbai,85300.0,3.0,69.6,63.0,28/02/2025,+91-9611216125
+E1407,Sneha,garcia  ,sneha.garcia407@acmecorp.com,F,2003-01-27,14 Nov 2024,,Operations,Logistics Coordinator,Active,Mumbai,65100.0,2.0,67.8,55.0,25 Nov 2024,+91-9951072140
+E1909,Ava,sharma  ,ava.sharma909@acmecorp.com,Female,1989-01-09,06-15-2019,25 Jul 2022,Eng,Senior Engineer,Terminated,Mumbai,108500.0,2.0,74.4,33.0,17/01/2024,+91-9383687820
+E1085,Diego,Rao,diego.rao85@acmecorp.com,Male,10-30-1973,2012-04-28,10 Jan 2015,Engineering,QA Engineer,Terminated,Hyderabad,91000.0,5.0,58.0,11.0,2025-03-21,+91-9560869438
+E1358,Mei,Silva,mei.silva358@acmecorp.com,m,09 Apr 1979,2015-01-20,,sales,Account Manager,Active,Singapore,76100.0,3.0,77.2,65.0,19/08/2024,+91-9626042291
+E1314,  DIEGO ,Menon,diego.menon314@acmecorp.com,Male,1978-07-10,14/05/2019,2021-03-14,Engineering,Software Engineer,TERMINATED,Bengaluru,114100.0,3.0,86.0,78.0,2024-02-23,+91-9456856981
+E1639,Emma,Taylor,emma.taylor639@acmecorp.com,Male,1994-04-08,2022-09-26,,customer support,Customer Success Manager,Active,Singapore,61300.0,4.0,74.2,8.0,01-10-2024,+91-9118149995
+E1123,Layla,Smith,layla.smith123@acmecorp.com,Male,01/09/1972,2020-01-20,2022-06-14,SALES,Account Manager,Terminated,New York,61100.0,3.0,72.6,28.0,20/03/2024,+91-9816043978
+E1617,Olivia,Khan,olivia.khan617@acmecorp.com,M,1971-03-02,13/09/2012,,engineering,Software Engineer,Active,singapore,95900.0,3.0,,63.0,Unknown,+91-9883400879
+E1586,Arjun,Gupta,arjun.gupta586@acmecorp.com,Male,1992-08-21,04/06/2019,,Engineering,Senior Engineer,Active,London,106300.0,3.0,76.3,0.0,"November 19, 2024",+91-9663604682
+E1007,Olivia,Smith,olivia.smith7@acmecorp.com,Non-binary,1991-10-11,2014-12-11,,Operations,Operations Associate,Active,,43800.0,3.0,87.9,55.0,2025-05-20,+91-9887043972
+E1798,Yuki,Wilson,yuki.wilson798@acmecorp.com,female,12/09/1977,2013-12-24,,Finance,Finance Manager,Actv,Mumbai,86100.0,3.0,52.0,13.0,2025-03-09,+91-9173430723
+E1499,Wei,Martinez,wei.martinez499@acmecorp.com,male,09/11/1981,2016-02-07,,Sales,Sales Manager,Active,London,62600.0,5.0,71.1,30.0,07-13-2024,+91-9306800040
+E1845,Lucas,Martinez,lucas.martinez845@acmecorp.com,Female,01/11/1985,05/03/2016,,customer support,Support Lead,Active,London,43700.0,4.0,62.2,22.0,08/02/2025,+91-9631370355
+E1637,Mei,Lopez,mei.lopez637@acmecorp.com,Male,06/08/1996,04/01/2018,2021-02-12,finance,Finance Manager,Terminated,Bengaluru,61600.0,3.0,65.1,33.0,"February 15, 2024",+91-9642602190
+E1705,Vikram,Garcia,vikram.garcia705@acmecorp.com,FEMALE,1975-10-09,2017-05-01,,Marketing,Marketing Analyst,ACTIVE,Singapore,USD 79600,3.0,64.9,79.0,28/04/2025,+91-9404943685
+E1028,Fatima,Smith,fatima.smith28@acmecorp.com,f,06/12/2002,22 Apr 2024,2024-12-31,Engineering,QA Engineer,Active,new york,100600.0,4.0,81.5,34.0,2024-08-26,+91-9440426513
+E1194,  EMMA ,Martinez,emma.martinez194@acmecorp.com,Male,28 Jul 1983,2023-12-20,,ENGINEERING,QA Engineer,Active,Hyderabad,91000.0,3.0,50.4,67.0,31/07/2024,+91-9547758910
+E1027,Ava,Davis,ava.davis27@acmecorp.com,m,1978-07-28,2023-09-22,,Human Resources,HRBP,Active,?,46700.0,3.0,70.9,50.0,25/06/2024,+91-9141021439
+E1048,Olivia,Johnson,olivia.johnson48@acmecorp.com,M,1986-06-23,14/04/2016,,Fin,Finance Manager,active,London,,6,,71.0,-,+91-9655757077
+E1239,Priya,Lopez,priya.lopez239@acmecorp.com,female,1997-10-10,2020-03-09,,Engineering,Tech Lead,Active,london,98500.0,4.0,87.7,67.0,2024-02-02,+91-9451420744
+E1475,  VIKRAM ,Menon,vikram.menon475@acmecorp.com,Male,11-24-1983,05-28-2021,,Engineering,Senior Engineer,Active,New York,122400.0,3.0,83.3,null,22/11/2024,+91-9552297118
+E1823,Aarav,Martinez,aarav.martinez823@acmecorp.com,Female,1983-02-07,30/08/2019,,Finance,Finance Manager,Active,London,75600.0,4.0,68.6,58.0,2024-10-23,+91-9394444960
+E1157,Hiro,Wang,hiro.wang157@acmecorp.com,Male,1974-09-03,23/06/2020,,Finance,Financial Analyst,Active,Mumbai,49000.0,4.0,75.6,56.0,30 Jan 2025,+91-9760251962
+E1752,Hiro,Iyer,hiro.iyer752@acmecorp.com,Female,03 Jan 1968,"July 07, 2014",,Engineering,QA Engineer,ACTIVE,London,117100.0,Exceeds Expectations,59.7,74.0,?,+91-9577610083
+E1030,Wei,Rao,wei.rao30@acmecorp.com,Male,1975-05-07,04-24-2015,,Operations,Operations Manager,Active,New York,"$51,600",Exceeds Expectations,62.7,23.0,2024-08-24,+91-9371809906
+E1168,Omar,Wilson,omar.wilson168@acmecorp.com,female,2015-06-01,02 Mar 2024,,Engineering,Tech Lead,Active,Hyderabad,101400.0,5.0,74.5,72.0,2024-06-01,+91-9457019458
+E1737,James,Chen,james.chen737@acmecorp.com,FEMALE,1971-06-07,21/02/2019,,ENGINEERING,Software Engineer,Active,London,95k,4.0,62.1,49.0,17/04/2024,+91-9569772857
+E1143,Noah,Iyer,noah.iyer143@acmecorp.com,Female,1986-12-26,2017-10-13,,Marketing,Content Strategist,Active,Hyderabad,48400.0,4.0,68.1,22.0,09-29-2024,+91-9832795893
+E1852,  MEI ,nair  ,mei.nair852@acmecorp.com,Male,1983-08-31,2014-01-08,,Operations,Operations Associate,Active,New York,72300.0,2.0,77.6,0.0,25/06/2024,+91-9964050085
+E1206,Hiro,Singh,hiro.singh206@acmecorp.com,Non-binary,1973-07-17,21 Nov 2016,,Engineering,Software Engineer,Actv,Mumbai,98800.0,3.0,80.5,17.0,05/05/2024,+91-9115812914
+E1242,Vikram,Khan,vikram.khan242@acmecorp.com,Male,1979-02-06,2014-05-27,,Engineering,Senior Engineer,ACTIVE,Singapore,97400.0,2.0,58.8,4.0,2024-08-19,+91-9698565548
+E1529,Hiro,Martinez,hiro.martinez529@acmecorp.com,Male,2015-06-01,2015-05-17,,Engineering,QA Engineer,Active,Bengaluru,71700.0,3.0,53.4,74.0,2025-01-02,+91-9718116998
+E1216,Ananya,Sharma,ananya.sharma216@acmecorp.com,Male,1971-11-01,2016-07-23,,Engineering,Senior Engineer,On Leave,Hyderabad,111900.0,3.0,73.8,47.0,2024-08-15,+91-9496575517
+E1565,Sneha,Nair,sneha.nair565@acmecorp.com,Female,1977-07-01,2020-02-22,,Finance,Financial Analyst,Active,Singapore,52900.0,3.0,67.6,9.0,27/11/2024,+91-9656803374
+E1914,  PRIYA ,Khan,priya.khan914@acmecorp.com,Female,1979-01-10,2014-08-06,,Cust. Support,Support Lead,Active,Mumbai,44900.0,4.0,72.0,52.0,20 Apr 2024,+91-9264706298
+E1010,Omar,Singh,omar.singh10@acmecorp.com,Female,02-12-1991,2024-12-03,,Engineering,Senior Engineer,Active,London,96900.0,4.0,69.3,66.0,03-15-2025,+91-9488667330
+E1431,Mei,Khan,mei.khan431@acmecorp.com,Male,05 Nov 1987,08-07-2023,,Operations,Operations Manager,Active,Singapore,"49,800 USD",3.0,78.4,77.0,2025-01-19,+91-9819358405
+E1983,Omar,Patel,omar.patel983@acmecorp.com,female,1984-11-16,22/01/2022,,Sales,Sales Manager,Active,Bengaluru,79300.0,3.0,52.8,53.0,2024-02-04,+91-9403148998
+E1201,  JAMES ,Nair,james.nair201@acmecorp.com,Male,03/12/1980,2015-07-10,,Customer Support,Support Agent,Active,Hyderabad,"$38,500",3.0,57.7,17.0,12/03/2025,+91-9205459713
+E1349,Lucas,lopez  ,lucas.lopez349@acmecorp.com,Female,1989-09-13,25/04/2015,,Engg.,QA Engineer,On Leave,New York,111400.0,3.0,,43.0,2024-07-10,+91-9191618906
+E1840,  SOPHIA ,kim  ,sophia.kim840acmecorp.com,Female,1981-05-29,05/01/2024,,Human Resources,Recruiter,Active,New York,56500.0,3.0,74.5,42.0,01/09/2024,+91-9199578597
+E1709,Fatima,wilson  ,fatima.wilson709@acmecorp.com,FEMALE,1999-06-22,03 Feb 2024,,Sales,Sales Manager,Active,New York,62200.0,4.0,74.2,38.0,2024-04-16,+91-9609010018
+E1092,Sneha,Iyer,sneha.iyer92@acmecorp.com,Male,1995-01-30,08-07-2022,,Sales,Sales Manager,Active,Singapore,63k,5.0,Unknown,61.0,,+91-9229315227
+E1477,Vikram,Iyer,vikram.iyer477@acmecorp.com,MALE,"June 06, 1994",2022-11-17,2025-06-30,Marketing,Marketing Analyst,Terminated,Mumbai,51400.0,5.0,57.8,37.0,2025-05-16,+91-9658780111
+E1103,Arjun,Patel,arjun.patel103@acmecorp.com,Female,1983-05-03,2017-02-22,23 Jun 2020,Cust. Support,Support Agent,Terminated,New York,38100.0,1.0,87.3,67.0,2024-09-14,+91-9530226438
+E1894,Olivia,Lopez,olivia.lopez894@acmecorp.com,Female,1985-12-30,09/07/2020,,Ops,Operations Associate,Active,Hyderabad,45600.0,2.0,69.8,57.0,07 Jun 2024,+91-9956983982
+E1643,  ARJUN ,Rao,arjun.rao643@acmecorp.com,Female,1988-12-01,09 May 2020,,Engineering,Senior Engineer,Active,London,108200.0,3.0,59.1,16.0,2024-04-02,+91-9796256538
+E1509,Priya,Kumar,priya.kumar509@acmecorp.com,Male,04-08-1974,05/12/2022,2025-06-30,Engineering,Software Engineer,Terminated,Hyderabad,108600.0,2.0,80.6,12.0,2025-02-04,+91-9767640347
+E1733,Neha,Patel,neha.patel733@acmecorp.com,female,2015-06-01,"February 07, 2014",,Sales,Sales Executive,Active,London,70500.0,1.0,61.5,0.0,2025-04-10,+91-9598273012
+E1439,Diego,Wang,diego.wang439@acmecorp.com,male,1992-10-06,04 May 2016,,Marketing,Marketing Analyst,Active,Bengaluru,52400.0,3.0,77.0,31.0,2025-06-10,+91-9645967059
+E1642,Hiro,Wilson,NA,f,07-06-1990,08-02-2016,"March 22, 2018",H.R.,HR Generalist,Terminated,Singapore,54000.0,4.0,85.8,39.0,07 Jun 2025,+91-9897530577
+E1722,Hiro,Davis,hiro.davis722@acmecorp.com,Female,1980-10-20,2023-06-11,,Human Resources,HR Generalist,Actv,London,"$41,200",5.0,62.1,19.0,2025-05-17,+91-9222709782
+E1954,Carlos,Garcia,carlos.garcia954@acmecorp.con,Male,07/07/1974,2024-01-21,,Customer Support,Support Agent,active,Bengaluru,57600.0,Poor,72.9,19.0,08-11-2024,+91-9766355256
+E1478,Carlos,Johnson,CARLOS.JOHNSON478@ACMECORP.COM,female,02 Apr 1965,"May 29, 2013",,Marketing,Marketing Analyst,LOA,,57100.0,2.0,N/A,,2024-01-21,+91-9996063814
+E1990,Lucas,Reddy,lucas.reddy990@acmecorp.com,Non-binary,1987-08-11,06 Nov 2021,,MKTG,Content Strategist,Active,London,58700.0,3.0,68.9,9.0,24/07/2024,+91-9557237666
+E1712,Aarav,Menon,aarav.menon712@acmecorp.com,MALE,2000-08-09,29/09/2021,24/10/2023,Operations,Logistics Coordinator,Terminated,New York,54900.0,3.0,65.4,49.0,29/10/2024,+91-9792360411
+E1804,Mia,Silva,mia.silva804@acmecorp.com,m,1989-04-12,"September 06, 2022",,Engineering,Software Engineer,Active,Bengaluru,USD 103200,3.0,78.8,17.0,16 Jan 2025,+91-9307234643
+E1532,Mia,Kim,mia.kim532@acmecorp.com,Male,10 Jul 1978,2018-03-07,,Sales,Sales Manager,On Leave,New York,72900.0,4.0,84.7,75.0,17/02/2025,+91-9320798211
+E1810,Layla,Wang,layla.wang810@acmecorp.com,Male,02 Nov 1992,2015-08-11,,Human Resources,HR Manager,active,Hyderabad,66600.0,4.0,56.4,56.0,2025-04-02,+91-9908655178
+E1816,Emma,Reddy,emma.reddy816@acmecorp.com,Male,06 Mar 1995,08 May 2023,,Customer Support,Customer Success Manager,Active,New York,37000.0,4.0,98.0,17.0,09/05/2025,+91-9447922791
+E1908,Ethan,Khan,ethan.khan908@acmecorp.com,Female,17/11/1978,2014-01-23,,Engineering,Software Engineer,Active,London,-80826.0,3.0,63.8,65.0,"February 20, 2024",+91-9542765674
+E1091,Arjun,smith  ,arjun.smith91@acmecorp.com,Male,1983-11-22,2012-05-27,,finance,Accountant,Active,Bengaluru,62600.0,5.0,90.0,69.0,07/10/2024,+91-9572370383
+E1339,  MIA ,Iyer,mia.iyer339@acmecorp.com,Male,1993-01-31,27/07/2019,,Cust. Support,Support Agent,Active,Mumbai,44200.0,2.0,99.5,55.0,"March 02, 2025",+91-9432944846
+E1144,Rohan,Khan,rohan.khan144@acmecorp.com,Male,04-11-1975,07/04/2023,,Sales,Account Manager,Active,Bengaluru,"$66,100",3.0,71.4,18.0,2025-06-01,+91-9896806787
+E1446,Liam,Garcia,liam.garcia446@acmecorp.com,Male,1984-04-07,2012-09-27,,Customer Support,Customer Success Manager,Active,Hyderabad,48300.0,Meets Expectations,50.6,56.0,16 Apr 2025,+91-9196167633
+E1238,  DIEGO ,Garcia,diego.garcia238@acmecorp.com,Male,04-15-1977,2019-01-22,,Human Resources,Recruiter,Active,London,42600.0,3.0,84.5,48.0,2024-05-23,+91-9425146960
+E1246,Layla,Davis,layla.davis246@acmecorp.com,Male,1982-12-02,"December 28, 2019",23/05/2025,Marketing,Content Strategist,Terminated,London,59700.0,Exceeds Expectations,69.8,2.0,28/11/2024,+91-9931977947
+E1620,Rahul,iyer  ,rahul.iyer620@acmecorp.com,Female,02-09-1988,2024-08-27,,Operations,Logistics Coordinator,Actv,London,62300.0,,73.2,66.0,"September 15, 2024",+91-9952906731
+E1703,Sofia,Chen,sofia.chen703@acmecorp.com,m,1983-04-15,10 Aug 2013,,Customer Support,Customer Success Manager,Active,Hyderabad,53500.0,4.0,76.1,0.0,09-13-2024,+91-9682740137
+E1809,Ethan,Wang,ethan.wang809@acmecorp.com,female,1989-10-15,2012-06-12,,Cust. Support,Support Agent,Active,Singapore,"44,100 USD",Meets Expectations,48.4,2.0,"November 28, 2024",+91-9396749419
+E1838,Aarav,taylor  ,aarav.taylor838@acmecorp.com,Male,2015-06-01,30 Apr 2021,2024-10-17,Sales Dept,Sales Executive,Terminated,Mumbai,63600.0,3.0,67.1,38.0,17/05/2024,+91-9673746208
+E1454,Wei,Brown,wei.brown454@acmecorp.com,MALE,NA,2015-12-03,2024-12-31,Engineering,Tech Lead,On Leave,Hyderabad,115400.0,3.0,73.6,67.0,01-20-2025,+91-9519692821
+E1498,Sneha,Lopez,sneha.lopez498@acmecorp.com,Male,1998-04-27,"August 19, 2019",2023-06-08,Engineering,Software Engineer,Term,Hyderabad,90100.0,Unknown,66.0,30.0,2024-12-25,+91-9897951581
+E1562,Priya,Iyer,PRIYA.IYER562@ACMECORP.COM,Male,1991-12-11,22 Jan 2013,2017-12-12,Ops,Logistics Coordinator,Terminated,Mumbai,"59,400 USD",2.0,61.6,75.0,"September 04, 2024",+91-9521364536
+E1399,Yuki,martinez  ,yuki.martinez399@acmecorp.com,m,22 Jan 1975,2013-10-23,,Sales,Sales Manager,Active,new york,52400.0,null,77.3,4.0,11-10-2024,+91-9514409768
+E1370,Lucas,Martinez,lucas.martinez370@acmecorp.com,Unknown,14/02/1987,28/02/2024,"June 30, 2025",Ops,Operations Associate,Terminated,Mumbai,65800.0,3.0,95.6,9.0,2024-11-21,+91-9191297143
+E1086,Neha,Gupta,neha.gupta86@acmecorp.com,Unknown,1988-07-24,2015-02-04,,Fin,Finance Manager,Active,Singapore,48900.0,3.0,72.2,70.0,2025-01-04,-
+E1807,Sneha,Reddy,sneha.reddy807@acmecorp.com,Male,07-24-1979,2023-02-06,,Engineering,Senior Engineer,Active,Singapore,"$91,300",2.0,82.5,16.0,02/04/2024,+91-9299660827
+E1512,Mei,Chen,mei.chen512@acmecorp.com,Male,1967-01-14,10/09/2015,,Human Resources,HRBP,Active,Hyderabad,63200.0,Outstanding,79.0,42.0,2024-10-20,+91-9517461713
+E1101,Priya,Wang,priya.wang101@acmecorp.con,Female,1987-11-16,2019-11-05,,Finance,Finance Manager,Active,Hyderabad,73800.0,3.0,85.7,36.0,"December 31, 2024",+91-9510402425
+E1574,  ROHAN ,Patel,ROHAN.PATEL574@ACMECORP.COM,female,"November 08, 1977",2012-02-15,,Operations,Logistics Coordinator,Actv,Hyderabad,59200.0,,47.2,19.0,28/02/2024,+91-9423969333
+E1039,Vikram,Patel,vikram.patel39@acmecorp.com,Male,20/01/1985,19/03/2012,,Finance,Financial Analyst,Active,London,56700.0,5.0,N/A,47.0,2024-08-31,NA
+E1548,Aarav,Wilson,aarav.wilson548@acmecorp.com,male,03 Aug 1996,"July 07, 2019",,Operations,Operations Manager,Active,New York,"70,400 USD",n/a,82.7,20.0,2024-01-30,+91-9928764821
+E1175,Neha,Brown,neha.brown175@acmecorp.com,Male,"July 17, 1994",2020-09-01,,Human Resources,HRBP,Active,Mumbai,74100.0,3.0,83.0,68.0,2024-11-09,+91-9466924817
+E1016,Aarav,Singh,aarav.singh16@acmecorp.com,Female,1983-08-29,01/07/2022,,Marketing,Content Strategist,Active,Bengaluru,89500.0,3.0,-,12.0,2024-04-03,N/A
+E1546,Olivia,Johnson,olivia.johnson546@acmecorp.com,Female,09-28-1996,2021-04-08,,Sales,Sales Manager,On Leave,London,68800.0,,68.5,28.0,23/10/2024,+91-9691316675
+E1632,Hiro,Khan,hiro.khan632@acmecorp.com,Male,25/01/1991,2013-09-05,2019-11-28,Human Resources,HRBP,Terminated,New York,63500.0,,89.8,36.0,"November 23, 2024",+91-9727284857
+E1324,Wei,Patel,wei.patel324@acmecorp.com,Female,16/03/1989,07-30-2013,,operations,Logistics Coordinator,Active,Singapore,65200.0,2.0,69.4,39.0,2024-02-29,+91-9560248316
+E1879,Sneha,Iyer,sneha.iyer879acmecorp.com,Female,02-25-2001,"November 12, 2023",,Marketing,Brand Manager,Active,New York,74900.0,Meets Expectations,72.5,41.0,"October 06, 2024",+91-9505109076
+E1249,Kavya,Davis,kavya.davis249@acmecorp.com,Male,1978-11-21,09 Sep 2022,12-21-2024,Sales,Account Manager,Terminated,new york,USD 67900,3.0,90.0,29.0,"January 16, 2025",+91-9124882322
+E1177,Priya,Lopez,priya.lopez177@acmecorp.com,male,1969-06-08,"December 07, 2017",,Customer Support,Support Lead,Active,Bengaluru,56k,3.0,66.1,69.0,07-07-2024,+91-9228024328
+E1136,Emma,Kim,emma.kim136@acmecorp.com,Male,12-27-1987,11/08/2016,,Customer Support,Support Lead,Active,bengaluru,50800.0,3.0,73.2,76.0,09-07-2024,+91-9549525759
+E1080,Ananya,Taylor,ananya.taylor80@acmecorp.com,m,14/12/1977,2031-03-15,,Finance,Finance Manager,Active,New York,68600.0,3.0,55.9,63.0,2025-05-30,+91-9560113522
+E1126,Priya,Kim,priya.kim126@acmecorp.con,female,2000-12-26,05-29-2022,,Engineering,Senior Engineer,Active,Hyderabad,54900.0,3.0,,47.0,,+91-9503836512
+E1118,Rohan,Khan,rohan.khan118@acmecorp.com,female,16/04/1981,2018-03-06,,Sales Dept,Account Manager,Active,Bengaluru,42100.0,3.0,72.4,56.0,"August 13, 2024",+91-9261840569
+E1416,Diego,Reddy,diego.reddy416@acmecorp.com,Female,08-06-1993,09/04/2015,,Engineering,QA Engineer,active,london,107500.0,NA,null,16.0,18/08/2024,+91-9477951793
+E1533,Ethan,Singh,ethan.singh533@acmecorp.com,Female,07 Jun 1973,2013-07-08,,Finance,Accountant,Active,London,84500.0,3.0,70.1,33.0,28 Apr 2024,+91-9297749320
+E1386,Hiro,Menon,hiro.menon386@acmecorp.com,Female,1988-10-20,"January 15, 2016",,Finance,Finance Manager,Active,Bengaluru,72400.0,1.0,65.9,23.0,21/10/2024,+91-9487034527
+E1359,  SNEHA ,Kumar,sneha.kumar359@acmecorp.com,FEMALE,1983-04-13,27/10/2024,,Marketing,Marketing Analyst,Active,Hyderabad,"$61,900",5.0,72.1,55.0,2024-01-26,+91-9121263222
+E1526,Sophia,wang  ,sophia.wang526@acmecorp.com,m,04/08/1985,2031-03-15,,Customer Support,Support Lead,Active,Bengaluru,49700.0,4.0,66.0,,2025-04-05,+91-9245678580
+E1095,  LAYLA ,Reddy,layla.reddy95@acmecorp.com,Female,1987-04-24,10-23-2020,,marketing,Brand Manager,Actv,Hyderabad,57600.0,,96.5,34.0,05/01/2024,+91-9878625683
+E1982,Arjun,Lopez,arjun.lopez982@acmecorp.com,Female,1995-08-04,2017-02-25,,Operations,Logistics Coordinator,Active,New York,47900.0,4.0,47.2,52.0,2024-11-23,+91-9164642683
+E1192,Kavya,Tanaka,kavya.tanaka192@acmecorp.com,,1986-07-30,2015-12-07,,Engineering,Senior Engineer,Active,Mumbai,104200.0,N/A,49.6,27.0,10/07/2024,+91-9491482609
+E1049,  MIA ,Wang,mia.wang49@acmecorp.com,Female,"January 03, 1986","February 28, 2012",,Engineering,QA Engineer,active,London,97300.0,3.0,N/A,59.0,03-09-2024,+91-9646535529
+E1740,Aarav,Reddy,aarav.reddy740@acmecorp.con,Female,10-26-1981,2018-02-06,2020-04-15,Human Resources,HR Generalist,TERMINATED,London,USD 56000,3.0,64.2,15.0,06/01/2025,+91-9843760451
+E1108,Priya,Iyer,priya.iyer108@acmecorp.com,Male,23 May 1992,12-15-2017,02/05/2020,Engineering,Senior Engineer,Terminated,Mumbai,107500.0,3.0,75.3,40.0,2024-03-23,+91-9295065123
+E1269,Ava,Patel,ava.patel269@acmecorp.com,M,"May 22, 1975",19 Aug 2020,,Human Resources,HRBP,Actv,Hyderabad,62400.0,2.0,89.6,14.0,28 May 2024,+91-9596251613
+E1674,Carlos,Rao,carlos.rao674@acmecorp.com,Female,1979-02-05,2015-08-08,14/02/2016,Marketing,Brand Manager,Terminated,Bengaluru,55700.0,2.0,95.8,10.0,04-28-2024,+91-9802481853
+E1204,Sneha,Reddy,sneha.reddy204@acmecorp.com,Female,1990-06-16,2015-11-23,,Human Resources,Recruiter,LOA,London,?,3.0,79.2,NA,2025-04-29,+91-9789901473
+E1573,Lucas,Iyer,lucas.iyer573@acmecorp.com,Male,12-14-1976,19 Dec 2024,2025-06-30,Operations,Operations Manager,Terminated,New York,?,3.0,51.9,69.0,06-15-2024,+91-9834946395
+E1211,Ananya,davis  ,ananya.davis211@acmecorp.com,male,1994-10-04,2023-09-20,2024-02-18,Marketing,Brand Manager,Terminated,London,46300.0,3.0,69.6,24.0,"January 13, 2025",+91-9477016790
+E1976,Aarav,iyer  ,aarav.iyer976@acmecorp.com,Male,1985-02-16,26 Jan 2018,,Sales,Account Manager,Actv,singapore,57600.0,3.0,76.6,71.0,"March 11, 2024",+91-9846727536
+E1124,Yuki,Rao,yuki.rao124@acmecorp.com,FEMALE,2015-06-01,2015-05-26,,Human Resources,HR Manager,Active,Hyderabad,60700.0,4.0,68.5,?,2024-01-02,+91-9890733875
+E1264,Rohan,Kim,rohan.kim264@acmecorp.com,Female,18 Feb 1995,05-29-2016,,Support,Support Agent,Active,Hyderabad,57700.0,4.0,70.4,14.0,01/05/2025,+91-9138849402
+E1927,Rahul,Smith,rahul.smith927@acmecorp.com,Male,1974-02-01,2021-03-22,,Operations,Operations Associate,Active,Singapore,65000.0,3.0,,65.0,"March 13, 2025",
+E1041,Rahul,Wilson,rahul.wilson41@acmecorp.com,FEMALE,29/09/1974,06-12-2024,2009-01-01,Operations,Logistics Coordinator,Terminated,London,51500.0,1.0,86.3,57.0,17/06/2024,+91-9620296387
+E1232,  RAHUL ,Silva,rahul.silva232@acmecorp.com,female,"September 13, 2000",26/11/2024,"June 30, 2025",Customer Support,Customer Success Manager,TERMINATED,London,36100.0,Meets Expectations,73.1,,2024-05-30,+91-9964744546
+E1814,Noah,Kim,noah.kim814@acmecorp.com,F,1983-05-06,16 Mar 2019,,Engineering,Software Engineer,Active,Bengaluru,97200.0,2.0,55.3,,06/07/2024,+91-9476046114
+E1005,Rahul,Taylor,rahul.taylor5@acmecorp.com,F,14/04/1965,2013-11-22,,Customer Support,Support Agent,Active,Hyderabad,USD 48300,4.0,90.8,15.0,2025-02-20,+91-9784284206
+E1064,Olivia,Kim,olivia.kim64@acmecorp.com,Female,1986-03-10,09/08/2012,,Marketing,Content Strategist,Active,Hyderabad,60000.0,3.0,88.7,59.0,20 Feb 2025,+91-9174776844
+E1046,Emma,Taylor,emma.taylor46@acmecorp.com,Male,02-24-1966,10 Nov 2013,,Sales,,On Leave,Singapore,USD 43400,3.0,92.7,31.0,"June 25, 2024",+91-9388002774
+E1045,Omar,Wang,omar.wang45@acmecorp.com,Female,12-05-1983,25/02/2022,2025-06-30,Ops,Logistics Coordinator,Terminated,Bengaluru,63200.0,4.0,73.5,58.0,05-01-2024,+91-9157361938
+E1780,  ROHAN ,menon  ,rohan.menon780@acmecorp.com,m,29 Feb 1996,07 Apr 2018,,Engineering,Senior Engineer,Active,Mumbai,116000.0,4.0,86.8,44.0,2024-05-09,+91-9734719706
+E1806,James,Chen,james.chen806@acmecorp.com,M,"May 25, 1992",26/04/2015,,Finance,Accountant,Active,Hyderabad,79900.0,4.0,68.8,45.0,05-06-2025,+91-9428234739
+E1400,Mia,Kim,mia.kim400@acmecorp.com,FEMALE,1971-07-02,21/05/2012,,Engineering,Software Engineer,Active,Singapore,106200.0,5.0,73.9,14.0,2025-04-13,+91-9137888647
+E1003,  SOFIA ,Brown,sofia.brown3@acmecorp.com,Male,1981-02-11,2022-11-13,,Fin,Financial Analyst,Active,hyderabad,78000.0,9,76.0,42.0,10/06/2025,+91-9757862536
+E1445,Rahul,Tanaka,rahul.tanaka445@acmecorp.com,Female,"February 07, 1966",2014-05-11,30/06/2020,Finance,Finance Manager,Terminated,Mumbai,57000.0,3.0,80.4,72.0,11/10/2024,+91-9667698644
+E1263,Rahul,Reddy,rahul.reddy263@acmecorp.com,Female,1983-09-14,2023-06-15,30/06/2025,Engineering,?,Terminated,Hyderabad,127900.0,3.0,68.0,23.0,10-11-2024,+91-9243516108
+E1938,Layla,Silva,layla.silva938@acmecorp.com,Female,1974-02-14,2021-04-30,,Customer Support,Customer Success Manager,Active,Bengaluru,"$42,400",4.0,81.6,13.0,20 May 2025,
+E1469,  ETHAN ,Martinez,ethan.martinez469@acmecorp.com,Female,25/02/1972,16 Jun 2018,,SALES,Sales Executive,Active,Bengaluru,79200.0,3.0,77.6,56.0,2024-01-05,+91-9590584873
+E1877,Carlos,Martinez,carlos.martinez877@acmecorp.com,Male,25/12/1991,03/12/2013,,Engg.,Tech Lead,Active,Hyderabad,109300.0,4.0,63.3,49.0,2025-02-22,+91-9819808753
+E1676,Ananya,Johnson,ananya.johnson676@acmecorp.com,Female,11/02/1969,19 Jan 2016,,Customer Support,Customer Success Manager,Active,Mumbai,null,5.0,70.6,0.0,,+91-9638967034
+E1195,Priya,Smith,priya.smith195acmecorp.com,Male,1994-04-26,23 Aug 2022,,ENGINEERING,Tech Lead,Active,Bengaluru,68200.0,3.0,72.4,37.0,2024-02-23,+91-9835633485
+E1859,Neha,Iyer,neha.iyer859@acmecorp.com,Female,02 Aug 1982,11/03/2014,,Sales,Account Manager,active,Singapore,66600.0,3.0,79.4,70.0,2024-02-29,+91-9146685849
+E1874,Priya,Iyer,priya.iyer874@acmecorp.com,Male,1968-11-18,2013-03-20,,finance,Financial Analyst,active,Hyderabad,65600.0,,71.2,27.0,01 Apr 2024,+91-9294071453
+E1235,Neha,Davis,neha.davis235@acmecorp.com,f,28/06/1970,2018-06-14,25/04/2024,operations,Logistics Coordinator,Terminated,London,62300.0,3.0,29.6,21.0,2025-01-09,
+E1701,Arjun,Menon,arjun.menon701@acmecorp.com,,"June 11, 1986",22 May 2017,,engineering,Tech Lead,Active,Mumbai,78900.0,3.0,94.5,43.0,28 May 2024,+91-9826638299
+E1739,Neha,Davis,neha.davis739@acmecorp.com,Male,10-24-1978,"April 10, 2016",,Sales,Account Manager,Active,New York,59800.0,4.0,48.3,,09 Sep 2024,+91-9964002942
+E1902,Sophia,Tanaka,sophia.tanaka902@acmecorp.com,Male,16 Sep 2000,16/01/2024,,Human Resources,HRBP,Active,Bengaluru,58100.0,4.0,88.9,39.0,"December 31, 2024",+91-9595337960
+E1528,  OLIVIA ,martinez  ,olivia.martinez528@acmecorp.com,Male,06/07/1987,04-26-2013,,Operations,Operations Associate,On Leave,London,49600.0,5.0,81.4,33.0,,+91-9381176502
+E1347,Ethan,Reddy,ethan.reddy347@acmecorp.com,Female,?,2020-09-20,,Engineering,Tech Lead,Active,Singapore,95000.0,3.0,57.8,57.0,"November 21, 2024",+91-9881450663
+E1769,Priya,Patel,priya.patel769@acmecorp.com,Male,1978-12-18,2020-02-04,,marketing,Brand Manager,Active,New York,68200.0,Exceeds Expectations,69.8,47.0,2024-12-14,+91-9166123824
+E1443,Neha,Patel,neha.patel443@acmecorp.com,null,1993-01-01,22/12/2017,,Engineering,Software Engineer,Active,Bengaluru,-57626.0,3.0,58.4,65.0,2025-03-11,+91-9299053153
+E1849,Ava,Wang,ava.wang849@acmecorp.com,,06/09/1993,2015-03-06,,Customer Support,Support Lead,Active,London,50300.0,Unknown,73.4,79.0,16 Sep 2024,+91-9597474879
+E1652,Lucas,Davis,lucas.davis652@acmecorp.com,,1988-02-12,2014-06-21,"August 02, 2016",finance,Finance Manager,Terminated,Bengaluru,,3.0,81.2,Unknown,24/08/2024,+91-9297894372
+E1748,Mia,Patel,mia.patel748@acmecorp.com,m,04 May 1980,03/03/2017,2019-09-07,Ops,Operations Manager,Terminated,hyderabad,64400.0,4.0,73.1,46.0,2024-12-27,+91-9336856243
+E1770,  MIA ,Tanaka,mia.tanaka770@acmecorp.com,Male,1984-10-06,2019-04-23,,Engineering,QA Engineer,On Leave,Mumbai,103300.0,2.0,59.0,79.0,"March 14, 2025",+91-9356837029
+E1164,Layla,Wang,layla.wang164@acmecorp.com,Male,11-16-1989,2018-06-11,,MKTG,Brand Manager,Active,Mumbai,67300.0,3.0,66.2,21.0,18 Jun 2024,+91-9173803619
+E1658,  EMMA ,Chen,EMMA.CHEN658@ACMECORP.COM,,"October 15, 1995",08/11/2021,,Marketing,Brand Manager,ACTIVE,,67500.0,2.0,78.7,17.0,2024-08-15,+91-9897481136
+E1389,Sneha,Kim,sneha.kim389@acmecorp.com,FEMALE,N/A,"March 19, 2014",,operations,NA,Active,Bengaluru,64900.0,4.0,83.5,3.0,2024-07-06,+91-9655536338
+E1591,Yuki,Khan,yuki.khan591@acmecorp.com,m,11/05/1990,2014-02-25,,Sales,Account Manager,Active,singapore,54600.0,3.0,58.0,43.0,"December 15, 2024",n/a
+E1924,Vikram,smith  ,vikram.smith924@acmecorp.com,Non-binary,08-13-1969,10 Jul 2014,,Engineering,Senior Engineer,Active,New York,"$106,700",3.0,70.4,7.0,05-25-2025,+91-9416955965
+E1078,Ethan,kumar  ,ethan.kumar78@acmecorp.com,,15/09/2000,2021-11-07,30/06/2025,Marketing,Marketing Analyst,Terminated,Singapore,54100.0,3.0,65.6,50.0,2025-01-08,+91-9269931481
+E1109,Ava,Khan,ava.khan109@acmecorp.com,Female,1977-09-03,07-04-2020,,Customer Support,Support Agent,Active,New York,"34,300 USD",3.0,96.6,53.0,2024-07-02,+91-9800129655
+E1714,Rahul,Lopez,rahul.lopez714@acmecorp.com,Female,1986-09-23,2023-07-27,,operations,Operations Manager,Active,New York,61500.0,Meets Expectations,68.8,15.0,04-03-2025,+91-9359664492
+E1111,Sneha,Khan,sneha.khan111@acmecorp.com,Male,18/08/1990,06/12/2024,,Engineering,QA Engineer,Active,New York,"$91,200",2.0,80.2,,2024-07-08,+91-9300801090
+E1301,Ananya,Chen,ananya.chen301acmecorp.com,Non-binary,02-24-1980,21 May 2018,,Engineering,Software Engineer,Active,London,81700.0,4.0,71.7,10.0,17/05/2025,+91-9501779133
+E1378,Carlos,Wang,carlos.wang378@acmecorp.com,female,04 Jul 1978,2021-06-28,,Sales,Sales Manager,active,Bengaluru,"88,600 USD",4.0,89.0,31.0,2024-06-02,+91-9338501202
+E1391,Diego,Johnson,diego.johnson391@acmecorp.com,Male,"August 15, 1996",2031-03-15,,Engineering,Software Engineer,Active,Bengaluru,99000.0,5.0,54.0,15.0,2024-02-03,+91-9380857313
+E1102,  OMAR ,brown  ,omar.brown102@acmecorp.com,Female,17 Nov 1992,13/03/2016,,Eng,Software Engineer,active,Hyderabad,81000.0,Meets Expectations,73.0,3.0,"January 09, 2024",+91-9244632673
+E1466,Sophia,Brown,sophia.brown466@acmecorp.com,Male,1992-03-14,2022-01-22,,Fin,NA,Actv,Hyderabad,64400.0,4.0,76.7,55.0,2025-01-11,+91-9146418168
+E1700,Sophia,Wilson,sophia.wilson700@acmecorp.com,Female,03/03/1993,2017-05-22,,Engineering,Tech Lead,Active,Mumbai,86k,,68.6,15.0,05-10-2025,+91-9486397229
+E1312,Carlos,Rao,carlos.rao312@acmecorp.com,Female,01-14-1986,02/12/2015,,Engineering,QA Engineer,Active,New York,72800.0,3.0,81.7,50.0,2024-04-04,+91-9191571866
+E1866,Ethan,Johnson,ethan.johnson866@acmecorp.com,Female,03/04/1977,"December 30, 2018",,Cust. Support,Support Agent,Active,Singapore,30000.0,5.0,87.6,70.0,"March 21, 2025",+91-9873182491
+E1742,Olivia,Smith,olivia.smith742@acmecorp.com,Female,1979-01-28,"April 19, 2016",,Customer Support,Support Lead,Active,Singapore,48800.0,NA,59.6,69.0,03-03-2025,+91-9544256709
+E1415,Hiro,Khan,hiro.khan415@acmecorp.com,Female,23/12/1977,2022-06-28,,ENGINEERING,Senior Engineer,active,London,63700.0,3.0,85.9,55.0,10-01-2024,+91-9797910143
+E1861,Neha,Garcia,neha.garcia861@acmecorp.com,Female,1969-07-05,09-07-2015,,Finance,Finance Manager,Active,New York,"$88,300",2.0,81.3,52.0,02 Oct 2024,+91-9705070109
+E1948,Kavya,Martinez,kavya.martinez948@acmecorp.com,Female,15/01/1981,02-07-2024,,customer support,Support Lead,ACTIVE,Bengaluru,30000.0,3.0,65.4,NA,Unknown,+91-9721606736
+E1381,  MEI ,Davis,mei.davis381@acmecorp.com,f,1974-02-27,"March 20, 2021",,customer support,Support Lead,Active,London,48100.0,2.0,63.8,72.0,2024-03-08,?
+E1972,Emma,Sharma,emma.sharma972@acmecorp.com,Male,05-27-1972,2031-03-15,,Engineering,QA Engineer,Active,Hyderabad,77600.0,4.0,59.7,41.0,"May 17, 2024",+91-9827021363
+E1746,Ethan,Martinez,ethan.martinez746@acmecorp.com,non binary,04-25-1970,2018-05-26,,Engg.,Software Engineer,Active,London,87200.0,3.0,79.1,70.0,07/01/2024,+91-9439984036
+E1925,Noah,Brown,noah.brown925@acmecorp.com,,1976-06-10,2020-06-29,,Engineering,Software Engineer,Active,Bengaluru,84k,3.0,70.2,38.0,2024-10-07,+91-9802931316
+E1214,Ananya,Nair,ananya.nair214acmecorp.com,Male,27 Jul 1976,2023-10-24,,Finance,Accountant,Active,Mumbai,69100.0,4.0,72.3,33.0,2024-01-21,+91-9131241951
+E1137,Aarav,Gupta,aarav.gupta137@acmecorp.com,FEMALE,1972-08-06,30 Dec 2012,,Sales,Sales Executive,Active,New York,73000.0,Exceeds Expectations,76.9,79.0,2025-03-22,+91-9485390878
+E1599,Rohan,Singh,rohan.singh599@acmecorp.com,f,17/06/1974,07-08-2012,,MKTG,Content Strategist,Active,London,52200.0,3.0,74.3,55.0,2025-05-01,+91-9358395494
+E1691,Ethan,Rao,ethan.rao691@acmecorp.com,Male,1977-11-13,12 Dec 2017,,Customer Support,Support Lead,Active,new york,54300.0,NA,84.7,24.0,21 Oct 2024,+91-9616660361
+E1898,  NOAH ,Johnson,noah.johnson898@acmecorp.con,Female,"August 31, 1988",2021-08-27,,Engineering,Tech Lead,Active,null,115700.0,4.0,56.8,77.0,2024-03-22,+91-9701987332
+E1841,Olivia,Martinez,olivia.martinez841@acmecorp.com,Male,1997-03-03,2020-08-30,2024-01-16,Ops,Logistics Coordinator,Terminated,Singapore,USD 48700,5.0,61.0,58.0,29 May 2025,+91-9380197923
+E1665,Emma,Rao,emma.rao665@acmecorp.com,female,16/04/1970,08 Jan 2015,"September 28, 2021",Finance,Financial Analyst,Terminated,Bengaluru,74500.0,4.0,100.0,54.0,2024-12-04,+91-9299474202
+E1505,Rahul,nair  ,rahul.nair505@acmecorp.com,Male,1991-04-10,2017-10-13,,Operations,Operations Associate,Active,Singapore,63100.0,Meets Expectations,65.4,55.0,22 Sep 2024,+91-9154366818
+E1134,Ananya,Menon,ananya.menon134@acmecorp.com,Male,1988-02-08,23 Sep 2015,,Marketing,Content Strategist,Active,Singapore,69400.0,4.0,48.2,21.0,28/03/2025,+91-9644397897
+E1585,Fatima,Rao,fatima.rao585@acmecorp.com,Female,10 Aug 1993,2016-04-09,,marketing,Content Strategist,Active,Mumbai,53400.0,3.0,68.5,40.0,2025-05-19,+91-9806624729
+E1461,Carlos,Gupta,carlos.gupta461@acmecorp.com,f,05/08/1992,2016-09-06,,Engineering,Software Engineer,Active,Singapore,112600.0,3.0,81.6,41.0,24/04/2025,Unknown
+E1543,Emma,Davis,emma.davis543@acmecorp.com,Female,1981-01-23,2020-12-26,,Customer Support,Support Lead,Active,Hyderabad,50200.0,3.0,80.3,3.0,2024-05-06,+91-9739332021
+E1146,Diego,Tanaka,diego.tanaka146@acmecorp.com,null,18 Jul 1980,2014-08-28,,Engineering,Software Engineer,Active,Singapore,103700.0,3.0,69.7,40.0,2025-03-25,+91-9959991931
+E1303,Noah,Lopez,noah.lopez303@acmecorp.com,Male,18/01/1981,2031-03-15,,Sales,Sales Manager,Active,Mumbai,56700.0,3.0,74.8,76.0,02 Mar 2025,+91-9266075317
+E1542,Ethan,Johnson,,f,1976-03-17,2021-11-23,,operations,Logistics Coordinator,Active,Bengaluru,62500.0,3.0,58.0,65.0,2024-12-11,+91-9336859660
+E1237,Aarav,Smith,aarav.smith237@acmecorp.com,Female,"December 09, 1999",2023-07-14,,Operations,Operations Associate,Active,Mumbai,USD 82800,5.0,72.2,6.0,null,N/A
+E1549,  ROHAN ,sharma  ,rohan.sharma549@acmecorp.com,m,2000-10-19,2024-02-23,30/06/2025,Sales,Sales Executive,Term,new york,77900.0,3.0,55.0,19.0,2024-05-12,+91-9938534621
+E1589,  WEI ,Gupta,wei.gupta589@acmecorp.com,Male,16/06/1975,2014-05-22,,Human Resources,Recruiter,Active,Mumbai,49500.0,3.0,56.0,71.0,02/11/2024,+91-9248441319
+E1514,Omar,Iyer,omar.iyer514@acmecorp.com,Male,07-10-1985,11-22-2015,,Engineering,Software Engineer,Active,Mumbai,72100.0,2.0,82.7,75.0,02-12-2025,+91-9715189812
+E1587,Arjun,Rao,arjun.rao587@acmecorp.com,Female,1999-11-14,2021-06-30,03 Feb 2025,Engineering,Senior Engineer,Terminated,Mumbai,103500.0,Needs Improvement,58.4,0.0,07/11/2024,+91-9655717998
+E1785,Diego,chen  ,diego.chen785@acmecorp.com,Male,1988-10-06,2024-07-28,,Engineering,Software Engineer,Active,Singapore,"$84,400",3.0,67.5,27.0,2024-08-31,+91-9306890011
+E1357,Priya,smith  ,priya.smith357acmecorp.com,male,15 Apr 1986,05-18-2023,,Operations,Operations Associate,Active,Bengaluru,67700.0,3.0,78.6,52.0,2024-09-10,+91-9574623659
+E1105,Omar,Wilson,omar.wilson105@acmecorp.com,male,"September 04, 1979",14 Jul 2012,,Finance,Accountant,Active,Bengaluru,63800.0,3.0,67.8,64.0,04-29-2025,+91-9406972273
+E1163,Ananya,Chen,ANANYA.CHEN163@ACMECORP.COM,Female,13/11/2000,2023-11-12,,Human Resources,HRBP,LOA,London,75100.0,4.0,62.7,45.0,16 Apr 2025,+91-9302042845
+E1558,Kavya,Menon,kavya.menon558@acmecorp.com,Male,31/01/1978,28 Nov 2014,,Marketing,Marketing Analyst,Actv,singapore,71800.0,3.0,41.7,41.0,"May 25, 2025",-
+E1942,Emma,Gupta,emma.gupta942@acmecorp.com,Female,"June 21, 1995","September 07, 2021",2022-04-09,Engineering,Tech Lead,Terminated,London,99800.0,3.0,98.0,51.0,"September 06, 2024",+91-9562741973
+E1127,Ethan,Lopez,ethan.lopez127@acmecorp.com,Male,1984-11-26,2023-02-27,,Engineering,QA Engineer,ACTIVE,London,Unknown,3.0,68.2,21.0,21/07/2024,+91-9953976298
+E1749,  ANANYA ,Iyer,ananya.iyer749@acmecorp.com,Male,24/06/1979,28/05/2013,,Operations,Logistics Coordinator,Active,NA,53500.0,N/A,62.2,26.0,2025-03-26,+91-9671217617
+E1954,CARLOS,Garcia,CARLOS.GARCIA954@ACMECORP.CON,Male,07/07/1974,2024-01-21,,Customer Support,Support Agent,active,Bengaluru,57600.0,Poor,72.9,19.0,08-11-2024,+91-9766355256
+E1527,Carlos,Kim,carlos.kim527@acmecorp.com,Non-Binary,08-08-1982,2018-09-05,,Customer Support,Customer Success Manager,Active,Bengaluru,41400.0,Unknown,49.5,?,14/04/2024,+91-9584321295
+E1376,Diego,Menon,diego.menon376@acmecorp.com,Male,11-26-1967,27/04/2012,,Customer Support,Customer Success Manager,Active,Hyderabad,49900.0,4.0,67.8,47.0,2024-04-12,+91-9754001161
+E1924,VIKRAM,smith  ,VIKRAM.SMITH924@ACMECORP.COM,Non-binary,08-13-1969,10 Jul 2014,,Engineering,Senior Engineer,Active,New York,"$106,700",3.0,70.4,7.0,05-25-2025,+91-9416955965
+E1941,Sneha,Wilson,sneha.wilson941@acmecorp.com,Female,"June 29, 1971","November 10, 2012",,Ops,Logistics Coordinator,Active,Hyderabad,68200.0,4.0,65.8,8.0,19/05/2025,+91-9714596607
+E1437,Mia,Tanaka,mia.tanaka437@acmecorp.com,MALE,1982-08-21,"March 18, 2019",,Sales,Sales Manager,On Leave,Mumbai,75700.0,3.0,54.1,0.0,01/10/2024,+91-9478460072
+E1031,Aarav,Lopez,aarav.lopez31@acmecorp.com,Female,1988-09-20,14 Mar 2020,,Customer Support,Support Agent,Active,London,47800.0,4.0,61.0,4.0,2024-01-06,+91-9709643822
+E1623,Wei,Davis,wei.davis623@acmecorp.com,Male,01-22-1976,2021-08-07,,Sales,Sales Manager,active,,72000.0,3.0,100.0,8.0,,+91-9261574191
+E1774,Carlos,Nair,carlos.nair774@acmecorp.com,,12 Dec 1980,2017-09-06,,Human Resources,HR Manager,Active,Mumbai,51700.0,5.0,73.3,49.0,"March 13, 2024",+91-9824310628
+E1951,Ananya,Iyer,ananya.iyer951@acmecorp.com,Female,09 Dec 1983,06/12/2019,,ENGINEERING,QA Engineer,Active,Bengaluru,"$121,900",2.0,66.3,13.0,2025-03-17,+91-9231673924
+E1653,Neha,Singh,neha.singh653@acmecorp.com,Female,18 Jul 1991,2022-03-23,,Eng,Senior Engineer,Active,London,98400.0,2.0,93.2,77.0,2024-09-19,
+E1112,  HIRO ,Patel,hiro.patel112@acmecorp.com,Non-binary,21/09/1986,11-24-2016,,Eng,Tech Lead,Active,Mumbai,100800.0,3.0,67.0,35.0,18 Feb 2024,+91-9956049679
+E1800,  FATIMA ,Smith,fatima.smith800@acmecorp.com,Male,26/12/1978,07-14-2013,,finance,Finance Manager,Active,Singapore,41200.0,3.0,84.6,28.0,N/A,+91-9473168061
+E1132,Ethan,Nair,ethan.nair132@acmecorp.com,Male,1989-11-27,12-12-2016,,Marketing,Content Strategist,Active,Singapore,"63,000 USD",3.0,83.1,68.0,2025-03-02,+91-9100929444
+E1598,Ethan,Menon,ethan.menon598@acmecorp.com,Male,1974-03-21,2017-06-08,,Customer Support,Customer Success Manager,Actv,Mumbai,42800.0,5.0,77.5,33.0,2024-11-24,+91-9943515360
+E1328,Ethan,Tanaka,ethan.tanaka328@acmecorp.com,m,1979-09-24,2021-01-09,,Marketing,Marketing Analyst,ACTIVE,London,68500.0,5.0,55.9,74.0,"January 13, 2024",+91-9223430084
+E1755,Priya,Wang,priya.wang755@acmecorp.com,Female,"February 01, 1983",2024-09-30,,Engineering,Tech Lead,Active,Singapore,95200.0,4.0,70.8,56.0,2024-09-18,?
+E1567,Vikram,taylor  ,vikram.taylor567@acmecorp.com,Female,24 Oct 1980,2016-08-03,,Human Resources,HR Manager,Actv,Hyderabad,33000.0,3.0,85.8,51.0,12 Jan 2024,+91-9443407722
+E1457,Liam,Khan,liam.khan457@acmecorp.com,m,"June 03, 1966",10/04/2014,,Sales,Sales Manager,Active,Hyderabad,82900.0,5.0,78.3,39.0,04-14-2024,n/a
+E1575,Ethan,Nair,ethan.nair575@acmecorp.com,MALE,1988-03-11,2018-05-25,14/08/2022,Sales,Sales Executive,Terminated,London,79300.0,3.0,84.5,?,09/12/2024,+91-9226075654
+E1261,Priya,Kim,priya.kim261@acmecorp.com,m,1971-09-25,2015-10-13,,Operations,Logistics Coordinator,Active,New York,USD 43400,3.0,50.0,75.0,14/07/2024,+91-9482306759
+E1294,Hiro,tanaka  ,hiro.tanaka294@acmecorp.com,Female,1996-01-18,12-16-2020,28/11/2024,Operations,Logistics Coordinator,Terminated,New York,69500.0,1.0,37.8,19.0,12 Jun 2025,+91-9324211265
+E1209,Wei,Reddy,wei.reddy209@acmecorp.com,Female,16/05/1994,10/09/2022,,Sales,Sales Executive,Active,Hyderabad,61200.0,0,62.1,22.0,"September 20, 2024",+91-9103209690
+E1472,Emma,reddy  ,emma.reddy472@acmecorp.com,Male,1999-06-07,2024-04-15,,Engineering,Senior Engineer,Active,Singapore,80200.0,Unknown,95.2,33.0,2024-12-17,+91-9232355012
+E1719,  FATIMA ,Patel,fatima.patel719@acmecorp.com,Female,1990-02-15,03-30-2015,,Support,Support Agent,Active,London,"$44,800",4.0,77.5,35.0,"August 01, 2024",+91-9971963237
+E1387,Sofia,Kim,sofia.kim387@acmecorp.com,m,27/04/1992,27/12/2014,,Customer Support,Customer Success Manager,Active,New York,38k,4.0,72.0,2.0,2025-04-01,+91-9771271162
+E1628,Kavya,Davis,kavya.davis628@acmecorp.com,Female,"December 28, 1975",10-16-2022,,Marketing,Content Strategist,Active,Mumbai,57600.0,,90.7,18.0,2025-01-02,+91-9914047000
+E1159,Emma,singh  ,emma.singh159@acmecorp.com,female,1965-07-13,"August 13, 2013",,Operations,Operations Manager,Active,New York,50100.0,3.0,61.6,,2024-05-24,+91-9559422698
+E1465,Sneha,Smith,sneha.smith465@acmecorp.com,Female,1983-06-07,2014-09-05,,Finance,Accountant,On Leave,Hyderabad,"56,500 USD",5.0,42.9,17.0,01/04/2025,+91-9184501415
+E1624,Rohan,Kim,rohan.kim624@acmecorp.com,Female,14/06/1964,"September 26, 2012",,Customer Support,Customer Success Manager,Active,Hyderabad,56800.0,5.0,77.8,46.0,"February 12, 2025",
+E1097,James,Chen,james.chen97@acmecorp.com,MALE,1992-10-18,09-13-2021,2025-06-30,Engineering,Tech Lead,Terminated,New York,108200.0,1.0,72.4,40.0,2024-01-31,n/a
+E1093,Sophia,Patel,sophia.patel93@acmecorp.com,male,1981-04-25,2020-01-09,,Sales,Sales Executive,active,Mumbai,65400.0,5.0,52.4,39.0,12 May 2025,+91-9648614121
+E1333,Fatima,Tanaka,fatima.tanaka333@acmecorp.com,Male,1973-08-30,05-26-2022,2025-04-09,customer support,Customer Success Manager,Terminated,London,"45,400 USD",4.0,86.8,42.0,17/08/2024,+91-9350881164
+E1452,Rahul,Brown,rahul.brown452@acmecorp.com,Female,19/03/1984,2024-11-09,,Finance,Accountant,Actv,New York,79200.0,4.0,58.1,37.0,2024-10-08,+91-9580131988
+E1279,Vikram,Chen,vikram.chen279@acmecorp.com,Male,1997-06-21,2021-09-03,,Operations,Logistics Coordinator,Active,Bengaluru,"$59,200",1.0,-,49.0,"July 13, 2024",+91-9700861238
+E1729,Lucas,Johnson,lucas.johnson729@acmecorp.com,Female,08 Nov 1984,2018-11-15,,Sales,Account Manager,Active,Hyderabad,76900.0,Outstanding,82.0,78.0,2025-01-15,
+E1186,Noah,Garcia,noah.garcia186@acmecorp.com,Male,12/03/1981,10/06/2022,2024-12-31,Engineering,Senior Engineer,Actv,Mumbai,93000.0,5.0,60.4,33.0,2024-11-29,+91-9595278797
+E1985,  HIRO ,martinez  ,hiro.martinez985@acmecorp.com,MALE,"March 04, 1984",2019-08-31,,Customer Support,Support Lead,Active,Mumbai,70500.0,4.0,88.0,8.0,12/03/2025,+91-9929396874
+E1794,Aarav,Taylor,aarav.taylor794@acmecorp.com,Female,1974-04-22,05-02-2023,2024-12-31,H.R.,HR Generalist,Active,Mumbai,73500.0,NA,71.3,1.0,2024-06-22,+91-9330658121
+E1458,  AVA ,singh  ,ava.singh458@acmecorp.com,Female,12-20-1970,08/10/2014,,Operations,Operations Manager,Active,Singapore,54700.0,3.0,48.1,67.0,08/09/2024,+91-9287247845
+E1224,Arjun,Wilson,arjun.wilson224@acmecorp.com,F,07-02-1992,11/04/2021,,Engineering,Senior Engineer,ACTIVE,New York,84100.0,3.0,93.7,40.0,2024-09-23,+91-9393354505
+E1014,  ANANYA ,Lopez,ananya.lopez14@acmecorp.com,Male,1985-07-27,2017-03-05,,Sales,Account Manager,Active,Singapore,"67,600 USD",5.0,63.9,35.0,2025-02-19,+91-9940676241
+E1170,Mei,Wang,mei.wang170@acmecorp.com,M,1994-02-23,21/05/2019,18/06/2022,Engineering,Software Engineer,Terminated,Bengaluru,74100.0,1.0,68.3,48.0,2024-07-21,+91-9204152065
+E1468,Yuki,Rao,yuki.rao468@acmecorp.com,Male,1983-04-03,2022-01-05,,Engineering,Software Engineer,Active,New York,109800.0,3.0,86.8,76.0,2024-11-22,
+E1410,Ava,Kumar,ava.kumar410@acmecorp.com,MALE,"November 27, 1993",28 Jun 2017,,Finance,Financial Analyst,Active,Bengaluru,"83,300 USD",3.0,84.2,20.0,"July 10, 2024",
+E1115,Sneha,Taylor,sneha.taylor115@acmecorp.com,Female,07 Feb 1971,2019-03-30,2023-09-05,operations,Operations Associate,Terminated,Singapore,44800.0,3.0,96.1,34.0,20 Sep 2024,+91-9365461129
+E1889,  OMAR ,Johnson,omar.johnson889@acmecorp.com,Female,1994-02-12,2015-03-22,13 Mar 2020,Finance,Accountant,Terminated,Bengaluru,81700.0,?,69.7,52.0,02-21-2025,+91-9482559282
+E1710,  VIKRAM ,Khan,vikram.khan710@acmecorp.com,Male,02/04/1983,2014-12-01,,Customer Support,Support Agent,Active,Singapore,n/a,99,84.9,24.0,27 Feb 2024,+91-9615949121
+E1760,Noah,iyer  ,noah.iyer760@acmecorp.com,m,1990-03-25,25/01/2019,,Finance,Accountant,active,Bengaluru,n/a,Needs Improvement,50.5,63.0,26/04/2025,+91-9510142532
+E1019,Wei,Lopez,wei.lopez19@acmecorp.com,Non-binary,1982-10-03,19 Feb 2020,,Marketing,Content Strategist,Active,Mumbai,85000.0,4.0,85.9,78.0,,+91-9283987524
+E1107,Mia,menon  ,mia.menon107@acmecorp.com,Male,1986-10-26,2013-04-19,,Engineering,Software Engineer,Active,Mumbai,97800.0,3.0,50.2,13.0,24/01/2024,+91-9597590844
+E1139,Sneha,Lopez,sneha.lopez139@acmecorp.com,Male,1970-10-23,2014-07-12,,Engineering,Senior Engineer,active,Singapore,76700.0,2.0,61.0,73.0,04-27-2025,+91-9548942134
+E1557,  SOFIA ,Kumar,sofia.kumar557@acmecorp.com,Female,08-03-1984,08-11-2021,24/03/2022,Sales,Sales Manager,Terminated,,61700.0,3.0,57.9,,17/05/2024,+91-9100934341
+E1236,Ethan,Reddy,ethan.reddy236@acmecorp.com,m,24 Apr 1986,29/10/2022,,Sales,Sales Executive,Active,singapore,64100.0,,72.7,51.0,10-06-2024,+91-9517119008
+E1456,Vikram,Taylor,vikram.taylor456@acmecorp.com,Female,"November 27, 1977",06/12/2018,12-16-2021,Customer Support,Customer Success Manager,Terminated,London,USD 42700,3.0,53.9,33.0,29 Jul 2024,+91-9370008823
+E1355,Liam,Johnson,liam.johnson355@acmecorp.com,Female,1995-05-10,14/12/2016,,Sales,Account Manager,Active,London,64200.0,4.0,89.9,9.0,02-05-2025,+91-9465504840
+E1724,Ethan,Khan,ethan.khan724@acmecorp.com,male,07/05/1975,20 Jul 2013,,Engineering,Tech Lead,Active,mumbai,65200.0,3.0,78.2,62.0,"January 16, 2025",
+E1965,Layla,Iyer,layla.iyer965@acmecorp.com,male,02 Jun 1979,2020-07-05,04-15-2021,Sales,Account Manager,Terminated,Singapore,84300.0,4.0,72.1,18.0,12 Aug 2024,+91-9338808330
+E1233,  NOAH ,Tanaka,noah.tanaka233@acmecorp.com,Male,12-20-1979,"January 26, 2013",,Marketing,Marketing Analyst,Active,,58800.0,3.0,68.1,39.0,2024-10-30,
+E1229,Neha,Reddy,neha.reddy229@acmecorp.com,Female,1975-02-09,01 Oct 2015,,Engineering,Tech Lead,Active,Mumbai,109900.0,,66.0,63.0,"November 01, 2024",+91-9131755599
+E1406,  HIRO ,Tanaka,hiro.tanaka406@acmecorp.com,MALE,1980-06-04,31/10/2018,,Engineering,Senior Engineer,Active,hyderabad,91400.0,4.0,55.6,14.0,05 Aug 2024,+91-9170681752
+E1423,Kavya,Chen,kavya.chen423@acmecorp.com,Female,1976-10-29,16 Aug 2021,,Human Resources ,HRBP,active,Singapore,63100.0,5.0,92.0,24.0,15/01/2024,+91-9292998251
+E1631,Liam,Iyer,liam.iyer631@acmecorp.com,FEMALE,"December 12, 1993",2021-07-26,,operations,Logistics Coordinator,LOA,Hyderabad,64600.0,3.0,79.9,26.0,2024-06-16,+91-9817076707
+E1319,  JAMES ,Nair,james.nair319@acmecorp.com,Female,14/10/1968,2018-02-17,,Support,Customer Success Manager,Active,Singapore,60600.0,3.0,,6.0,21 Jul 2024,+91-9637660954
+E1422,Sneha,Brown,sneha.brown422@acmecorp.com,Female,1971-07-12,2015-04-21,2019-10-09,Human Resources,HR Generalist,Terminated,London,56900.0,null,85.6,63.0,01/02/2024,+91-9109837518
+E1610,Fatima,Kumar,fatima.kumar610@acmecorp.com,m,08-11-1969,29/05/2013,,marketing,Brand Manager,Active,Bengaluru,61k,,?,49.0,01-09-2024,+91-9445096792
+E1449,Kavya,Patel,kavya.patel449@acmecorp.com,Male,22/05/1989,03-07-2021,,Marketing,Marketing Analyst,On Leave,Hyderabad,USD 70100,Meets Expectations,70.6,35.0,09 Nov 2024,+91-9707317424
+E1947,Carlos,taylor  ,carlos.taylor947@acmecorp.com,M,31 Aug 1976,2019-02-17,,Operations,Operations Manager,Active,Singapore,54300.0,Exceeds Expectations,73.9,24.0,08-16-2024,N/A
+E1450,Diego,Chen,diego.chen450@acmecorp.com,Female,1971-06-03,"March 18, 2013",,Human Resources,HRBP,Active,Bengaluru,"$53,300",3.0,58.0,14.0,2024-07-07,+91-9221203900
+E1687,Emma,Kim,emma.kim687@acmecorp.com,Female,1983-03-05,2017-08-10,,customer support,Support Lead,Active,new york,56100.0,3.0,61.1,62.0,2025-06-18,+91-9246146818
+E1059,Mia,Johnson,mia.johnson59@acmecorp.com,,1982-01-08,2015-03-31,,Engineering,Senior Engineer,Active,Mumbai,62k,2.0,88.0,75.0,07 Mar 2024,
+E1682,Ethan,Chen,ethan.chen682@acmecorp.com,Male,1986-04-17,22/07/2015,,Human Resources,Recruiter,Active,Hyderabad,92200.0,3.0,64.0,49.0,30 Jan 2024,+91-9609345991
+E1817,Kavya,Menon,kavya.menon817@acmecorp.com,Male,30/09/1973,03/02/2014,,Sales,Sales Manager,Active,new york,93800.0,5.0,59.3,78.0,15 Feb 2024,+91-9780533126
+E1812,Omar,Johnson,omar.johnson812@acmecorp.com,Female,1992-08-15,09 Feb 2022,,customer support,Support Agent,Active,Bengaluru,"$53,500",4.0,49.6,30.0,05/10/2024,+91-9488428611
+E1904,Hiro,garcia  ,hiro.garcia904@acmecorp.com,Male,23/12/1992,2016-05-25,2020-06-24,Support,Support Lead,Terminated,Hyderabad,69900.0,5.0,71.5,50.0,16 Apr 2024,+91-9867458800
+E1116,Sneha,Garcia,sneha.garcia116acmecorp.com,Male,02-01-1997,2020-04-26,,Operations,Logistics Coordinator,Active,London,58300.0,3.0,89.9,36.0,2024-02-12,+91-9893303973
+E1068,Ava,Singh,ava.singh68@acmecorp.com,Male,03/11/1979,2019-12-31,,Human Resources,Recruiter,Active,London,"$38,200",4.0,84.8,58.0,2024-12-10,+91-9911240416
+E1661,Sofia,Khan,sofia.khan661@acmecorp.com,Male,2015-06-01,2014-09-20,,Cust. Support,Customer Success Manager,active,Singapore,48400.0,,65.8,40.0,2024-11-25,+91-9225589299
+E1819,Sofia,Wilson,sofia.wilson819@acmecorp.com,Female,1987-11-02,10-03-2020,,Engineering,QA Engineer,Active,Hyderabad,61100.0,2.0,60.5,14.0,"January 10, 2024",+91-9205569492
+E1409,Noah,Wang,noah.wang409@acmecorp.com,Male,1982-03-23,27 Feb 2012,,Customer Support,Support Agent,Active,hyderabad,50000.0,2.0,,58.0,2024-10-23,+91-9740345293
+E1371,Fatima,singh  ,fatima.singh371@acmecorp.com,FEMALE,1974-11-19,24/04/2023,2025-01-26,Engineering,Tech Lead,Terminated,Bengaluru,96000.0,Unknown,63.6,41.0,2024-04-17,
+E1392,Neha,Iyer,neha.iyer392@acmecorp.com,Male,11 Sep 1982,29/05/2022,30 Jun 2025,MKTG,Content Strategist,Terminated,New York,61500.0,3.0,-,16.0,N/A,+91-9573749274
+E1791,Emma,Garcia,emma.garcia791@acmecorp.com,Female,1995-07-24,18 May 2019,,Sales Dept,Sales Executive,Active,London,68900.0,3.0,65.9,28.0,2025-05-01,+91-9765219019
+E1993,  MEI ,Reddy,mei.reddy993@acmecorp.com,f,1967-07-17,2015-10-21,,Engineering,Tech Lead,Active,New York,80800.0,3.0,76.8,52.0,09-02-2024,+91-9847744160
+E1539,Lucas,Wilson,lucas.wilson539@acmecorp.com,f,05/05/1993,2031-03-15,,Operations,Operations Manager,Active,New York,81100.0,3.0,79.4,13.0,25 Sep 2024,+91-9828523570
+E1037,Noah,Davis,noah.davis37@acmecorp.com,M,01 Jul 1992,12-20-2020,,Sales,Sales Executive,Active,null,USD 55500,3.0,77.1,5.0,2024-10-20,+91-9496640356
+E1979,Diego,Taylor,diego.taylor979@acmecorp.com,FEMALE,14/06/1982,2021-09-08,,Engineering,Senior Engineer,Active,singapore,92800.0,4.0,65.2,12.0,"March 16, 2024",+91-9226389008
+E1401,Ava,Garcia,ava.garcia401@acmecorp.com,Male,1997-04-30,07 Mar 2023,,Customer Support,Support Lead,Active,Bengaluru,38600.0,4.0,39.5,32.0,"June 17, 2025",+91-9381602202
+E1106,Mei,Nair,NA,Male,1982-06-03,"June 07, 2021",2025-06-30,Sales,Sales Manager,Terminated,London,55k,3.0,64.0,24.0,06 Jun 2024,+91-9731645283
+E1447,Olivia,brown  ,olivia.brown447@acmecorp.com,,02-27-1989,11-18-2018,,Marketing,Content Strategist,Active,Mumbai,66700.0,1.0,80.2,42.0,2024-04-30,+91-9717708349
+E1351,Vikram,Tanaka,Unknown,Female,04-05-1989,22/08/2018,,Engineering,Tech Lead,Active,London,61200.0,null,70.2,62.0,2024-04-11,+91-9324589424
+E1356,Kavya,Wang,kavya.wang356@acmecorp.com,F,01 Mar 1984,14 Oct 2012,,Operations,Operations Manager,ACTIVE,Bengaluru,64900.0,3.0,65.3,19.0,2024-03-10,N/A
+E1323,Ananya,Kim,ANANYA.KIM323@ACMECORP.COM,Male,1995-08-20,2018-07-05,,Sales,Account Manager,Active,New York,,5.0,66.3,70.0,2025-03-27,+91-9990418468
+E1683,  CARLOS ,Martinez,carlos.martinez683@acmecorp.com,Male,27/12/1992,16 Mar 2024,,Sales,Sales Manager,Active,London,75000.0,99,83.0,72.0,2024-06-13,+91-9414716918
+E1251,  SOFIA ,Kim,sofia.kim251@acmecorp.com,Male,17 Jan 1983,"July 30, 2014",,Cust. Support,Support Lead,Active,London,30000.0,4.0,84.6,48.0,2025-02-03,+91-9836693992
+E1689,Noah,Singh,noah.singh689@acmecorp.com,Male,2015-06-01,2021-09-18,,marketing,Brand Manager,Active,London,66500.0,6,40.2,45.0,2024-11-30,+91-9264072791
+E1523,  ETHAN ,reddy  ,ethan.reddy523@acmecorp.com,Female,1972-02-13,10 Aug 2016,2020-06-21,MKTG,Content Strategist,Terminated,Hyderabad,62100.0,3.0,74.3,NA,N/A,+91-9952854734
+E1708,Liam,Taylor,liam.taylor708@acmecorp.com,FEMALE,24/09/1983,11-23-2015,,Sales,Sales Manager,Active,new york,"60,700 USD",0,57.5,66.0,"June 06, 2024",
+E1390,Diego,Nair,diego.nair390@acmecorp.com,Male,1969-05-17,03/04/2019,,Marketing,Content Strategist,Active,New York,57500.0,5.0,69.6,43.0,17/03/2025,+91-9721541549
+E1055,Ananya,Taylor,ananya.taylor55@acmecorp.com,Male,19 Feb 1970,2017-09-04,,Operations,Operations Manager,Active,New York,60200.0,3.0,,17.0,2024-01-06,+91-9990940160
+E1215,Layla,Tanaka,layla.tanaka215@acmecorp.com,Female,03-11-1994,2024-06-19,,finance,Financial Analyst,Active,New York,51100.0,3.0,78.5,60.0,2024-10-03,
+E1338,Diego,Gupta,diego.gupta338@acmecorp.com,Male,1968-05-24,2013-02-13,,Engineering,Software Engineer,Active,Hyderabad,85400.0,Unknown,54.0,31.0,06/10/2024,+91-9231923892
+E1756,Sneha,Gupta,sneha.gupta756@acmecorp.com,Male,1991-12-02,26 May 2019,,ENGINEERING,Tech Lead,active,Mumbai,95200.0,3.0,59.9,27.0,08-29-2024,+91-9919951446
+E1521,Hiro,gupta  ,hiro.gupta521acmecorp.com,MALE,03/01/1980,10-18-2021,,Engineering,Software Engineer,Active,Mumbai,"$85,400",3.0,78.8,40.0,2025-01-18,+91-9500570670
+E1056,Aarav,Martinez,aarav.martinez56@acmecorp.com,Female,03-18-1978,"October 01, 2018",,Sales,Sales Manager,Active,London,USD 61000,4.0,83.7,1.0,03-04-2024,Unknown
+E1578,Rahul,Davis,rahul.davis578@acmecorp.com,FEMALE,1971-05-11,10 Nov 2017,,Operations,?,Active,Bengaluru,47600.0,4.0,69.5,61.0,2025-01-19,+91-9809914439
+E1429,Mia,Taylor,mia.taylor429@acmecorp.com,Female,27/05/1977,2017-02-09,09-05-2022,Operations,Operations Associate,Terminated,London,63700.0,4.0,94.6,4.0,2025-06-23,+91-9149247933
+E1169,Mia,Martinez,N/A,Female,1995-04-18,30/03/2024,,Customer Support,Customer Success Manager,active,London,57300.0,2.0,75.0,23.0,2024-01-27,+91-9890512144
+E1291,Olivia,Wang,olivia.wang291@acmecorp.com,Male,1984-11-17,2014-12-07,2024-12-31,Human Resources ,Recruiter,active,Hyderabad,55100.0,5.0,,64.0,06-18-2024,+91-9203156370
+E1181,Aarav,Wilson,aarav.wilson181@acmecorp.com,Male,1972-06-23,29/05/2012,2024-12-31,Customer Support,Support Agent,Active,Singapore,"$52,300",5.0,74.5,12.0,28 Apr 2024,+91-9263159759
+E1053,Sofia,Chen,SOFIA.CHEN53@ACMECORP.COM,Male,13/09/1985,"August 03, 2018",,Finance,Finance Manager,Active,London,46100.0,1.0,82.2,56.0,12/06/2024,+91-9368243133
+E1666,Diego,Davis,diego.davis666@acmecorp.com,FEMALE,1994-12-30,2019-08-19,"December 28, 2023",operations,Operations Associate,terminated,Bengaluru,81000.0,4.0,77.0,32.0,2024-12-04,+91-9206179318
+E1919,  DIEGO ,Menon,diego.menon919acmecorp.con,null,1991-11-23,2024-02-02,,Marketing,Content Strategist,Active,London,"$64,000",3.0,60.7,n/a,2025-03-10,+91-9354418961
+E1346,Diego,Wang,diego.wang346@acmecorp.com,Female,10 Apr 1996,08-23-2021,,Customer Support,Support Agent,Active,New York,52100.0,2.0,75.8,6.0,31/03/2025,+91-9456391623
+E1910,Aarav,Tanaka,aarav.tanaka910@acmecorp.con,Male,1980-10-28,22/11/2024,,Ops,Operations Associate,Active,Hyderabad,46500.0,5.0,51.8,64.0,27/03/2024,+91-9237017106
+E1151,Ananya,Davis,ananya.davis151@acmecorp.com,Female,1969-12-09,2017-03-24,,Customer Support,Support Agent,Active,london,45800.0,2.0,74.3,32.0,"April 28, 2024",+91-9845091388
+E1452,Rahul,Brown,rahul.brown452@acmecorp.com,Female,19/03/1984,2024-11-09,,Finance,Accountant,Actv,New York,79200.0,4.0,58.1,37.0,2024-10-08,+91-9580131988
+E1230,Omar,garcia  ,omar.garcia230@acmecorp.com,Female,22 Jul 1978,"September 11, 2020",,Engineering,QA Engineer,Active,Singapore,85900.0,4.0,66.0,54.0,06 Apr 2024,+91-9379369204
+E1554,Sophia,Kim,sophia.kim554@acmecorp.com,F,14 Jul 1982,2021-03-20,2024-12-31,Human Resources,HRBP,Active,Mumbai,79700.0,3.0,52.3,12.0,,+91-9807746413
+E1820,Sneha,Silva,sneha.silva820@acmecorp.com,Female,1988-10-13,05 Nov 2019,,Human Resources,HR Manager,Active,New York,75800.0,4.0,68.3,43.0,15/10/2024,+91-9208731348
+E1613,Noah,Martinez,noah.martinez613@acmecorp.com,Male,12-21-1993,27/09/2015,,Customer Support,Support Lead,Active,new york,45700.0,1.0,82.8,56.0,2024-04-18,+91-9721199609
+E1730,James,Brown,james.brown730@acmecorp.com,Male,"March 01, 1989",2018-12-23,,Engineering,Tech Lead,Actv,Hyderabad,107400.0,4.0,77.7,49.0,2025-02-06,+91-9968587450
+E1735,Carlos,Smith,carlos.smith735@acmecorp.com,m,04-21-1966,19 Mar 2013,,Finance,Accountant,Active,Singapore,47900.0,2.0,33.7,29.0,2024-07-26,+91-9688199218
+E1911,Lucas,Khan,lucas.khan911@acmecorp.com,Female,1965-03-28,19 May 2014,2024-12-31,Customer Support,Support Agent,Active,London,45900.0,3.0,52.4,67.0,2025-02-19,+91-9418862574
+E1479,Mia,wang  ,mia.wang479@acmecorp.com,F,1977-04-20,2013-01-18,,Sales,Sales Executive,Active,Singapore,"$59,900",2.0,77.5,68.0,2024-06-16,+91-9312349450
+E1188,Ava,Davis,ava.davis188@acmecorp.com,Female,1988-08-10,21 Mar 2022,,Operations,Operations Manager,Active,singapore,"56,100 USD",3.0,59.2,53.0,2024-04-07,+91-9681001179
+E1388,Sneha,Martinez,sneha.martinez388@acmecorp.com,Male,07 Oct 1988,07-30-2016,,Engineering,Tech Lead,Active,Bengaluru,88400.0,4.0,66.7,67.0,11/04/2025,+91-9279779999
+E1950,Mia,Rao,mia.rao950@acmecorp.com,female,1976-03-16,2014-09-03,,SALES,Sales Executive,Active,Bengaluru,58600.0,5.0,73.9,42.0,20/12/2024,+91-9409024924
+E1832,Noah,davis  ,noah.davis832@acmecorp.com,F,1976-01-12,2018-09-06,,Sales,Sales Executive,Active,Mumbai,85200.0,N/A,55.1,72.0,08/09/2024,+91-9711301988
+E1888,Sophia,Patel,sophia.patel888@acmecorp.com,Male,07-23-1994,03-22-2016,,Engg.,Software Engineer,Active,New York,120700.0,3.0,,28.0,15 May 2025,+91-9196119840
+E1185,James,Menon,james.menon185@acmecorp.com,F,02 Nov 1989,2019-12-24,,Finance,Accountant,Active,Hyderabad,72700.0,2.0,72.4,14.0,05/03/2024,+91-9785202746
+E1534,  YUKI ,Smith,yuki.smith534@acmecorp.com,Male,1987-09-27,24/03/2022,,Human Resources ,HRBP,Actv,Bengaluru,63000.0,3.0,78.8,n/a,2025-04-28,null
+E1043,James,Smith,james.smith43@acmecorp.com,Male,1977-10-24,2019-08-10,2009-01-01,engineering,QA Engineer,Terminated,Mumbai,,3.0,78.4,13.0,09/02/2024,+91-9714552281
+E1440,Lucas,Khan,lucas.khan440@acmecorp.com,Male,11/04/1983,05 Mar 2019,,Operations,Operations Manager,Active,New York,"$52,200",4.0,68.7,7.0,2024-04-06,+91-9322776203
+E1751,  ANANYA ,Brown,ananya.brown751@acmecorp.com,Non-Binary,24/05/1985,08-24-2013,,Engineering,Software Engineer,Active,Bengaluru,9500000.0,3.0,79.6,51.0,02/08/2024,+91-9869728311
+E1638,James,davis  ,james.davis638@acmecorp.com,Male,24 Jan 1991,2014-08-17,,Operations,Operations Associate,Active,Bengaluru,39100.0,Needs Improvement,76.9,28.0,2025-05-25,+91-9464165759
+E1142,Sneha,Iyer,sneha.iyer142@acmecorp.com,Male,1982-12-03,2019-10-27,2024-02-01,customer support,Customer Success Manager,terminated,Mumbai,58900.0,2.0,90.6,43.0,08-05-2024,+91-9567163965
+E1995,Mei,Reddy,mei.reddy995@acmecorp.com,Female,20 May 1982,2023-07-21,,Sales,Account Manager,Active,London,71100.0,3.0,69.9,2.0,2024-05-03,+91-9288385428
+E1793,Emma,Kumar,emma.kumar793@acmecorp.com,Male,1980-08-22,2021-02-24,,Human Resources,HR Manager,active,New York,35400.0,3.0,74.8,35.0,2025-04-14,+91-9294026024
+E1839,Neha,Chen,neha.chen839@acmecorp.com,M,1995-06-03,2023-06-16,,Sales Dept,Sales Manager,Active,Singapore,66100.0,4.0,71.6,,17 Nov 2024,+91-9737767237
+E1352,Layla,Kumar,layla.kumar352@acmecorp.com,Female,1984-06-21,2014-02-26,,Marketing,Brand Manager,active,?,68200.0,3.0,69.0,15.0,,+91-9174360040
+E1317,Ethan,Patel,ethan.patel317@acmecorp.com,male,1975-11-19,2017-03-06,06-02-2018,Finance,Financial Analyst,Terminated,Singapore,USD 74700,5.0,55.6,41.0,09 Aug 2024,+91-9864831410
+E1322,Ava,Smith,,Male,28 Feb 1984,10/12/2014,,Engineering,Senior Engineer,Active,Singapore,53300.0,Meets Expectations,64.8,40.0,05 Nov 2024,+91-9324821888
+E1448,Diego,Khan,diego.khan448@acmecorp.com,Male,05-18-1986,2015-05-03,,Human Resources,HRBP,Active,London,56800.0,4.0,,55.0,2025-03-13,+91-9837140070
+E1829,James,Reddy,james.reddy829@acmecorp.com,Male,1969-08-10,28/09/2016,,Engineering,Software Engineer,Active,New York,68000.0,5.0,64.1,12.0,08 Aug 2024,+91-9859843123
+E1667,Liam,johnson  ,liam.johnson667@acmecorp.com,Male,1974-02-17,31/10/2012,,Cust. Support,Customer Success Manager,Active,Bengaluru,43500.0,4.0,63.2,39.0,2024-06-01,+91-9998984519
+E1737,JAMES,Chen,JAMES.CHEN737@ACMECORP.COM,FEMALE,1971-06-07,21/02/2019,,ENGINEERING,Software Engineer,Active,London,95k,4.0,62.1,49.0,17/04/2024,+91-9569772857
+E1753,Hiro,Rao,hiro.rao753@acmecorp.com,Female,06/10/1988,2013-11-26,,Sales,Account Manager,Active,singapore,92400.0,2.0,69.9,8.0,2024-02-06,
+E1329,Priya,Menon,priya.menon329@acmecorp.com,Male,"May 30, 2000",2021-09-08,,Engineering,Software Engineer,Active,London,112400.0,4.0,65.1,23.0,11/05/2024,+91-9162656701
+E1818,Carlos,Khan,carlos.khan818@acmecorp.com,f,19/04/1989,2013-07-27,,Marketing,Marketing Analyst,Active,Singapore,58600.0,4.0,75.1,22.0,2024-07-11,+91-9463011499
+E1150,James,Rao,james.rao150@acmecorp.com,FEMALE,1968-09-29,02-17-2013,,Operations,Operations Associate,Active,Hyderabad,61000.0,3.0,75.5,5.0,10 May 2024,+91-9284051047
+E1635,Ava,Johnson,ava.johnson635@acmecorp.com,Male,1989-03-30,11 Nov 2017,,Engineering,Software Engineer,Active,London,108400.0,3.0,72.9,45.0,11/09/2024,+91-9561916223
+E1067,Mia,Johnson,mia.johnson67@acmecorp.con,Male,02/04/1974,2014-03-31,,Engineering,Tech Lead,Active,mumbai,92100.0,3.0,96.1,18.0,"September 18, 2024",+91-9593004197
+E1797,  CARLOS ,menon  ,carlos.menon797@acmecorp.com,Female,25 Jan 1983,05 Dec 2018,,Engineering,QA Engineer,Active,New York,99200.0,2.0,84.1,13.0,"January 10, 2025",+91-9533474754
+E1681,Fatima,Garcia,fatima.garcia681@acmecorp.com,Female,31 Mar 1986,2021-11-05,,Engineering,Software Engineer,active,Bengaluru,,Unknown,84.6,56.0,15/08/2024,+91-9135445058
+E1579,Kavya,Taylor,kavya.taylor579@acmecorp.com,f,25/07/1970,28/09/2019,,Engineering,QA Engineer,Active,Bengaluru,"$100,000",4.0,76.4,3.0,2024-03-18,+91-9651044944
+E1464,Hiro,Rao,hiro.rao464@acmecorp.com,m,04/02/1985,2014-04-19,2017-10-08,marketing,Content Strategist,Terminated,new york,64400.0,4.0,70.2,15.0,2024-02-01,+91-9129909846
+E1673,Aarav,Rao,aarav.rao673@acmecorp.com,Male,1995-07-09,09/12/2016,,Finance,Accountant,Active,Mumbai,76200.0,3.0,66.4,23.0,06-21-2025,+91-9648267357
+E1327,Sophia,Sharma,sophia.sharma327@acmecorp.com,Female,1991-01-21,08-16-2022,,Sales,Sales Executive,Active,london,"$49,900",5.0,65.6,58.0,2024-02-05,+91-9161659133
+E1713,Hiro,Garcia,hiro.garcia713@acmecorp.com,Male,1973-09-14,27/01/2020,,Customer Support,Support Lead,ACTIVE,Bengaluru,,4.0,55.6,38.0,25 Feb 2025,+91-9703102372
+E1881,Neha,Reddy,neha.reddy881@acmecorp.com,f,29 Aug 1969,"September 23, 2018",,MKTG,Marketing Analyst,ACTIVE,New York,62800.0,3.0,55.1,42.0,2025-05-31,+91-9485779520
+E1563,Fatima,Iyer,fatima.iyer563@acmecorp.com,Female,"November 17, 1969",2019-07-13,,Marketing,Content Strategist,Active,Singapore,64200.0,3.0,93.0,18.0,03 Jan 2025,+91-9431910467
+E1870,  ARJUN ,Tanaka,arjun.tanaka870@acmecorp.com,Female,1971-08-02,2020-06-09,20/05/2021,Operations,Operations Associate,Terminated,Bengaluru,48600.0,-,79.6,52.0,"May 13, 2024",+91-9700435609
+E1981,Wei,Kumar,WEI.KUMAR981@ACMECORP.COM,Male,07-24-1971,2013-02-04,,Ops,Operations Associate,Active,Bengaluru,"$64,000",4.0,64.0,39.0,2024-11-05,+91-9698690083
+E1694,Liam,reddy  ,liam.reddy694@acmecorp.com,Male,30 Jan 1994,20 Nov 2020,,Customer Support,Customer Success Manager,Active,singapore,49900.0,3.0,59.1,59.0,01-11-2025,+91-9299332732
+E1986,Sophia,patel  ,sophia.patel986@acmecorp.com,Female,1985-02-21,09/12/2018,,Engineering,QA Engineer,Active,Bengaluru,88600.0,3.0,63.8,13.0,"September 09, 2024",+91-9824130525
+E1640,  VIKRAM ,Iyer,VIKRAM.IYER640@ACMECORP.COM,Male,27 Jul 1987,2021-11-07,,Finance,Accountant,Actv,New York,75300.0,2.0,N/A,62.0,2024-07-03,+91-9595992700
+E1633,Vikram,khan  ,vikram.khan633@acmecorp.com,M,05-30-1966,2014-11-19,,Engineering,QA Engineer,Active,London,109000.0,3.0,69.6,24.0,2025-06-05,+91-9218844813
+E1955,  CARLOS ,Kumar,carlos.kumar955@acmecorp.com,m,03 Apr 2001,2022-09-04,,Cust. Support,Customer Success Manager,ACTIVE,Hyderabad,59700.0,,61.5,44.0,02-21-2025,+91-9775819632
+E1131,  SOPHIA ,Wilson,sophia.wilson131@acmecorp.com,Male,1995-12-17,12/01/2024,,Customer Support,,Actv,Singapore,35800.0,4.0,64.6,6.0,28/02/2024,+91-9536868047
+E1826,Omar,Brown,omar.brown826@acmecorp.com,Female,09 Aug 1970,07 May 2017,"March 22, 2020",Marketing,Content Strategist,Terminated,Bengaluru,73200.0,3.0,32.8,1.0,2024-04-28,+91-9383704521
+E1296,Lucas,brown  ,lucas.brown296@acmecorp.com,Female,18 May 1975,"November 08, 2023",,Customer Support,Support Agent,Active,London,62800.0,4.0,55.8,78.0,2025-03-30,+91-9820650673
+E1283,Neha,Lopez,neha.lopez283@acmecorp.com,Female,12-17-1993,16 Jan 2024,,Engineering,Tech Lead,active,hyderabad,72600.0,1.0,40.7,40.0,N/A,+91-9970257711
+E1882,Ananya,Wilson,ananya.wilson882@acmecorp.com,Female,,2014-07-21,,Customer Support,Support Lead,ACTIVE,New York,30200.0,3.0,100.0,76.0,08 Oct 2024,+91-9155667903
+E1417,Lucas,Taylor,lucas.taylor417@acmecorp.com,Female,1972-10-07,2016-08-12,28 Mar 2023,Operations,Operations Associate,Term,Singapore,76900.0,4.0,67.8,4.0,07 Mar 2024,+91-9671770669
+E1991,Sneha,Wilson,sneha.wilson991@acmecorp.com,Male,22/02/1992,02/10/2021,,Operations,Operations Manager,Actv,Bengaluru,54k,3.0,74.2,69.0,09/03/2025,+91-9816122714
+E1130,Diego,Tanaka,diego.tanaka130@acmecorp.com,Female,22/08/1970,2013-10-16,,Engineering,QA Engineer,Active,bengaluru,71300.0,4.0,68.1,42.0,01/01/2024,+91-9207230547
+E1706,Rohan,Gupta,rohan.gupta706@acmecorp.com,Female,17 Jun 1990,17 Jun 2020,,Ops,Logistics Coordinator,Active,Mumbai,87400.0,1.0,51.5,26.0,23/06/2024,+91-9133621765
+E1781,  NOAH ,Kumar,noah.kumar781@acmecorp.con,Female,1970-07-21,03 Dec 2016,,customer support,Customer Success Manager,Actv,Hyderabad,41000.0,3.0,68.5,26.0,12-09-2024,NA
+E1114,Kavya,Singh,kavya.singh114@acmecorp.com,male,07-24-1983,"July 22, 2020",,Engineering,QA Engineer,Active,New York,70100.0,3.0,83.8,6.0,2024-06-05,+91-9581887418
+E1612,Aarav,Davis,aarav.davis612@acmecorp.com,Female,02-25-1991,2021-10-13,2024-12-31,Customer Support,Support Agent,Terminated,Hyderabad,30900.0,Meets Expectations,72.1,0.0,10 Mar 2024,+91-9944467741
+E1963,Neha,Rao,neha.rao963@acmecorp.com,Non-binary,1974-02-16,2018-02-21,,Engineering,Software Engineer,Active,Singapore,87500.0,3.0,70.1,41.0,2025-02-23,+91-9266337100
+E1581,Mei,nair  ,mei.nair581@acmecorp.com,Male,1972-07-11,07-18-2013,,Sales,Account Manager,On Leave,Singapore,78300.0,3.0,53.4,73.0,2024-04-14,+91-9191522636
+E1867,Noah,Kim,noah.kim867@acmecorp.com,Female,04-13-1980,2022-05-16,,Operations,Operations Associate,Active,Bengaluru,73300.0,2.0,100.0,58.0,05 Jul 2024,+91-9593493372
+E1427,  AVA ,smith  ,ava.smith427@acmecorp.com,MALE,1987-07-13,10 Oct 2013,,Operations,Operations Manager,active,Mumbai,60100.0,1.0,77.8,50.0,05 Nov 2024,N/A
+E1271,Rohan,patel  ,rohan.patel271@acmecorp.com,f,1996-02-20,12-29-2022,,Engineering,Senior Engineer,Active,London,94500.0,4.0,57.2,6.0,25/02/2025,+91-9857030871
+E1525,Arjun,Khan,arjun.khan525@acmecorp.com,Female,1984-09-21,2020-06-04,,Engineering,Senior Engineer,Active,Bengaluru,90000.0,5.0,48.1,40.0,2024-10-18,+91-9935358667
+E1313,  KAVYA ,Lopez,kavya.lopez313@acmecorp.com,Male,1970-08-15,"December 24, 2019",,Engineering,Software Engineer,Active,New York,124200.0,3.0,79.7,35.0,06-14-2024,+91-9528892761
+E1377,Hiro,Sharma,hiro.sharma377acmecorp.com,Female,20/06/1969,2017-01-14,,Sales,Sales Executive,Active,New York,66700.0,2.0,63.7,30.0,26 Apr 2025,+91-9208402519
+E1518,Wei,Wang,wei.wang518@acmecorp.com,Male,1972-05-05,01/01/2014,,Human Resources,HR Generalist,Active,Bengaluru,79600.0,1.0,97.3,27.0,08 Mar 2024,+91-9369269066
+E1855,Ananya,Iyer,ananya.iyer855@acmecorp.com,Female,15/09/1988,21/11/2014,,Sales,Sales Executive,Active,New York,?,3.0,80.6,74.0,2025-06-03,+91-9138774364
+E1428,Rohan,Khan,rohan.khan428@acmecorp.com,Male,1984-07-06,01-27-2014,2020-10-14,Human Resources,HRBP,TERMINATED,New York,44600.0,3.0,65.7,52.0,"October 16, 2024",+91-9449776558
+E1284,Rohan,Rao,rohan.rao284@acmecorp.com,Male,1992-03-18,2014-09-17,,MKTG,Brand Manager,Active,New York,72900.0,1.0,69.1,36.0,13/07/2024,+91-9717549716
+E1129,Rohan,johnson  ,rohan.johnson129@acmecorp.com,Female,05/11/1974,03/08/2013,,marketing,Marketing Analyst,Active,New York,59700.0,3.0,67.6,66.0,18 Oct 2024,+91-9616845802
+E1395,Neha,Singh,neha.singh395@acmecorp.com,FEMALE,1973-06-16,"March 19, 2015",,Sales,Account Manager,Active,Singapore,61300.0,5.0,58.2,1.0,,+91-9939241756
+E1916,Lucas,Johnson,lucas.johnson916@acmecorp.com,,22 Apr 1970,18 Apr 2015,,Human Resources,HR Manager,ACTIVE,Singapore,67600.0,3.0,61.0,71.0,NA,+91-9972123562
+E1393,Liam,Martinez,liam.martinez393@acmecorp.com,Female,1992-10-06,2024-08-17,,Finance,Accountant,Active,Bengaluru,80700.0,3.0,51.3,48.0,2024-12-25,+91-9935516499
+E1326,Rohan,Gupta,rohan.gupta326@acmecorp.com,Female,06 Apr 1979,08 Mar 2022,,Operations,Operations Manager,Active,London,69600.0,4.0,66.3,1.0,2024-03-03,+91-9763979405
+E1884,Layla,Gupta,layla.gupta884@acmecorp.com,Male,1991-09-29,10 Dec 2020,2025-06-30,Engineering,Senior Engineer,Terminated,Singapore,"108,900 USD",Exceeds Expectations,47.7,16.0,2024-05-14,+91-9185131229
+E1210,  HIRO ,Singh,hiro.singh210@acmecorp.com,F,08-04-1974,15 Nov 2023,,Finance,Finance Manager,Active,New York,"$70,800",4.0,72.9,40.0,2024-12-10,+91-9256100515
+E1668,Diego,Wang,diego.wang668@acmecorp.com,Male,1966-06-19,12-23-2012,,ENGINEERING,Software Engineer,Active,London,102200.0,3.0,56.4,5.0,2024-04-10,+91-9373800206
+E1650,Wei,Davis,wei.davis650@acmecorp.com,Female,04/07/1972,2019-12-10,,Sales,Sales Manager,Active,New York,74900.0,3.0,89.1,7.0,"June 09, 2025",+91-9736418051
+E1179,Neha,Nair,neha.nair179@acmecorp.com,Male,28/07/1978,15/10/2021,06-30-2025,Operations,Operations Manager,Terminated,Bengaluru,55900.0,4.0,85.2,7.0,11 May 2024,+91-9702684377
+E1721,Emma,Chen,emma.chen721@acmecorp.com,Male,1977-07-18,"July 16, 2013",,Sales,Sales Manager,Active,Mumbai,73000.0,3.0,73.9,26.0,2024-12-04,+91-9296064776
+E1040,Fatima,Johnson,fatima.johnson40@acmecorp.com,m,1986-10-31,06-16-2012,2009-01-01,Sales,Sales Executive,Terminated,Singapore,62900.0,5.0,74.8,73.0,08-27-2024,+91-9577202400
+E1306,Rahul,Gupta,rahul.gupta306@acmecorp.com,Male,1997-07-24,22 Nov 2019,12-26-2020,Sales,Sales Executive,Terminated,Singapore,55k,Needs Improvement,67.5,30.0,05 Feb 2025,
+E1692,Sneha,wilson  ,sneha.wilson692@acmecorp.com,Female,20/09/1979,2024-09-24,,Engineering,Tech Lead,ACTIVE,London,0.0,3.0,65.1,15.0,01-10-2025,+91-9136896192
+E1373,Omar,Davis,omar.davis373@acmecorp.com,Male,1977-01-25,2020-12-12,,Engineering,Senior Engineer,Active,Hyderabad,102k,2.0,66.2,51.0,2024-04-09,n/a
+E1615,  NOAH ,Sharma,noah.sharma615@acmecorp.com,Non-binary,1987-03-13,2020-10-27,,Finance,Finance Manager,Active,Singapore,55300.0,3.0,52.8,43.0,2025-02-26,+91-9781045683
+E1935,Ethan,Sharma,ethan.sharma935@acmecorp.com,Male,03-06-1974,"August 13, 2015",,engineering,Software Engineer,Active,new york,0.0,5.0,65.1,31.0,2024-04-04,+91-9191805082
+E1272,  NOAH ,chen  ,NOAH.CHEN272@ACMECORP.COM,Male,02-10-1982,14/11/2012,2018-03-06,Human Resources,Recruiter,Terminated,New York,59600.0,4.0,57.6,,03/01/2025,+91-9680295191
+E1008,Aarav,Taylor,aarav.taylor8@acmecorp.com,Male,1986-10-25,11-19-2023,,ENGINEERING,Tech Lead,Active,New York,70600.0,4.0,67.7,78.0,2025-05-11,+91-9433756029
+E1626,James,gupta  ,james.gupta626@acmecorp.com,FEMALE,1992-01-22,"March 09, 2015",,Ops,Logistics Coordinator,Active,Singapore,57000.0,3.0,41.6,74.0,"March 29, 2024",+91-9296361283
+E1552,Yuki,Wang,yuki.wang552@acmecorp.com,Male,28 Dec 1984,01 Jan 2019,,Engineering,Software Engineer,Active,Mumbai,106300.0,3.0,91.4,28.0,04-26-2025,+91-9640071470
+E1397,Ananya,Tanaka,ananya.tanaka397@acmecorp.com,Non-binary,03/04/1971,30/03/2015,,Engineering,Senior Engineer,Active,Singapore,112800.0,4.0,73.6,22.0,"August 16, 2024",+91-9140358431
+E1966,Priya,kumar  ,priya.kumar966@acmecorp.com,Male,1970-11-18,22/09/2013,12/09/2016,Customer Support,Support Agent,Terminated,Bengaluru,66200.0,4.0,,52.0,2024-08-07,+91-9787259336
+E1801,Vikram,Menon,vikram.menon801@acmecorp.com,Female,1988-07-13,04/12/2017,,Engineering,Senior Engineer,Active,Bengaluru,USD 81600,3.0,90.8,38.0,2025-02-20,+91-9338219701
+E1808,Carlos,Brown,carlos.brown808@acmecorp.com,,"January 05, 1982",26/05/2023,,Sales,Sales Manager,Active,Mumbai,46700.0,3.0,65.5,37.0,28/02/2025,+91-9410667014
+E1550,Omar,Rao,omar.rao550@acmecorp.com,Female,"April 11, 1993",2017-11-23,,Sales,Account Manager,Active,New York,54100.0,1.0,60.1,57.0,07 Jun 2024,+91-9206990723
+E1644,  JAMES ,Khan,james.khan644@acmecorp.com,FEMALE,03/09/1993,20 May 2024,,MKTG,Content Strategist,Active,London,61700.0,3.0,78.3,51.0,2024-12-22,+91-9921563793
+E1262,Emma,Iyer,emma.iyer262@acmecorp.com,Female,1990-02-03,06/10/2022,,Engineering,Software Engineer,Actv,Singapore,83700.0,4.0,NA,56.0,2024-09-07,+91-9449417760
+E1491,Kavya,Kumar,kavya.kumar491@acmecorp.com,Female,28 Aug 1996,27/10/2018,,Finance,Accountant,Active,Mumbai,75200.0,N/A,78.6,16.0,N/A,+91-9314143437
+E1079,Noah,Tanaka,noah.tanaka79@acmecorp.com,Female,28 Oct 1980,04/05/2024,,Operations,Operations Associate,Active,Hyderabad,73800.0,4.0,73.8,48.0,14/07/2024,+91-9914225075
+E1592,Sofia,wang  ,sofia.wang592@acmecorp.com,m,1987-05-08,13/04/2012,2012-11-22,Engineering,QA Engineer,terminated,Hyderabad,115k,3.0,58.6,74.0,15 Nov 2024,+91-9339390186
+E1342,Fatima,Smith,fatima.smith342@acmecorp.com,Male,03 Jun 1972,03-07-2022,2023-06-04,Operations,Operations Manager,Terminated,Singapore,,4.0,83.5,69.0,22 Jan 2025,+91-9264899913
+E1433,Emma,Wilson,emma.wilson433@acmecorp.com,f,1978-02-06,13 Jan 2012,,Operations,Operations Associate,Active,Mumbai,36k,null,66.6,13.0,03/04/2025,+91-9555790185
+E1049,  MIA ,Wang,mia.wang49@acmecorp.com,Female,"January 03, 1986","February 28, 2012",,Engineering,QA Engineer,active,London,97300.0,3.0,N/A,59.0,03-09-2024,+91-9646535529
+E1250,Vikram,Kumar,vikram.kumar250@acmecorp.com,Male,05-28-1994,2016-11-27,,Finance,Financial Analyst,Active,Singapore,64500.0,4.0,63.0,24.0,06 Feb 2025,
+E1142,Sneha,Iyer,sneha.iyer142@acmecorp.com,Male,1982-12-03,2019-10-27,2024-02-01,customer support,Customer Success Manager,terminated,Mumbai,58900.0,2.0,90.6,43.0,08-05-2024,+91-9567163965
+E1609,Liam,Wilson,liam.wilson609@acmecorp.com,M,18/12/1993,2017-08-24,03/09/2022,sales,Sales Manager,TERMINATED,Bengaluru,"$67,500",3.0,39.4,40.0,2024-11-11,+91-9133922273
+E1135,  PRIYA ,Rao,,f,1998-01-26,11/11/2022,,Human Resources,HR Manager,Active,New York,67100.0,null,72.0,77.0,2025-05-04,+91-9187381125
+E1536,Rahul,Taylor,rahul.taylor536@acmecorp.com,m,04/12/1991,2013-03-15,,Sales,Sales Executive,Active,Singapore,"73,800 USD",2.0,69.4,24.0,2024-07-15,+91-9709770781
+E1900,Arjun,Nair,arjun.nair900@acmecorp.com,Male,1970-07-16,2013-06-20,,Sales,Account Manager,Active,Mumbai,89800.0,2.0,78.3,2.0,23 Oct 2024,+91-9910689689
+E1936,  RAHUL ,Menon,rahul.menon936acmecorp.com,Male,1998-08-12,30/08/2021,,Customer Support,Customer Success Manager,Active,Singapore,44200.0,3.0,79.6,21.0,01-25-2025,+91-9363206364
+E1996,Noah,Wang,noah.wang996@acmecorp.com,Male,1994-02-27,2018-05-07,,Marketing,Marketing Analyst,Active,Singapore,76700.0,1.0,95.8,69.0,,+91-9928739173
+E1382,Hiro,Menon,hiro.menon382@acmecorp.com,Female,1967-03-16,2012-04-13,,Operations,Logistics Coordinator,active,London,67200.0,1.0,88.9,49.0,2024-04-09,+91-9988216846
+E1025,Omar,Johnson,omar.johnson25@acmecorp.com,Male,05/10/1995,2023-11-13,2009-01-01,Engg.,Senior Engineer,Terminated,Bengaluru,81200.0,4.0,52.0,55.0,06-09-2024,+91-9559884522
+E1047,Neha,Patel,neha.patel47@acmecorp.com,Male,04-24-1995,25/11/2016,,Eng,QA Engineer,Active,Singapore,94300.0,2.0,86.4,75.0,"February 18, 2024",+91-9869600295
+E1767,Mia,Menon,mia.menon767@acmecorp.com,Male,1990-04-02,26 Aug 2014,,Human Resources,HRBP,On Leave,Hyderabad,68500.0,3.0,75.0,78.0,2025-03-05,+91-9366999667
+E1174,Hiro,Gupta,hiro.gupta174@acmecorp.com,Male,10/08/1995,"November 13, 2022",,Engineering,Software Engineer,Active,Singapore,99800.0,5.0,67.8,37.0,08/01/2025,+91-9804330660
+E1029,Rahul,Patel,rahul.patel29@acmecorp.com,Male,09 Dec 1983,2022-10-09,2009-01-01,Fin,Financial Analyst,Terminated,Hyderabad,74300.0,3.0,80.3,18.0,2025-04-09,+91-9302724263
+E1153,  OLIVIA ,Iyer,OLIVIA.IYER153@ACMECORP.COM,N/A,1975-03-04,21/12/2021,,MKTG,Content Strategist,Active,New York,65900.0,3.0,65.1,8.0,2025-01-05,+91-9885954172
+E1555,Layla,Chen,layla.chen555@acmecorp.com,Male,27 Aug 1971,"December 22, 2012",,Engg.,Software Engineer,Actv,Hyderabad,97700.0,3.0,88.2,66.0,2024-11-01,+91-9822526347
+E1584,Lucas,Kim,lucas.kim584@acmecorp.com,Male,11/11/1972,2020-04-24,,Support,Support Lead,Active,Mumbai,36100.0,Exceeds Expectations,68.0,60.0,07 Apr 2025,+91-9980864872
+E1997,Sofia,garcia  ,sofia.garcia997@acmecorp.com,female,1971-12-22,"November 25, 2021",,Human Resources,Recruiter,Active,Mumbai,55k,NA,75.0,77.0,12/09/2024,
+E1161,  HIRO ,Lopez,hiro.lopez161@acmecorp.com,Female,1981-10-17,02 Nov 2015,,Customer Support,Support Agent,Active,Hyderabad,48400.0,3.0,83.4,32.0,,+91-9162358835
+E1244,Hiro,Taylor,hiro.taylor244@acmecorp.com,Female,28 Jul 1977,02-20-2015,09/09/2015,Marketing,Brand Manager,Terminated,Mumbai,68k,4.0,65.1,67.0,"May 19, 2024",+91-9666993225
+E1726,PRIYA,Lopez,PRIYA.LOPEZ726@ACMECORP.COM,n/a,1973-09-19,2013-11-14,,ENGINEERING,Software Engineer,Active,London,92900.0,3.0,74.1,44.0,2024-03-15,+91-9487719277
+E1158,James,silva  ,james.silva158@acmecorp.com,Male,29/09/1990,2023-03-19,,Finance,Finance Manager,On Leave,Unknown,,3.0,,36.0,2024-09-13,+91-9887336311
+E1530,James,Reddy,james.reddy530@acmecorp.com,f,1970-10-01,11-08-2018,,Finance,Finance Manager,Active,London,77100.0,3.0,56.7,56.0,12/10/2024,+91-9430608211
+E1501,Ethan,Brown,ethan.brown501@acmecorp.com,Female,"November 19, 1982",2012-12-09,,Customer Support,Support Agent,Active,Mumbai,USD 42500,3.0,90.9,2.0,2025-03-23,+91-9568905225
+E1432,James,Tanaka,james.tanaka432@acmecorp.com,Male,18 Feb 1998,2023-09-04,,Finance,Accountant,ACTIVE,Singapore,57300.0,3.0,93.1,27.0,12/02/2024,+91-9498968718
+E1716,Sophia,Johnson,sophia.johnson716@acmecorp.com,Male,1966-01-21,20 Mar 2012,,Marketing,Content Strategist,Active,New York,,3.0,66.6,16.0,08 Aug 2024,+91-9311467803
+E1871,Olivia,Iyer,olivia.iyer871@acmecorp.com,Male,1979-01-29,2023-05-16,06-30-2025,Human Resources,HRBP,Terminated,Mumbai,44700.0,4.0,80.1,79.0,25/03/2024,+91-9651356867
+E1790,Liam,Singh,liam.singh790@acmecorp.com,m,null,09 Feb 2017,"April 19, 2021",ENGINEERING,Tech Lead,Terminated,Bengaluru,77300.0,4.0,74.4,30.0,03-14-2025,+91-9925952537
+E1366,Sophia,Garcia,sophia.garcia366@acmecorp.com,Male,1981-06-18,2019-01-20,,Operations,Operations Manager,Active,Hyderabad,67000.0,2.0,71.6,29.0,2025-02-27,
+E1920,Mei,Wilson,mei.wilson920@acmecorp.com,Male,1992-07-27,2024-02-23,,Engg.,Senior Engineer,Active,Hyderabad,90300.0,3.0,76.6,37.0,2024-03-18,+91-9602660059
+E1054,Rohan,Smith,rohan.smith54@acmecorp.com,Male,1984-04-09,01-01-2012,2015-02-18,Finance,Finance Manager,Terminated,New York,50200.0,5.0,81.0,75.0,2024-06-06,+91-9807795349
+E1669,Sophia,Sharma,sophia.sharma669@acmecorp.com,Female,1978-09-26,"December 20, 2021",,Sales,Sales Manager,Active,Hyderabad,83500.0,,68.1,16.0,23/09/2024,+91-9333924851
+E1024,Diego,Brown,diego.brown24@acmecorp.com,m,31/10/1991,2024-07-04,,Operations,Operations Associate,Active,New York,66100.0,4.0,73.3,19.0,08-24-2024,+91-9227724330
+E1298,Mei,Lopez,mei.lopez298@acmecorp.com,female,07/02/1997,07 May 2019,,Operations,Operations Associate,Actv,Singapore,47200.0,3.0,73.8,33.0,03-12-2025,+91-9816545447
+E1556,  OLIVIA ,Wilson,olivia.wilson556@acmecorp.com,MALE,1975-12-17,2017-12-19,,Eng,Tech Lead,Active,Bengaluru,94500.0,3.0,88.2,53.0,19/07/2024,+91-9192194762
+E1018,Aarav,chen  ,aarav.chen18@acmecorp.com,FEMALE,06-05-1997,08 Jan 2022,,Operations,Logistics Coordinator,Active,London,USD 53900,5.0,66.3,46.0,20 Sep 2024,+91-9791083777
+E1254,Sneha,Chen,sneha.chen254@acmecorp.con,Female,1984-01-09,2022-09-25,,Engineering,Senior Engineer,Active,London,78k,3.0,,5.0,03-30-2025,+91-9987854922
+E1225,Ava,Patel,ava.patel225@acmecorp.com,Female,1982-05-24,2019-04-12,,Support,Support Lead,Active,New York,53500.0,99,55.9,32.0,"August 13, 2024",+91-9799306256
+E1419,Diego,Brown,diego.brown419@acmecorp.com,f,1975-11-26,"May 01, 2017",,customer support,Support Lead,Active,New York,34000.0,-,81.8,35.0,2025-01-14,+91-9319810643
+E1629,Arjun,Sharma,ARJUN.SHARMA629ACMECORP.COM,f,16/08/1986,07-22-2022,,Operations,Operations Associate,Active,Hyderabad,63k,4.0,59.6,20.0,2024-10-06,
+E1777,Ananya,Gupta,ananya.gupta777@acmecorp.com,Female,1977-03-27,09 Dec 2013,,ENGINEERING,Tech Lead,Actv,London,"$93,500",3.0,87.4,65.0,?,+91-9503844565
+E1222,Hiro,Chen,hiro.chen222@acmecorp.com,Female,07/08/1973,"December 09, 2013",,finance,Accountant,Active,Hyderabad,65000.0,1.0,85.9,46.0,2025-02-12,+91-9168128443
+E1697,Rohan,davis  ,rohan.davis697@acmecorp.com,Female,15/06/1978,2016-02-16,,Marketing,Content Strategist,Active,Mumbai,55500.0,Needs Improvement,63.8,19.0,2024-02-15,+91-9767940581
+E1424,Omar,Wilson,omar.wilson424@acmecorp.com,Male,04/02/1973,13/12/2022,,MKTG,Content Strategist,Active,mumbai,41500.0,4.0,63.0,,22 Aug 2024,+91-9646777901
+E1218,  WEI ,Nair,wei.nair218@acmecorp.com,Male,12 Jun 1976,08-04-2019,,Customer Support,Support Agent,Active,London,41700.0,4.0,76.8,55.0,"June 19, 2025",+91-9696396500
+E1847,Ananya,Khan,ananya.khan847@acmecorp.com,Female,21/06/1982,2013-02-11,2014-05-07,Fin,Financial Analyst,Terminated,,"72,200 USD",4.0,67.0,null,11/01/2024,+91-9500600970
+E1842,Layla,Menon,layla.menon842@acmecorp.com,Non-binary,02-26-1997,2022-03-23,,Sales,Sales Manager,Active,New York,35200.0,3.0,69.2,54.0,04 Jun 2024,+91-9894332572
+E1515,RAHUL,Johnson,RAHUL.JOHNSON515@ACMECORP.CON,Male,06/06/1983,21 May 2022,,Engineering,Tech Lead,Active,Hyderabad,USD 108200,4.0,87.6,52.0,19/09/2024,+91-9802619276
+E1442,Sofia,Menon,SOFIA.MENON442@ACMECORP.COM,M,24 Dec 1997,"September 16, 2019",,finance,Accountant,active,New York,79800.0,3.0,81.1,59.0,"May 01, 2025",+91-9565973003
+E1656,Rahul,Davis,rahul.davis656@acmecorp.com,Male,22/07/1987,24/01/2019,,Operations,Operations Associate,Active,Mumbai,9500000.0,3.0,60.1,55.0,"November 23, 2024",+91-9162147387
+E1286,Diego,Iyer,diego.iyer286@acmecorp.com,Female,06 Jun 1971,2017-04-25,,Human Resources,HRBP,Active,Singapore,56k,2.0,67.1,10.0,13 May 2024,+91-9293162273
+E1066,Wei,taylor  ,wei.taylor66@acmecorp.com,MALE,1986-10-20,09/10/2017,,MKTG,Brand Manager,Active,New York,79000.0,1.0,56.1,55.0,,+91-9859186303
+E1453,Ethan,Wang,ethan.wang453@acmecorp.com,F,31/12/1965,03-17-2013,,Engineering,Senior Engineer,Active,London,,2.0,52.2,3.0,"January 02, 2024",+91-9451920292
+E1988,Ava,nair  ,ava.nair988@acmecorp.com,M,26/11/1977,"April 23, 2016",,Engineering,Tech Lead,Active,New York,108100.0,3.0,80.9,43.0,17/06/2025,+91-9904797440
+E1071,Olivia,Chen,olivia.chen71@acmecorp.com,Male,1986-12-20,2015-10-26,2019-12-29,Sales,Account Manager,Terminated,Singapore,73900.0,2.0,NA,51.0,2024-10-27,+91-9728249704
+E1778,Carlos,Chen,carlos.chen778@acmecorp.com,Male,28/04/1982,2017-07-21,,Ops,Operations Manager,Active,bengaluru,48600.0,5.0,63.2,51.0,01 Jun 2024,+91-9217595533
+E1412,Liam,Nair,liam.nair412@acmecorp.com,female,1973-07-20,18/09/2018,,Engineering,Tech Lead,Active,New York,84500.0,5.0,74.0,15.0,25/08/2024,+91-9950428986
+E1082,Yuki,Reddy,yuki.reddy82@acmecorp.com,female,1973-02-03,02-17-2019,,Operations,Operations Associate,Active,Singapore,60k,3.0,80.6,66.0,29 Apr 2025,+91-9393466486
+E1964,Lucas,Wilson,lucas.wilson964@acmecorp.com,male,1995-01-18,"September 18, 2022","June 30, 2025",Customer Support,Customer Success Manager,Terminated,Mumbai,48900.0,3.0,62.8,78.0,16/04/2025,
+E1873,Wei,Martinez,wei.martinez873@acmecorp.com,Male,27/07/1972,2013-12-29,,Engineering,Software Engineer,Active,Hyderabad,94400.0,5.0,56.9,75.0,"July 07, 2024",+91-9880776770
+E1015,Diego,Wilson,diego.wilson15@acmecorp.com,Female,1976-06-14,2019-04-26,2009-01-01,Engineering,Senior Engineer,Terminated,New York,,3.0,?,40.0,2024-06-25,+91-9805015819
+E1773,Arjun,Kim,arjun.kim773@acmecorp.com,Male,11-05-1994,2016-12-26,,operations,Logistics Coordinator,Active,mumbai,74500.0,2.0,74.4,null,2024-12-08,+91-9602901159
+E1535,Carlos,Patel,carlos.patel535@acmecorp.com,male,07-05-1991,05-05-2013,,Engineering,Tech Lead,Active,Mumbai,101700.0,4.0,78.5,0.0,2025-03-03,+91-9764784814
+E1831,Ananya,Wilson,ananya.wilson831@acmecorp.com,Male,1976-02-24,2021-01-21,,MKTG,Brand Manager,Active,Hyderabad,78400.0,3.0,86.4,74.0,"May 11, 2025",+91-9118143581
+E1451,Emma,Chen,n/a,Female,1989-01-12,2019-06-22,,Support,Customer Success Manager,Active,Mumbai,"$52,400",2.0,89.2,30.0,27/04/2024,+91-9543700582
+E1606,Arjun,Reddy,arjun.reddy606@acmecorp.com,Female,19 Nov 1975,16 Dec 2021,,Cust. Support,Support Lead,Active,Singapore,,5.0,60.0,47.0,11 Dec 2024,+91-9516165529
+E1404,James,Kim,james.kim404@acmecorp.com,Female,11 Dec 1987,2016-04-28,,Customer Support,n/a,Active,Singapore,50500.0,5.0,91.7,43.0,2024-04-20,+91-9650043989
+E1490,Rahul,Garcia,rahul.garcia490@acmecorp.com,Female,17/02/1993,2019-05-14,,Finance,Financial Analyst,active,Mumbai,"$72,700",3.0,49.5,41.0,2024-01-24,+91-9195234296
+E1850,Rohan,Silva,rohan.silva850@acmecorp.com,F,25 Sep 1981,2020-07-12,,Engg.,Software Engineer,Active,Hyderabad,109100.0,4.0,95.7,47.0,15/06/2024,+91-9891668255
+E1895,Omar,Kim,omar.kim895@acmecorp.com,,"June 21, 1981",2031-03-15,,customer support,Support Lead,Active,Mumbai,30000.0,4.0,,50.0,"November 13, 2024",+91-9136691335
+E1364,Vikram,Garcia,vikram.garcia364@acmecorp.com,Male,15/02/1994,29 May 2022,"June 30, 2025",Finance,Finance Manager,Terminated,New York,60600.0,3.0,88.9,60.0,2024-05-05,+91-9668793924
+E1459,Priya,Rao,priya.rao459@acmecorp.com,Male,1992-06-05,08/12/2021,,MKTG,Marketing Analyst,Active,Singapore,47800.0,4.0,59.6,36.0,2024-07-19,+91-9461601524
+E1104,Emma,Nair,emma.nair104@acmecorp.com,M,"May 30, 1970",11/03/2018,,Operations,Logistics Coordinator,Active,New York,48200.0,3.0,70.6,71.0,2025-02-27,?
+E1268,Emma,kumar  ,emma.kumar268@acmecorp.com,m,17 Oct 1986,2012-01-24,,Engg.,Software Engineer,Actv,Mumbai,96300.0,4.0,70.8,N/A,2025-01-19,+91-9712953125
+E1907,Sofia,Johnson,sofia.johnson907@acmecorp.com,female,12/07/1986,07 Sep 2015,,ENGINEERING,Tech Lead,Active,Singapore,"88,400 USD",3.0,72.0,55.0,2025-05-16,+91-9959020325
+E1715,  SOFIA ,Sharma,sofia.sharma715@acmecorp.com,m,1995-09-29,11/12/2017,,Engineering,Senior Engineer,Active,Bengaluru,95900.0,3.0,84.9,59.0,11 Oct 2024,+91-9740550371
+E1241,  CARLOS ,Garcia,carlos.garcia241@acmecorp.com,Male,1977-03-08,2018-10-08,,Operations,Operations Manager,Active,Bengaluru,USD 52800,4.0,81.8,0.0,12 Jan 2025,+91-9749259993
+E1430,Hiro,Wang,hiro.wang430@acmecorp.com,FEMALE,1987-08-18,2018-09-22,,Customer Support,Support Agent,Active,Bengaluru,56900.0,4.0,77.1,27.0,2024-05-14,+91-9789322786
+E1926,Layla,Wang,layla.wang926@acmecorp.com,FEMALE,1987-03-08,31 Oct 2020,2023-10-30,Engineering,QA Engineer,Terminated,Hyderabad,67500.0,5.0,,76.0,"May 02, 2024",
+E1203,  LAYLA ,Khan,layla.khan203@acmecorp.com,Female,1978-09-24,2018-06-03,,engineering,Senior Engineer,active,Bengaluru,125800.0,4.0,86.7,5.0,2024-12-17,+91-9674699207
+E1989,Liam,sharma  ,liam.sharma989@acmecorp.com,m,15 Nov 1972,2013-01-12,,operations,Operations Manager,Active,Singapore,66600.0,1.0,69.7,50.0,08-19-2024,+91-9622423424
+E1595,  KAVYA ,brown  ,kavya.brown595@acmecorp.com,F,1975-03-17,2023-05-06,,Engineering,Software Engineer,On-Leave,Bengaluru,105000.0,0,74.5,52.0,"January 30, 2024",+91-9526971213
+E1096,  DIEGO ,Smith,diego.smith96@acmecorp.com,Female,1988-06-04,01/07/2013,,Engineering,Tech Lead,Active,Mumbai,82500.0,4.0,56.6,2.0,,+91-9341289915
+E1467,Rohan,Wang,rohan.wang467@acmecorp.com,Male,20 Jul 1969,2014-06-04,,Customer Support,Customer Success Manager,Active,bengaluru,39k,5.0,89.6,56.0,27/10/2024,+91-9286634638
+E1648,Ananya,Wilson,ananya.wilson648@acmecorp.com,non binary,1974-01-12,2018-10-16,,Finance,Finance Manager,Active,Hyderabad,61700.0,2.0,72.6,57.0,2024-11-07,+91-9647254901
+E1492,Noah,Kumar,noah.kumar492@acmecorp.com,Female,1996-07-10,2017-09-03,,Finance,Finance Manager,Active,null,49000.0,5.0,70.5,45.0,"June 08, 2025",+91-9871302444
+E1166,Ethan,Kim,ethan.kim166@acmecorp.com,male,1986-01-25,"October 22, 2016",,operations,Operations Associate,Active,Hyderabad,33500.0,4.0,73.2,74.0,06/04/2025,+91-9549879845
+E1678,Carlos,Brown,carlos.brown678@acmecorp.com,Female,"July 04, 1995",07/05/2017,,Engg.,QA Engineer,Active,New York,100500.0,5.0,82.7,57.0,12 Oct 2024,+91-9262730075
+E1788,ROHAN,Iyer,ROHAN.IYER788@ACMECORP.COM,,2015-06-01,2017-04-17,2024-12-31,operations,Operations Associate,Active,Hyderabad,57400.0,3.0,Unknown,39.0,20 Dec 2024,+91-9463153698
+E1897,Hiro,Martinez,hiro.martinez897@acmecorp.com,Male,1991-08-14,"April 23, 2013",,Engineering,QA Engineer,Active,Singapore,100500.0,4.0,69.9,34.0,"July 31, 2024",+91-9969994773
+E1315,Noah,Wang,noah.wang315@acmecorp.com,Male,"March 15, 1977",2017-10-23,2019-07-01,Eng,Software Engineer,Terminated,Mumbai,100100.0,5.0,68.0,59.0,2025-04-24,+91-9769728902
+E1361,Layla,Taylor,layla.taylor361@acmecorp.com,Female,14 Aug 1983,14/05/2023,,ENGINEERING,Tech Lead,Active,London,"$108,200",3.0,56.4,65.0,2025-06-15,+91-9363810681
+E1138,  OLIVIA ,wang  ,olivia.wang138@acmecorp.com,Male,1991-10-17,19/05/2021,,Operations,Operations Manager,Active,Mumbai,74500.0,3.0,65.5,30.0,2025-04-21,+91-9706283288
+E1276,Yuki,Khan,yuki.khan276@acmecorp.com,Male,17 Feb 1985,15 Jan 2015,,Engineering,Software Engineer,Active,New York,71600.0,3.0,79.6,34.0,2024-02-08,+91-9855694835
+E1384,Lucas,Martinez,lucas.martinez384@acmecorp.com,f,09/12/1994,2018-08-06,,Engineering,Software Engineer,Active,Mumbai,72600.0,2.0,77.2,66.0,"February 02, 2024",+91-9264832359
+E1568,Sophia,Davis,sophia.davis568@acmecorp.com,,17 Apr 1973,"December 08, 2018",22 Oct 2022,Engineering,Senior Engineer,Terminated,Bengaluru,98500.0,5.0,87.6,34.0,2025-05-03,+91-9602033993
+E1844,Vikram,Reddy,vikram.reddy844@acmecorp.com,FEMALE,"February 20, 1972",2021-08-01,,Engineering,Senior Engineer,Active,bengaluru,101300.0,1.0,57.4,75.0,03/12/2024,
+E1088,Carlos,tanaka  ,carlos.tanaka88@acmecorp.com,non binary,1969-10-22,26 Apr 2015,,Engineering,Senior Engineer,Actv,Mumbai,USD 104400,3.0,76.9,79.0,23 Apr 2025,+91-9499984683
+E1846,Noah,Menon,noah.menon846@acmecorp.com,FEMALE,1987-12-17,2021-03-31,,Sales,Sales Manager,active,Bengaluru,94400.0,3.0,58.2,65.0,2024-04-01,+91-9880406000
+E1280,Priya,Kim,priya.kim280@acmecorp.com,Male,02-10-1980,2012-11-14,05-16-2014,Human Resources,HRBP,terminated,Hyderabad,57700.0,Needs Improvement,74.3,22.0,2025-01-18,+91-9393617283
+E1460,Rohan,Smith,rohan.smith460@acmecorp.com,FEMALE,1999-03-03,2023-03-08,,Marketing,Content Strategist,Active,Bengaluru,52200.0,5.0,65.1,55.0,2024-04-11,+91-9591246273
+E1660,Ananya,Lopez,ananya.lopez660@acmecorp.com,Female,23/10/1980,"November 07, 2021",,Engineering,Senior Engineer,Active,Bengaluru,"$104,500",2.0,58.2,37.0,06 May 2025,+91-9235923045
+E1923,  WEI ,Singh,wei.singh923@acmecorp.com,male,12/06/1989,08-24-2022,,marketing,Content Strategist,Active,Bengaluru,59000.0,-,72.5,70.0,2024-06-30,+91-9977396751
+E1295,MEI,Iyer,,Female,30 Mar 1968,24/02/2017,,Customer Support,Customer Success Manager,Active,London,53400.0,3.0,68.1,53.0,"January 26, 2024",+91-9623349511
+E1202,Noah,Kim,Unknown,Female,1979-03-09,03/10/2013,,Sales Dept,Sales Executive,Active,Hyderabad,68700.0,3.0,70.6,27.0,25 Feb 2025,+91-9556862273
+E1402,Omar,Khan,omar.khan402@acmecorp.com,Non-binary,06 Aug 1978,28/06/2024,,Operations,Logistics Coordinator,Active,Hyderabad,72700.0,4.0,68.1,26.0,16/03/2025,+91-9271896796
+E1340,Emma,Tanaka,emma.tanaka340@acmecorp.com,Male,21 Jul 1999,"August 22, 2020",2022-07-05,Engineering,Senior Engineer,terminated,Mumbai,94300.0,3.0,76.6,32.0,12/11/2024,+91-9603235395
+E1365,Sophia,Tanaka,sophia.tanaka365@acmecorp.com,Male,1985-05-08,2022-08-25,,SALES,Sales Executive,Active,Mumbai,78500.0,4.0,,41.0,2025-03-31,+91-9694677419
+E1023,Fatima,Wilson,fatima.wilson23@acmecorp.com,Male,1988-07-13,17/12/2013,2009-01-01,Customer Support,Support Lead,Terminated,Hyderabad,50900.0,4.0,80.9,75.0,20 Jul 2024,+91-9202991309
+E1345,Neha,Patel,neha.patel345@acmecorp.com,M,10-03-1972,2015-02-07,,Ops,Operations Associate,Active,Bengaluru,"37,900 USD",2.0,64.1,59.0,N/A,+91-9344254813
+E1992,Sofia,Chen,sofia.chen992@acmecorp.com,Female,"January 25, 1979",2015-05-09,,Operations,Operations Associate,Active,,63600.0,2.0,,24.0,05/02/2024,+91-9482857110
+E1334,Noah,nair  ,noah.nair334@acmecorp.com,FEMALE,"July 28, 1976",28/07/2019,,Engineering,QA Engineer,Active,New York,63300.0,3.0,65.0,77.0,"February 26, 2024",+91-9834660792
+E1310,Ananya,Martinez,ananya.martinez310@acmecorp.com,Male,1972-12-13,21/01/2017,,Sales,Sales Executive,Active,Mumbai,null,2.0,70.1,,12 Aug 2024,+91-9796980074
+E1956,Hiro,Silva,hiro.silva956@acmecorp.com,m,07 Feb 1965,2013-10-27,,Operations,Operations Associate,Active,Singapore,"$50,200",5.0,67.1,45.0,31/07/2024,+91-9836551473
+E1640,  VIKRAM ,Iyer,vikram.iyer640@acmecorp.com,Male,27 Jul 1987,2021-11-07,,Finance,Accountant,Actv,New York,75300.0,2.0,N/A,62.0,2024-07-03,+91-9595992700
+E1353,Layla,Silva,layla.silva353acmecorp.com,Male,1998-04-15,"April 28, 2024",,Marketing,Content Strategist,Active,,64900.0,2.0,61.6,8.0,2024-03-13,+91-9232555426
+E1133,Arjun,Menon,arjun.menon133@acmecorp.com,MALE,1984-07-29,2012-05-03,,Engineering,Senior Engineer,Active,London,82500.0,2.0,49.2,59.0,29/05/2025,+91-9775114457
+E1240,Emma,Johnson,emma.johnson240@acmecorp.com,FEMALE,08-10-1992,29/01/2021,09/10/2021,operations,Operations Associate,Terminated,Bengaluru,46k,2.0,,6.0,2024-01-25,+91-9126332750
+E1318,Priya,Sharma,priya.sharma318@acmecorp.com,FEMALE,07/06/1981,06-20-2018,,Engineering,Tech Lead,Active,bengaluru,"$75,800",2.0,55.3,68.0,01/09/2024,+91-9659732971
+E1783,  LUCAS ,Nair,LUCAS.NAIR783@ACMECORP.COM,Unknown,1975-10-05,06-05-2020,,Marketing,Brand Manager,Active,Mumbai,76000.0,3.0,77.6,23.0,2024-05-16,+91-9154373781
+E1262,Emma,Iyer,emma.iyer262@acmecorp.com,Female,1990-02-03,06/10/2022,,Engineering,Software Engineer,Actv,Singapore,83700.0,4.0,NA,56.0,2024-09-07,+91-9449417760
+E1098,James,Brown,james.brown98@acmecorp.com,Female,1989-05-03,2015-03-23,,Engineering,Tech Lead,Active,London,108800.0,4.0,69.3,18.0,"August 12, 2024",+91-9728081332
+E1891,James,Iyer,james.iyer891@acmecorp.com,Female,1980-06-25,2023-11-16,,Customer Support,Support Lead,Active,Mumbai,53400.0,3.0,77.2,26.0,2024-05-11,+91-9686783092
+E1949,Emma,Smith,emma.smith949@acmecorp.com,Male,1986-02-04,30 Jan 2014,,Engineering,QA Engineer,Active,Hyderabad,85800.0,NA,62.2,64.0,2024-08-04,+91-9225392733
+E1921,Mia,Reddy,mia.reddy921@acmecorp.com,Male,30/06/1981,07-27-2018,,Operations,Logistics Coordinator,Active,Bengaluru,66300.0,5.0,71.2,77.0,2025-03-31,+91-9263616648
+E1089,Neha,Nair,neha.nair89@acmecorp.com,Female,1990-05-28,2018-01-09,,Sales,Sales Executive,Active,,75000.0,3.0,65.9,N/A,2024-03-15,+91-9299489128
+E1515,Rahul,Johnson,rahul.johnson515@acmecorp.con,Male,06/06/1983,21 May 2022,,Engineering,Tech Lead,Active,Hyderabad,USD 108200,4.0,87.6,52.0,19/09/2024,+91-9802619276
+E1331,Kavya,Tanaka,kavya.tanaka331@acmecorp.com,Female,1981-05-20,06-07-2016,2020-05-05,ENGINEERING,Tech Lead,Term,Singapore,94900.0,5.0,73.1,36.0,2024-06-11,+91-9257871253
+E1723,Ava,Menon,ava.menon723@acmecorp.com,Male,05-28-1981,25 Oct 2014,,Customer Support,Support Lead,Active,Mumbai,"39,300 USD",4.0,77.0,36.0,09 Jun 2025,+91-9864357046
+E1433,Emma,Wilson,emma.wilson433@acmecorp.com,f,1978-02-06,13 Jan 2012,,Operations,Operations Associate,Active,Mumbai,36k,null,66.6,13.0,03/04/2025,+91-9555790185
+E1971,  JAMES ,Sharma,james.sharma971@acmecorp.com,Female,05/02/1968,04-10-2013,,Human Resources,HR Generalist,Actv,Bengaluru,73500.0,Unknown,73.8,52.0,20/08/2024,
+E1771,Sofia,Davis,sofia.davis771@acmecorp.com,Male,"April 08, 1978",16/06/2017,09-09-2020,Marketing,Marketing Analyst,Terminated,Mumbai,52400.0,4.0,77.1,48.0,21/05/2024,+91-9919497077
+E1486,Lucas,Menon,lucas.menon486@acmecorp.com,f,29/04/1974,2018-08-10,,Sales,Sales Executive,Active,London,60500.0,3.0,65.7,72.0,18/02/2025,+91-9401843144
+E1658,  EMMA ,Chen,emma.chen658@acmecorp.com,,"October 15, 1995",08/11/2021,,Marketing,Brand Manager,ACTIVE,,67500.0,2.0,78.7,17.0,2024-08-15,+91-9897481136
+E1680,Rahul,tanaka  ,rahul.tanaka680@acmecorp.com,Male,11 Jul 1992,2018-12-19,,Human Resources,Unknown,Active,London,60900.0,2.0,77.1,30.0,"May 26, 2025",?
+E1984,Mei,Reddy,mei.reddy984@acmecorp.com,Male,21/06/1978,2020-07-14,,Engineering,n/a,Active,New York,"$109,000",,81.1,62.0,11 Apr 2024,+91-9737704152
+E1799,  LAYLA ,Patel,layla.patel799@acmecorp.com,Male,1998-05-13,2020-09-30,30 Jun 2025,finance,Financial Analyst,Terminated,Hyderabad,79100.0,5.0,66.6,29.0,22/12/2024,+91-9142646245
+E1260,Mia,Gupta,mia.gupta260@acmecorp.com,,1987-01-01,2015-06-10,,Engineering,Software Engineer,Active,Singapore,"$112,900",Meets Expectations,65.0,59.0,02-26-2024,+91-9799424641
+E1305,Ava,Menon,ava.menon305@acmecorp.com,Male,02 Jun 2000,2023-08-18,,Sales Dept,Sales Executive,Actv,Singapore,68200.0,2.0,65.3,71.0,2025-06-14,+91-9881971332
+E1944,Rahul,Reddy,rahul.reddy944@acmecorp.com,Male,1991-01-12,18/06/2018,,Sales,Sales Manager,Active,Hyderabad,59100.0,1.0,80.5,44.0,04 Oct 2024,+91-9749963596
+E1196,Ananya,Garcia,ananya.garcia196@acmecorp.com,Male,07/05/1987,10 Nov 2018,,Marketing,Marketing Analyst,Active,Bengaluru,69500.0,,91.7,,2024-08-19,+91-9258374812
+E1140,James,Khan,james.khan140@acmecorp.com,M,09/03/1972,2016-08-01,,Sales Dept,Sales Manager,Active,Singapore,69300.0,3.0,71.9,64.0,2024-03-21,+91-9513079243
+E1594,Rahul,Kumar,rahul.kumar594@acmecorp.com,Female,1969-10-09,2014-08-11,,HR,Recruiter,Active,London,66100.0,4.0,72.7,43.0,2024-04-15,+91-9976301269
+E1122,Lucas,Kim,lucas.kim122@acmecorp.com,FEMALE,18 Jun 1992,01-22-2014,,Engineering,Unknown,Active,Mumbai,104400.0,,58.5,50.0,2024-03-14,+91-9708823999
+E1494,Olivia,taylor  ,olivia.taylor494@acmecorp.com,Female,1996-04-12,2021-10-03,,Operations,Operations Manager,Actv,London,60200.0,3.0,75.1,78.0,2024-09-09,+91-9790603203
+E1110,Ava,Taylor,ava.taylor110acmecorp.com,MALE,1990-10-28,2013-01-16,,Sales,Sales Executive,on leave,Hyderabad,?,,77.5,1.0,2024-08-27,+91-9482900891
+E1084,James,Chen,james.chen84@acmecorp.com,m,16/12/1989,22/11/2024,,Human Resources,HR Generalist,Active,Mumbai,"$77,200",2.0,62.5,14.0,07-25-2024,+91-9308267429
+E1717,  RAHUL ,singh  ,rahul.singh717@acmecorp.com,Female,"February 26, 1967",2012-04-06,02-06-2014,Engineering,QA Engineer,Terminated,london,103700.0,4.0,71.4,10.0,Unknown,+91-9613904992
+E1513,Lucas,Wilson,,M,28 Feb 1965,06 Feb 2014,,Engg.,Tech Lead,ACTIVE,?,124000.0,2.0,,7.0,02/01/2025,+91-9281056513
+E1482,Yuki,kumar  ,yuki.kumar482@acmecorp.com,Female,11-25-1987,2017-04-09,,Marketing,Marketing Analyst,Active,Bengaluru,50600.0,Outstanding,96.6,37.0,,+91-9309369293
+E1943,Wei,Garcia,wei.garcia943@acmecorp.com,Male,2015-06-01,2015-02-18,,Sales,Sales Executive,Active,Singapore,61200.0,3.0,92.1,41.0,03 Nov 2024,+91-9211098118
+E1980,Lucas,Chen,lucas.chen980@acmecorp.com,Female,1963-08-11,27 Nov 2012,,Support,Customer Success Manager,Active,london,"$48,600",3.0,100.0,13.0,2025-06-01,+91-9478113650
+E1074,Yuki,silva  ,,Female,1979-07-04,02-24-2015,,Human Resources,HR Manager,Active,Hyderabad,?,5.0,80.9,79.0,2024-06-18,+91-9807509267
+E1496,Rahul,Gupta,rahul.gupta496@acmecorp.com,Male,25/07/1990,2019-12-19,,Sales,Sales Manager,Active,Singapore,81400.0,3.0,66.4,38.0,2024-01-17,+91-9436131910
+E1890,Fatima,Singh,fatima.singh890@acmecorp.com,Male,1997-10-16,05/11/2020,,ENGINEERING,Software Engineer,Active,Hyderabad,106100.0,3.0,61.9,8.0,12-31-2024,+91-9358294369
+E1273,Ananya,Lopez,ananya.lopez273@acmecorp.com,Male,2003-08-10,25 Nov 2024,,Marketing,Content Strategist,Active,Bengaluru,48k,3.0,73.7,47.0,2024-05-14,+91-9563332749
+E1396,Yuki,Reddy,yuki.reddy396@acmecorp.com,Female,12-13-1965,2015-11-27,,Operations,Logistics Coordinator,Active,Hyderabad,56200.0,5.0,75.6,12.0,08 Apr 2025,+91-9490078748
+E1154,Mia,Patel,mia.patel154@acmecorp.com,Male,1995-03-21,2020-04-11,,Engineering,QA Engineer,ACTIVE,Bengaluru,83400.0,3.0,75.9,12.0,2024-08-07,+91-9731338344
+E1191,Aarav,Nair,aarav.nair191@acmecorp.com,Female,"May 03, 1968",2016-07-24,,Engineering,Senior Engineer,Active,New York,116800.0,Meets Expectations,59.9,43.0,01/01/2024,+91-9875510105
+E1973,Omar,Nair,omar.nair973@acmecorp.com,Male,1989-01-21,09 Oct 2022,,Customer Support,Customer Success Manager,Active,Mumbai,48900.0,3.0,66.8,64.0,01-04-2025,+91-9938304780
+E1187,Ethan,Martinez,ethan.martinez187@acmecorp.com,Male,12 Oct 1975,2015-01-08,03/09/2018,Engineering,Senior Engineer,Terminated,Hyderabad,115000.0,4.0,63.4,58.0,13 Jun 2024,+91-9632651891
+E1050,Hiro,Khan,hiro.khan50@acmecorp.com,,1985-04-03,2022-06-26,,Engineering,Software Engineer,Active,New York,96200.0,5.0,63.6,59.0,22 Jul 2024,
+E1038,Omar,Patel,omar.patel38@acmecorp.com,male,1986-11-02,11-03-2018,,Engineering,Tech Lead,ACTIVE,Singapore,107200.0,2.0,75.5,11.0,2024-06-05,+91-9635532867
+E1418,Rahul,Chen,rahul.chen418@acmecorp.com,?,11 Jul 1991,09-02-2020,2021-12-19,engineering,Senior Engineer,Terminated,London,119400.0,4.0,81.2,3.0,24 Apr 2024,+91-9214214986
+E1933,  NEHA ,gupta  ,NEHA.GUPTA933@ACMECORP.COM,NB,1986-11-20,21 Dec 2019,,Ops,Operations Manager,Active,Hyderabad,61200.0,3.0,74.2,73.0,20/08/2024,+91-9794078707
+E1208,Arjun,Reddy,arjun.reddy208@acmecorp.com,Female,1974-05-29,2019-04-01,,ENGINEERING,Software Engineer,active,Mumbai,,4.0,63.0,0.0,10-01-2024,Unknown
+E1375,Liam,gupta  ,liam.gupta375@acmecorp.com,Female,"September 05, 1971",2018-12-02,,Engineering,Tech Lead,Active,new york,96500.0,4.0,86.6,17.0,25/04/2025,+91-9113967607
+E1463,Olivia,Kumar,olivia.kumar463@acmecorp.com,Female,1984-06-15,03 Mar 2022,,Engineering,QA Engineer,Active,Mumbai,114300.0,3.0,85.2,63.0,28 Jul 2024,+91-9294706310
+E1470,Omar,Johnson,omar.johnson470@acmecorp.com,M,14/04/1995,2024-11-10,30 Jun 2025,SALES,Sales Manager,Terminated,Mumbai,48300.0,Meets Expectations,57.7,1.0,2024-09-12,+91-9509219544
+E1517,Rohan,Lopez,rohan.lopez517@acmecorp.com,Female,07 Nov 1983,12/07/2023,,Operations,Operations Manager,Active,London,"$60,300",4.0,61.6,49.0,2024-12-22,+91-9419433487
+E1075,Ava,Sharma,ava.sharma75@acmecorp.com,M,1994-12-09,2018-06-27,,engineering,Senior Engineer,Active,Hyderabad,78600.0,4.0,65.2,45.0,02-01-2025,+91-9629545844
+E1248,  LAYLA ,Lopez,layla.lopez248@acmecorp.com,Male,1991-12-25,2015-03-29,,Engineering,Software Engineer,Active,Singapore,112500.0,3.0,74.2,3.0,2025-03-23,+91-9625008238
+E1559,Olivia,Garcia,olivia.garcia559@acmecorp.com,MALE,1989-09-09,2024-11-03,,Sales,Account Manager,Active,Hyderabad,76000.0,3.0,,14.0,08 Oct 2024,+91-9574314324
+E1302,Mei,Patel,mei.patel302@acmecorp.com,male,1997-01-24,25/04/2019,06-30-2025,Sales Dept,Account Manager,Term,New York,62100.0,4.0,99.4,19.0,2024-01-22,+91-9372058493
+E1582,Vikram,Sharma,vikram.sharma582@acmecorp.com,null,"July 22, 1985",09/08/2015,,Engineering,Senior Engineer,Active,Mumbai,127800.0,3.0,94.6,12.0,10-11-2024,?
+E1787,Aarav,Brown,aarav.brown787@acmecorp.com,Male,1983-11-14,2012-09-30,,Engineering,Software Engineer,Active,London,82300.0,3.0,83.1,29.0,2025-05-28,+91-9440445990
+E1971,  JAMES ,Sharma,james.sharma971@acmecorp.com,Female,05/02/1968,04-10-2013,,Human Resources,HR Generalist,Actv,Bengaluru,73500.0,Unknown,73.8,52.0,20/08/2024,
+E1011,Emma,Wilson,emma.wilson11@acmecorp.com,f,12/01/1987,2014-10-17,2009-01-01,Customer Support,Support Lead,Terminated,Singapore,57700.0,3.0,58.1,14.0,2024-12-17,+91-9700237853
+E1682,ETHAN,Chen,ETHAN.CHEN682@ACMECORP.COM,Male,1986-04-17,22/07/2015,,Human Resources,Recruiter,Active,Hyderabad,92200.0,3.0,64.0,49.0,30 Jan 2024,+91-9609345991
+E1485,Emma,Khan,emma.khan485@acmecorp.com,Female,15 Jan 2000,04-19-2023,,Sales,Account Manager,Active,Mumbai,47300.0,,82.7,16.0,06-10-2025,+91-9279304515
+E1462,Priya,Kumar,priya.kumar462@acmecorp.com,Male,18/01/1972,2018-02-26,,Customer Support,Support Lead,Active,Bengaluru,31400.0,4.0,87.5,21.0,2025-02-14,+91-9340849771
+E1538,Mia,Martinez,mia.martinez538@acmecorp.com,Female,1991-06-14,2014-11-12,,Engineering,QA Engineer,Active,New York,85900.0,3.0,78.8,26.0,14/01/2024,+91-9811522706
+E1627,Wei,Garcia,wei.garcia627@acmecorp.com,Female,13 Jul 1969,2014-11-09,,Engineering,Software Engineer,Active,London,87000.0,3.0,51.8,71.0,11/03/2024,+91-9951739722
+E1281,  AARAV ,Kumar,aarav.kumar281@acmecorp.com,Female,1991-07-27,2017-11-18,,Engineering,Senior Engineer,Active,Hyderabad,120300.0,3.0,79.2,52.0,2024-08-04,+91-9646112250
+E1253,  CARLOS ,Wang,carlos.wang253@acmecorp.com,Female,14/01/1992,23/04/2021,2025-06-30,Engineering,QA Engineer,Term,london,USD 93100,4.0,74.7,64.0,2025-01-26,+91-9795571679
+E1707,Ananya,Wang,ananya.wang707acmecorp.com,female,1979-12-25,27/03/2019,,Ops,,Active,Singapore,USD 40200,4.0,53.1,65.0,03-02-2025,
+E1137,AARAV,Gupta,AARAV.GUPTA137@ACMECORP.COM,FEMALE,1972-08-06,30 Dec 2012,,Sales,Sales Executive,Active,New York,73000.0,Exceeds Expectations,76.9,79.0,2025-03-22,+91-9485390878
+E1761,Vikram,Rao,vikram.rao761@acmecorp.com,null,1981-11-23,25 Oct 2024,,Engineering,Senior Engineer,Active,Hyderabad,81900.0,1.0,76.4,10.0,2025-04-28,+91-9248481313
+E1969,Aarav,Patel,aarav.patel969acmecorp.com,female,20 May 1992,20 Sep 2024,,Engg.,QA Engineer,Active,Singapore,126200.0,4.0,77.0,76.0,2024-09-10,+91-9747581084
+E1577,Wei,Johnson,wei.johnson577@acmecorp.com,Male,25/06/1984,2012-10-17,,marketing,Content Strategist,Active,Bengaluru,76700.0,N/A,56.6,,"November 20, 2024",+91-9692029748
+E1975,Sneha,garcia  ,sneha.garcia975@acmecorp.com,MALE,05-12-1982,2019-09-19,,MKTG,Content Strategist,Active,Bengaluru,53800.0,4.0,,55.0,2024-11-24,+91-9857143750
+E1219,Noah,Iyer,noah.iyer219@acmecorp.com,FEMALE,10/04/1989,08 Feb 2024,,Sales,Sales Executive,Active,Bengaluru,66500.0,4.0,81.9,63.0,2024-05-19,+91-9998670483
+E1425,Rohan,menon  ,rohan.menon425@acmecorp.com,Male,1981-03-26,"March 12, 2022",,Operations,Operations Manager,Active,,60800.0,4.0,68.8,30.0,2024-09-20,+91-9915238855
+E1369,Layla,Martinez,layla.martinez369@acmecorp.com,MALE,,2017-02-09,,Customer Support,Support Agent,Active,Singapore,46000.0,3.0,72.0,17.0,Unknown,+91-9732397603
+E1736,Mia,Gupta,mia.gupta736@acmecorp.com,Male,"August 15, 1981",2016-02-01,,Engineering,QA Engineer,Active,Hyderabad,"91,900 USD",5.0,71.2,52.0,2025-05-25,+91-9744381711
+E1069,Sneha,Rao,sneha.rao69@acmecorp.com,Male,15 Jan 1969,2016-02-25,,SALES,Account Manager,Active,Bengaluru,78k,4.0,65.9,25.0,2025-04-01,+91-9378450024
+E1272,  NOAH ,chen  ,NOAH.CHEN272@ACMECORP.COM,Male,02-10-1982,14/11/2012,2018-03-06,Human Resources,Recruiter,Terminated,New York,59600.0,4.0,57.6,,03/01/2025,+91-9680295191
+E1580,Hiro,Smith,hiro.smith580@acmecorp.com,Male,2015-06-01,2019-11-23,,Sales,Account Manager,Active,Singapore,81600.0,5.0,71.0,1.0,19/05/2025,+91-9752482015
+E1021,Ethan,Smith,ethan.smith21@acmecorp.com,Male,1993-05-07,"November 07, 2023",,Engineering,QA Engineer,Active,Mumbai,104600.0,3.0,79.6,29.0,07-13-2024,+91-9275004872
+E1077,Priya,Taylor,priya.taylor77@acmecorp.com,Female,1981-01-08,12 May 2020,,finance,Financial Analyst,Active,Singapore,50100.0,2.0,76.6,64.0,02/01/2025,+91-9600004319
+E1547,Ethan,Taylor,ethan.taylor547@acmecorp.com,Female,1985-11-17,02/01/2019,,Engineering,QA Engineer,Active,Mumbai,76000.0,,63.7,52.0,2024-03-01,+91-9957479605
+E1683,  CARLOS ,Martinez,CARLOS.MARTINEZ683@ACMECORP.COM,Male,27/12/1992,16 Mar 2024,,Sales,Sales Manager,Active,London,75000.0,99,83.0,72.0,2024-06-13,+91-9414716918
+E1318,Priya,Sharma,priya.sharma318@acmecorp.com,FEMALE,07/06/1981,06-20-2018,,Engineering,Tech Lead,Active,bengaluru,"$75,800",2.0,55.3,68.0,01/09/2024,+91-9659732971
+E1792,Sofia,Taylor,sofia.taylor792@acmecorp.com,Male,1976-10-20,2019-12-16,,Engineering,QA Engineer,Active,Hyderabad,106500.0,3.0,100.0,76.0,26/02/2025,+91-9242962304
+E1125,Rahul,Nair,rahul.nair125@acmecorp.com,Male,26 Mar 1990,18 Jan 2021,,Sales,Sales Executive,Active,London,49600.0,3.0,54.4,60.0,29/10/2024,+91-9167230252
+E1228,Wei,Patel,wei.patel228acmecorp.com,Female,1972-11-12,10-10-2012,,Marketing,Marketing Analyst,Active,Mumbai,63300.0,3.0,98.3,34.0,10/01/2024,
+E1042,  LUCAS ,Davis,lucas.davis42@acmecorp.com,Male,1999-07-08,2023-10-24,,finance,Finance Manager,Active,Bengaluru,89200.0,4.0,71.3,2.0,2024-01-10,+91-9988028665
+E1516,Liam,Reddy,liam.reddy516@acmecorp.com,male,11 Jun 1988,04 Nov 2014,,Engineering,QA Engineer,Active,new york,62600.0,4.0,70.7,19.0,06-19-2024,+91-9965907233
+E1572,Lucas,Johnson,,male,03-31-1992,"May 17, 2016",,Sales,Sales Manager,Active,Bengaluru,"$78,300",3.0,78.1,47.0,2024-02-05,+91-9906380334
+E1576,James,Reddy,james.reddy576@acmecorp.com,Unknown,1986-10-31,2019-11-28,,customer support,Support Agent,Active,London,44000.0,3.0,69.8,45.0,2025-04-07,+91-9332069625
+E1854,Emma,davis  ,emma.davis854@acmecorp.com,m,26/11/1978,"October 29, 2022",,Engineering,QA Engineer,Active,Mumbai,"103,500 USD",3.0,81.8,13.0,26/01/2025,
+E1621,Sneha,Martinez,sneha.martinez621@acmecorp.com,Female,01-08-1986,2024-09-27,,Sales,Account Manager,Active,hyderabad,74900.0,3.0,58.2,68.0,2024-05-24,+91-9652149451
+E1743,Neha,chen  ,neha.chen743acmecorp.com,male,1974-11-04,2014-11-18,,human resources,HRBP,On Leave,-,68700.0,2.0,76.9,?,05-07-2024,
+E1374,Olivia,Kumar,olivia.kumar374@acmecorp.com,null,1991-08-30,2020-09-29,,Engineering,QA Engineer,Active,Singapore,104900.0,3.0,72.7,35.0,2024-06-28,+91-9769855383
+E1205,Lucas,Lopez,lucas.lopez205@acmecorp.com,Female,03-15-1989,26/07/2014,,Engineering,Tech Lead,Active,London,83100.0,2.0,63.4,9.0,"February 19, 2025",+91-9102672809
+E1316,Omar,Brown,omar.brown316@acmecorp.com,Female,20/12/1988,2015-09-15,,engineering,Software Engineer,Active,New York,72000.0,4.0,86.4,4.0,2024-05-13,+91-9536300655
+E1860,SOPHIA,Johnson,SOPHIA.JOHNSON860@ACMECORP.COM,Female,"October 18, 1996",2020-08-16,,Operations,Operations Associate,Active,Mumbai,62400.0,4.0,49.5,16.0,01-09-2025,Unknown
+E1006,Fatima,Smith,fatima.smith6@acmecorp.com,f,1983-06-05,2031-03-15,,Ops,Operations Manager,Active,Mumbai,,4.0,77.4,18.0,15/08/2024,+91-9397175785
+E1493,Vikram,Chen,vikram.chen493@acmecorp.com,,1996-06-30,2020-06-24,,Engg.,QA Engineer,Active,London,USD 83800,Meets Expectations,59.6,44.0,"March 28, 2025",+91-9890801606
+E1757,Fatima,Singh,fatima.singh757@acmecorp.com,Female,07-05-1970,2020-01-09,,Customer Support,Support Lead,active,Bengaluru,47200.0,4.0,49.8,67.0,2024-08-22,+91-9455887691
+E1929,Priya,Davis,priya.davis929@acmecorp.com,Male,1972-10-23,2021-04-21,,Finance,Financial Analyst,On Leave,New York,71400.0,5.0,62.4,5.0,13/04/2024,+91-9915667118
+E1818,Carlos,Khan,carlos.khan818@acmecorp.com,f,19/04/1989,2013-07-27,,Marketing,Marketing Analyst,Active,Singapore,58600.0,4.0,75.1,22.0,2024-07-11,+91-9463011499
+E1784,Ethan,Sharma,ethan.sharma784@acmecorp.com,Female,10-17-1983,21/11/2015,21 Jun 2019,Customer Support,Customer Success Manager,Terminated,Mumbai,52300.0,3.0,61.5,39.0,10/01/2025,+91-9428425811
+E1259,Liam,Garcia,liam.garcia259@acmecorp.com,Female,2001-01-13,18/03/2023,2024-10-05,Marketing,Brand Manager,Terminated,New York,Unknown,3.0,,48.0,04 Feb 2024,+91-9851974212
+E1282,  EMMA ,Smith,emma.smith282@acmecorp.com,female,19 Dec 1987,01 Nov 2023,,Engg.,Senior Engineer,Active,singapore,103700.0,4.0,79.3,23.0,"June 22, 2025",
+E1634,Ananya,Garcia,ananya.garcia634@acmecorp.com,Male,04/10/1987,"March 06, 2023",,Human Resources,HR Generalist,Active,Hyderabad,63100.0,4.0,67.1,31.0,21 Jun 2025,+91-9564427526
+E1590,Carlos,Brown,carlos.brown590@acmecorp.com,Female,1993-06-26,09-27-2023,,Customer Support,Support Agent,Active,London,"$54,600",3.0,71.2,27.0,2024-12-30,+91-9926909177
+E1939,  SNEHA ,Iyer,sneha.iyer939@acmecorp.com,Female,08-23-1982,2031-03-15,2024-12-31,Engg.,Software Engineer,On Leave,Hyderabad,105100.0,4.0,49.5,17.0,24 Jun 2024,+91-9123105417
+E1474,Emma,Johnson,emma.johnson474@acmecorp.com,Male,1976-09-18,2012-06-15,,Engg.,Software Engineer,Active,New York,"$71,900",3.0,58.2,46.0,2024-10-13,+91-9836274888
+E1455,Emma,Davis,emma.davis455@acmecorp.com,female,10-13-1985,20 Dec 2022,,Engg.,Senior Engineer,Active,Hyderabad,USD 42900,4.0,67.0,,2024-05-07,+91-9786140934
+E1320,  OLIVIA ,Silva,olivia.silva320@acmecorp.com,m,04/02/1981,2016-01-07,2017-06-02,Customer Support,Support Agent,TERMINATED,bengaluru,USD 55000,4.0,72.1,58.0,2025-02-24,+91-9333428060
+E1434,Vikram,Taylor,vikram.taylor434@acmecorp.com,MALE,1993-12-25,11/03/2021,,H.R.,Recruiter,Active,Mumbai,59000.0,99,70.9,15.0,2024-07-14,+91-9311545829
+E1663,Vikram,Martinez,vikram.martinez663@acmecorp.com,Male,17/02/1979,21/08/2019,,Engineering,Senior Engineer,Active,Mumbai,96200.0,3.0,69.8,6.0,2024-01-03,
+E1299,Neha,Taylor,neha.taylor299@acmecorp.com,MALE,09/07/1973,13/03/2015,11/04/2021,Finance,Finance Manager,Terminated,Mumbai,72900.0,3.0,80.4,67.0,2024-01-21,+91-9300130687
+E1918,Priya,Garcia,priya.garcia918@acmecorp.com,,1980-09-05,2015-05-24,,Engineering,Tech Lead,Active,Mumbai,USD 95700,Meets Expectations,70.6,60.0,11/05/2025,+91-9359581029
+E1436,Emma,Kumar,emma.kumar436@acmecorp.com,male,1990-02-14,2014-07-27,2016-04-20,Engineering,QA Engineer,Terminated,New York,68500.0,Meets Expectations,69.9,62.0,03-13-2024,+91-9317759567
+E1675,Carlos,Wilson,carlos.wilson675@acmecorp.com,Female,29/04/1993,2017-08-08,,Sales,Account Manager,Actv,New York,65600.0,4.0,63.2,22.0,2024-05-04,+91-9743563149
+E1865,Lucas,Silva,lucas.silva865@acmecorp.com,Male,1976-01-03,19/03/2016,,Support,Support Agent,Active,Bengaluru,52500.0,Needs Improvement,70.1,60.0,05 Feb 2024,+91-9752107913
+E1438,  PRIYA ,Martinez,priya.martinez438@acmecorp.com,NB,13 Oct 1980,06-09-2012,,Operations,Logistics Coordinator,Active,Bengaluru,"53,300 USD",N/A,81.0,47.0,Unknown,+91-9220640737
+E1325,Fatima,Kim,fatima.kim325@acmecorp.com,Male,1971-10-25,2031-03-15,2020-06-19,Finance,Finance Manager,Terminated,London,87700.0,3.0,78.9,3.0,,+91-9882092807
+E1403,Sneha,Garcia,sneha.garcia403@acmecorp.con,Male,"February 11, 1972",2031-03-15,,Engineering,QA Engineer,Active,London,112k,3.0,77.1,3.0,2024-05-12,+91-9715987036
+E1265,Ananya,Reddy,ananya.reddy265@acmecorp.com,Female,1979-02-17,23/06/2021,,Engineering,Software Engineer,Active,Hyderabad,96700.0,3.0,78.7,30.0,2025-02-15,-
+E1564,Aarav,Gupta,aarav.gupta564@acmecorp.com,NB,1987-04-26,09 Nov 2018,,Finance,Financial Analyst,Active,Singapore,54700.0,3.0,45.3,55.0,24 Sep 2024,+91-9794491380
+E1602,Olivia,tanaka  ,olivia.tanaka602@acmecorp.com,Male,17/11/1982,09/03/2018,,Customer Support,Customer Success Manager,Active,Mumbai,50400.0,4.0,Unknown,7.0,08 Nov 2024,+91-9964690585
+E1868,Rahul,Brown,rahul.brown868@acmecorp.com,Male,29/05/1983,2012-04-09,,Engineering,Tech Lead,Active,London,98k,2.0,86.6,72.0,2024-08-02,+91-9184977593
+E1278,Sofia,Khan,sofia.khan278@acmecorp.com,Male,28/07/1972,10 Feb 2017,,Customer Support,Support Lead,Active,New York,"40,900 USD",3.0,67.6,26.0,2024-10-05,+91-9536498868
+E1655,Mei,Singh,mei.singh655@acmecorp.com,Male,"December 25, 1972",2017-08-16,,Engineering,QA Engineer,Active,London,"$90,600",5.0,88.4,53.0,03-01-2024,+91-9620416120
+E1811,Kavya,Kim,kavya.kim811@acmecorp.com,Female,1975-10-12,2021-03-17,,Human Resources,Recruiter,Active,New York,50k,5.0,72.1,24.0,22 Feb 2025,+91-9903447450
+E1732,Layla,Garcia,LAYLA.GARCIA732@ACMECORP.COM,,"April 07, 1992",2013-08-15,,Engineering,Tech Lead,Active,Bengaluru,77900.0,Meets Expectations,83.2,45.0,2024-09-28,+91-9790876768
+E1711,Fatima,Iyer,fatima.iyer711@acmecorp.com,Female,02 Jan 1979,2012-06-20,,finance,Accountant,Active,New York,"$58,000",1.0,50.6,54.0,2024-07-19,+91-9867635136
+E1553,Carlos,Tanaka,carlos.tanaka553@acmecorp.com,Male,"August 23, 1991","November 10, 2022",,Customer Support,Support Agent,Active,new york,"47,900 USD",3.0,84.7,28.0,2025-02-22,+91-9655371257
+E1802,Mia,Davis,,Female,1978-02-12,2016-04-16,,Customer Support,Customer Success Manager,Active,Mumbai,49200.0,3.0,62.7,2.0,07 Apr 2024,+91-9619076072
+E1945,Vikram,Lopez,vikram.lopez945@acmecorp.com,Male,07-27-1972,15/10/2012,,Engineering,Software Engineer,Active,Singapore,"$66,800",2.0,76.3,72.0,"October 04, 2024",+91-9143462665
+E1953,Neha,Smith,neha.smith953@acmecorp.com,Female,19/04/1983,"April 10, 2022",,Eng,Senior Engineer,Active,Mumbai,70k,2.0,48.8,59.0,2024-12-31,+91-9307270176
+E1231,Neha,Patel,neha.patel231@acmecorp.com,Male,12/12/1966,"February 19, 2015",,Sales,Sales Executive,Active,Bengaluru,50200.0,5.0,67.6,0.0,01-15-2025,+91-9738456237
+E1245,  ROHAN ,Taylor,rohan.taylor245acmecorp.com,f,1972-03-18,12 Jan 2018,,Customer Support,Customer Success Manager,Active,London,64400.0,2.0,57.8,79.0,01-22-2025,+91-9946975711
+E1167,Mei,Taylor,mei.taylor167acmecorp.com,Female,"May 27, 1984",2017-04-14,,Operations,Logistics Coordinator,Active,london,74600.0,3.0,93.9,76.0,2024-04-24,
+E1502,Rahul,Lopez,rahul.lopez502@acmecorp.com,Female,04 Apr 1997,2019-09-06,,Customer Support,Customer Success Manager,Active,Bengaluru,45700.0,2.0,77.9,60.0,2024-08-30,+91-9782472311
+E1332,Priya,Kumar,priya.kumar332@acmecorp.com,F,1981-06-10,01/07/2020,,finance,Accountant,Active,Mumbai,USD 75500,3.0,63.1,4.0,03/03/2025,+91-9105701734
+E1869,Kavya,Lopez,kavya.lopez869@acmecorp.com,Male,1993-07-27,10 Jun 2024,,Engineering,Software Engineer,Active,Mumbai,"$112,100",5.0,65.2,8.0,2025-01-22,+91-9898943900
+E1835,Layla,Patel,layla.patel835@acmecorp.com,Male,"February 11, 1977",2014-09-12,,Marketing,,Active,London,75900.0,4.0,?,,02-03-2024,+91-9990340625
+E1775,Wei,Kim,wei.kim775@acmecorp.com,NA,1978-04-16,2024-02-05,,Ops,Operations Associate,active,Mumbai,47100.0,3.0,92.2,66.0,"March 10, 2024",+91-9794343671
+E1426,Hiro,lopez  ,hiro.lopez426@acmecorp.com,Female,1981-05-24,2015-12-31,,Engineering,Software Engineer,active,Hyderabad,76800.0,3.0,76.2,54.0,2024-12-03,+91-9706868200
+E1541,Olivia,Brown,?,Male,1988-04-16,"October 24, 2014",,Marketing,Brand Manager,Active,Bengaluru,57200.0,3.0,75.7,73.0,"June 17, 2025",+91-9936239341
+E1750,Priya,Kim,priya.kim750@acmecorp.com,Female,1995-10-08,09/03/2021,,Engg.,Software Engineer,Active,New York,-75711.0,2.0,66.5,53.0,2024-05-28,null
+E1762,Sofia,Kumar,sofia.kumar762@acmecorp.com,Female,1974-07-30,10/07/2021,,HR,Recruiter,Active,Singapore,63k,2.0,85.0,33.0,06/04/2024,+91-9597597358
+E1162,Kavya,Kumar,kavya.kumar162@acmecorp.com,Male,01-19-1974,10 Jul 2021,,Engineering,Senior Engineer,Active,Mumbai,108k,4.0,89.8,43.0,2024-11-15,+91-9736086842
+E1149,Sofia,sharma  ,sofia.sharma149@acmecorp.com,Male,"January 30, 1981",10/11/2017,,Human Resources,HRBP,Active,Mumbai,58k,4.0,80.8,42.0,12/04/2024,n/a
+E1226,  DIEGO ,Kumar,diego.kumar226@acmecorp.com,Male,13/04/1988,27/06/2016,,Human Resources,HRBP,Active,Bengaluru,-75057.0,3.0,67.9,5.0,"April 12, 2025",+91-9211917135
+E1685,Mia,Patel,mia.patel685@acmecorp.con,Unknown,13 Oct 1982,08-01-2020,,Eng,Senior Engineer,ACTIVE,Singapore,83100.0,5.0,90.2,18.0,"July 24, 2024",+91-9787465625
+E1094,  EMMA ,Martinez,emma.martinez94@acmecorp.com,Female,1975-05-23,"December 29, 2019",2023-10-08,Eng,Software Engineer,Terminated,Bengaluru,USD 71500,4.0,74.4,40.0,"February 17, 2025",+91-9402126816
+E1768,Ethan,Menon,ethan.menon768@acmecorp.con,male,31 May 1999,2023-04-13,13/01/2025,Engineering,Senior Engineer,Terminated,Singapore,132400.0,4.0,73.1,29.0,01 Apr 2025,+91-9133052429
+E1221,Emma,lopez  ,emma.lopez221@acmecorp.com,Male,1992-10-03,2019-06-03,,Sales,Sales Executive,Active,Singapore,"57,100 USD",Outstanding,71.3,49.0,2024-07-12,+91-9747863127
+E1597,  YUKI ,Patel,yuki.patel597@acmecorp.com,Male,"June 12, 1984",03 Jan 2021,,Marketing,Brand Manager,Active,new york,44k,3.0,64.8,63.0,02/08/2024,+91-9482699721
+E1699,Fatima,Gupta,fatima.gupta699@acmecorp.com,Male,05 Jan 1975,05-09-2013,25 Feb 2016,Engineering,Software Engineer,Terminated,Bengaluru,82300.0,Meets Expectations,68.7,50.0,01-26-2024,+91-9207922177
+E1473,Priya,Nair,priya.nair473@acmecorp.com,Male,05/11/1965,05/12/2014,,engineering,Software Engineer,active,Singapore,?,,55.0,0.0,17 May 2025,+91-9667229121
+E1504,Kavya,Patel,kavya.patel504@acmecorp.com,Female,1982-09-26,07-26-2018,,Sales,Sales Executive,Active,New York,60700.0,2.0,70.1,N/A,2024-07-21,+91-9791065116
+E1601,  NEHA ,Iyer,neha.iyer601@acmecorp.com,Female,12-09-1982,14/05/2012,,Operations,Operations Associate,Active,,76000.0,3.0,74.5,73.0,10/03/2025,+91-9685377882
+E1930,Sneha,Patel,sneha.patel930@acmecorp.com,,12-25-1989,2019-12-13,,Engineering,Software Engineer,Actv,New York,61500.0,2.0,59.8,22.0,2024-12-31,+91-9426387362
+E1034,Hiro,Davis,hiro.davis34@acmecorp.com,M,13 Jan 1988,2020-01-04,,Sales,Sales Manager,Actv,new york,USD 65500,4.0,83.2,11.0,2024-12-16,+91-9799870363
+E1217,  DIEGO ,Rao,diego.rao217@acmecorp.com,Female,"July 08, 1984",19/12/2014,,Engineering,Tech Lead,Actv,singapore,101200.0,3.0,68.6,73.0,21 Apr 2024,
+E1072,Kavya,Nair,kavya.nair72@acmecorp.com,FEMALE,09/09/1992,2019-02-23,,Operations,Operations Manager,Active,London,68200.0,Meets Expectations,68.7,25.0,2024-05-22,+91-9622433112
+E1220,Rahul,Wilson,rahul.wilson220@acmecorp.com,Female,2001-04-19,09-13-2023,,Engineering,Tech Lead,Active,Mumbai,69300.0,3.0,65.3,34.0,2024-01-31,+91-9117697809
+E1213,Wei,martinez  ,wei.martinez213@acmecorp.com,Male,10-12-1997,2023-05-26,,Ops,Operations Associate,Active,Mumbai,62700.0,2.0,69.9,10.0,"November 02, 2024",+91-9739489889
+E1915,Ava,Davis,ava.davis915@acmecorp.com,Female,1987-04-25,2020-06-15,,customer support,Support Lead,Active,London,30000.0,2.0,84.6,1.0,2024-07-31,+91-9176203064
+E1394,Sofia,Brown,sofia.brown394@acmecorp.com,Male,1986-10-10,2012-12-15,2018-09-06,Human Resources,Recruiter,Terminated,Bengaluru,67300.0,4.0,79.4,64.0,09-08-2024,+91-9650077570
+E1037,NOAH,Davis,NOAH.DAVIS37@ACMECORP.COM,M,01 Jul 1992,12-20-2020,,Sales,Sales Executive,Active,null,USD 55500,3.0,77.1,5.0,2024-10-20,+91-9496640356
+E1367,Sofia,Garcia,sofia.garcia367@acmecorp.com,F,05-16-1989,2012-06-01,,Fin,Accountant,Active,Singapore,92200.0,Unknown,45.7,52.0,2024-08-24,+91-9371417116
+E1012,  NOAH ,Wilson,noah.wilson12@acmecorp.com,Male,15/01/1984,2016-07-25,,Finance,N/A,Active,,"71,800 USD",3.0,,45.0,2024-02-21,+91-9546785087
+E1903,Liam,Gupta,liam.gupta903@acmecorp.com,Male,20 Dec 1975,01-20-2019,,sales,n/a,Active,Bengaluru,"$76,100",3.0,73.9,0.0,2025-05-14,+91-9708731314
+E1343,Olivia,gupta  ,olivia.gupta343@acmecorp.com,Male,06 Jul 1998,2021-08-08,,Marketing,Brand Manager,Active,New York,60200.0,3.0,NA,29.0,"January 11, 2025",+91-9274062090
+E1198,Sneha,Tanaka,sneha.tanaka198@acmecorp.com,Female,13/01/1978,18 Jan 2016,,Engineering,QA Engineer,Active,Singapore,"$107,900",5.0,50.3,5.0,06-22-2025,+91-9653211898
+E1725,Noah,Chen,noah.chen725@acmecorp.com,MALE,26 Jul 1994,07-26-2015,,HR,HR Manager,ACTIVE,Mumbai,62200.0,1.0,55.6,36.0,23 Dec 2024,+91-9620199952
+E1696,Kavya,Gupta,kavya.gupta696@acmecorp.com,Male,1985-11-26,10-15-2014,,Ops,Operations Associate,Active,Mumbai,61500.0,3.0,66.1,52.0,10/05/2025,+91-9818533079
+E1234,Liam,Chen,liam.chen234@acmecorp.com,Male,24 Nov 1991,"August 25, 2019",,Customer Support,Support Lead,Active,Singapore,"$37,200",3.0,70.4,19.0,21 Jan 2024,+91-9582131824
+E1695,Mei,singh  ,mei.singh695@acmecorp.com,F,1987-10-19,2018-10-28,,Sales,Account Manager,Active,bengaluru,77600.0,3.0,65.7,65.0,2025-04-02,+91-9971709775
+E1420,Ethan,Taylor,ethan.taylor420@acmecorp.com,male,1990-11-05,"July 25, 2017",,Finance,Accountant,Active,Bengaluru,81400.0,99,69.7,26.0,2024-04-07,+91-9796084643
+E1883,Sofia,Silva,sofia.silva883@acmecorp.com,Female,1972-10-12,2016-05-15,,Sales Dept,Sales Executive,Active,mumbai,67600.0,3.0,53.5,,14/05/2025,+91-9425605915
+E1932,Mia,Khan,mia.khan932@acmecorp.com,f,23/11/1984,2014-04-07,,Sales,Sales Executive,Active,London,"$49,100",2.0,80.8,,28/05/2024,
+E1608,Noah,Martinez,noah.martinez608@acmecorp.com,Male,03-01-1992,04-23-2015,,Finance,Financial Analyst,Active,Hyderabad,78900.0,3.0,80.8,71.0,08 Jun 2025,null
+E1837,Emma,Brown,emma.brown837@acmecorp.com,Male,1969-10-22,2019-04-26,,Customer Support,Customer Success Manager,Active,New York,41500.0,-,66.0,63.0,2024-12-18,+91-9274140539
+E1297,Mia,Silva,mia.silva297@acmecorp.com,Male,26 Mar 1991,12/02/2017,,Operations,Operations Manager,Active,New York,81700.0,2.0,74.7,71.0,29/07/2024,+91-9239664607
+E1063,  PRIYA ,Taylor,priya.taylor63@acmecorp.com,F,29/05/1967,15/11/2016,,Operations,Logistics Coordinator,Active,Hyderabad,56000.0,4.0,81.2,63.0,19 Apr 2025,+91-9972092559
+E1734,Sofia,Davis,sofia.davis734@acmecorp.com,f,03 Jan 1989,12/07/2014,2017-04-05,Human Resources,Recruiter,Terminated,new york,USD 63900,3.0,56.2,6.0,21 Feb 2024,+91-9318245286
+E1607,Ava,Kim,ava.kim607@acmecorp.com,Male,1996-06-22,2019-10-02,"February 09, 2021",ENGINEERING,Senior Engineer,Terminated,Hyderabad,94400.0,5.0,58.8,57.0,2024-09-30,+91-9331739040
+E1013,Emma,Sharma,emma.sharma13acmecorp.com,Female,07/08/1981,2014-02-13,,operations,,Active,New York,34k,5.0,67.4,75.0,2024-06-02,+91-9436028301
+E1435,Aarav,Brown,aarav.brown435@acmecorp.com,male,1990-12-22,18/11/2015,,Engineering,QA Engineer,Active,London,85100.0,5.0,57.0,2.0,2024-07-06,N/A
+E1017,Ava,Taylor,ava.taylor17@acmecorp.com,Male,1982-09-03,12 Oct 2016,,Human Resources,HR Manager,Active,Hyderabad,45700.0,4.0,81.2,42.0,26 May 2025,
+E1764,Wei,Taylor,wei.taylor764@acmecorp.com,,1971-05-08,2017-02-02,,Customer Support,Support Agent,Active,Hyderabad,38500.0,4.0,67.0,55.0,"May 21, 2024",+91-9862965551
+E1878,Carlos,Khan,carlos.khan878@acmecorp.com,f,1996-05-03,2018-02-01,,MKTG,Brand Manager,Active,London,77300.0,3.0,78.9,56.0,08 Feb 2024,+91-9316347879
+E1758,  VIKRAM ,Patel,vikram.patel758@acmecorp.com,Male,04/09/1980,05-20-2020,,Human Resources ,Recruiter,Active,New York,54800.0,3.0,78.2,,2025-02-07,+91-9566621840
+E1779,Arjun,Tanaka,arjun.tanaka779@acmecorp.com,Female,1977-06-05,14/12/2024,06-30-2025,Operations,Operations Associate,Terminated,Mumbai,54800.0,2.0,85.3,27.0,2025-06-20,+91-9432780113
+E1348,  SNEHA ,Singh,sneha.singh348@acmecorp.com,Male,12/08/1988,2014-03-21,,Marketing,Marketing Analyst,Active,Mumbai,65500.0,3.0,80.0,29.0,08/06/2024,+91-9150294170
+E1207,Mia,Davis,mia.davis207@acmecorp.com,male,1983-01-09,08 Mar 2023,,Finance,Finance Manager,Active,london,72000.0,3.0,45.1,78.0,,+91-9447851299
+E1090,Ethan,Kim,ethan.kim90acmecorp.com,m,"November 30, 1987",2023-05-04,30 Jun 2025,Engineering,Tech Lead,Terminated,Singapore,68200.0,5.0,75.6,71.0,2024-12-28,+91-9834913354
+E1307,Vikram,Wang,vikram.wang307@acmecorp.com,female,10-14-1986,2012-11-28,,Marketing,Marketing Analyst,Actv,london,74900.0,3.0,79.1,25.0,2025-05-06,+91-9755052944
+E1341,Olivia,Brown,olivia.brown341@acmecorp.com,Male,1993-07-10,2015-09-15,,Customer Support,Support Lead,Active,,51800.0,1.0,68.1,6.0,04-30-2024,+91-9807433314
+E1380,Carlos,Chen,carlos.chen380@acmecorp.com,female,1982-09-25,04-09-2019,,Marketing,Marketing Analyst,Active,mumbai,58100.0,4.0,85.1,54.0,"October 12, 2024",+91-9419542040
+E1344,James,Sharma,james.sharma344@acmecorp.com,M,1968-01-31,09-04-2016,,Operations,Operations Manager,Active,Mumbai,59000.0,3.0,87.7,45.0,2024-05-08,+91-9375785743
+E1471,Omar,Tanaka,omar.tanaka471@acmecorp.com,Female,25/03/1978,06-05-2012,,Sales,Sales Executive,Active,mumbai,USD 64900,4.0,,67.0,11/04/2024,+91-9909444146
+E1857,Diego,patel  ,diego.patel857@acmecorp.com,Male,25/05/2000,"August 02, 2022",,Customer Support,Customer Success Manager,Active,London,51500.0,4.0,74.1,12.0,2024-12-18,+91-9834455615
+E1896,Liam,Menon,liam.menon896@acmecorp.com,FEMALE,2015-06-01,11-04-2023,,Engineering,QA Engineer,active,New York,97600.0,3.0,51.7,N/A,2024-02-02,+91-9498665506
+E1551,Vikram,chen  ,vikram.chen551@acmecorp.com,Female,1983-04-24,02 Jan 2017,,Engineering,Senior Engineer,Active,Singapore,125400.0,4.0,68.1,16.0,2025-01-26,+91-9836448165
+E1598,Ethan,Menon,ethan.menon598@acmecorp.com,Male,1974-03-21,2017-06-08,,Customer Support,Customer Success Manager,Actv,Mumbai,42800.0,5.0,77.5,33.0,2024-11-24,+91-9943515360
+E1693,Olivia,Singh,olivia.singh693acmecorp.com,Male,1986-12-01,2017-05-20,,engineering,Senior Engineer,Active,bengaluru,76600.0,3.0,66.8,2.0,2024-01-20,+91-9891348373
+E1032,  LAYLA ,Johnson,layla.johnson32@acmecorp.com,Male,1984-07-05,2031-03-15,,Engineering,NA,Active,Singapore,84400.0,4.0,79.9,12.0,2024-01-01,+91-9525691340
+E1998,Arjun,Davis,,Female,1989-04-13,30/10/2017,,Customer Support,Support Lead,Active,Bengaluru,32k,3.0,82.4,N/A,2024-02-10,+91-9274696779
+E1657,Sophia,Wilson,sophia.wilson657@acmecorp.com,Male,1992-01-16,"September 10, 2017",,Engg.,Senior Engineer,Active,?,?,5.0,65.2,2.0,NA,+91-9404053062
+E1670,Hiro,Iyer,hiro.iyer670@acmecorp.com,F,1991-04-09,2021-05-04,,Engineering,Tech Lead,On Leave,Bengaluru,96700.0,3.0,60.7,19.0,2025-02-13,+91-9459748017
+E1172,Sofia,Taylor,SOFIA.TAYLOR172@ACMECORP.COM,Male,27/12/1968,2017-09-01,,Engineering,Tech Lead,Active,Hyderabad,97500.0,3.0,88.3,72.0,07 Feb 2025,+91-9105780099
+E1905,Aarav,smith  ,aarav.smith905@acmecorp.con,Female,1977-09-01,2016-02-29,,Finance,Finance Manager,Active,Hyderabad,91200.0,3.0,59.6,1.0,,+91-9169470662
+E1928,Diego,Iyer,diego.iyer928@acmecorp.com,female,24/02/1988,2014-10-31,,Marketing,Marketing Analyst,Active,London,"78,100 USD",3.0,72.9,36.0,2025-01-21,+91-9564729972
+E1408,Ethan,Reddy,ethan.reddy408@acmecorp.com,Male,1972-06-10,01/04/2017,,Engineering,Senior Engineer,Active,Hyderabad,88700.0,3.0,53.2,4.0,13/05/2025,+91-9196562967
+E1885,Fatima,Nair,fatima.nair885@acmecorp.com,MALE,"January 19, 1965",15 Jan 2014,,Engineering,Software Engineer,Active,Hyderabad,78400.0,Unknown,71.3,39.0,2024-09-12,+91-9447016731
+E1960,Layla,Khan,layla.khan960@acmecorp.com,Male,04 Apr 1992,2023-04-06,,Sales,Sales Manager,Active,London,"$46,500",3.0,Unknown,49.0,2025-02-02,+91-9290589098
+E1200,Mei,Chen,mei.chen200@acmecorp.com,Female,17/03/1991,13 Feb 2013,,Operations,Operations Manager,Active,London,82900.0,Exceeds Expectations,60.1,25.0,28/01/2024,+91-9366182205
+E1292,Sneha,Khan,sneha.khan292@acmecorp.com,m,1972-11-15,03/02/2016,,Customer Support,Support Agent,Active,London,42300.0,5.0,70.6,3.0,30/10/2024,+91-9364705924
+E1860,Sophia,Johnson,sophia.johnson860@acmecorp.com,Female,"October 18, 1996",2020-08-16,,Operations,Operations Associate,Active,Mumbai,62400.0,4.0,49.5,16.0,01-09-2025,Unknown
+E1583,Arjun,Wang,arjun.wang583@acmecorp.com,Male,1993-01-09,2031-03-15,,Sales,Account Manager,Active,Mumbai,60400.0,5.0,84.1,45.0,2025-01-03,+91-9908994150
+E1922,Yuki,Rao,yuki.rao922@acmecorp.com,f,30/07/1976,2017-03-15,,Marketing,Marketing Analyst,Active,Hyderabad,47100.0,4.0,64.5,63.0,08-30-2024,+91-9311935059
+E1510,Mia,Taylor,mia.taylor510@acmecorp.com,Male,1992-04-25,"August 09, 2022",,Human Resources,HR Generalist,Active,London,59400.0,3.0,57.1,37.0,,
+E1412,LIAM,Nair,LIAM.NAIR412@ACMECORP.COM,female,1973-07-20,18/09/2018,,Engineering,Tech Lead,Active,New York,84500.0,5.0,74.0,15.0,25/08/2024,+91-9950428986
+E1899,Rahul,lopez  ,rahul.lopez899@acmecorp.com,Female,03 Jun 1990,2019-09-10,2021-02-01,Sales,Sales Executive,Terminated,London,USD 89800,5.0,55.8,76.0,2024-10-27,+91-9673066833
+E1937,  LAYLA ,sharma  ,layla.sharma937@acmecorp.com,Male,1967-09-18,17/04/2013,,Engineering,QA Engineer,Active,Singapore,91900.0,2.0,43.2,76.0,24/03/2025,+91-9417520832
+E1286,DIEGO,Iyer,DIEGO.IYER286@ACMECORP.COM,Female,06 Jun 1971,2017-04-25,,Human Resources,HRBP,Active,Singapore,56k,2.0,67.1,10.0,13 May 2024,+91-9293162273
+E1502,Rahul,Lopez,rahul.lopez502@acmecorp.com,Female,04 Apr 1997,2019-09-06,,Customer Support,Customer Success Manager,Active,Bengaluru,45700.0,2.0,77.9,60.0,2024-08-30,+91-9782472311
+E1489,Hiro,Rao,hiro.rao489@acmecorp.com,Male,31/10/1982,"October 03, 2020",,MKTG,Content Strategist,ACTIVE,Singapore,88400.0,1.0,89.6,51.0,29 May 2025,+91-9948583201
+E1863,Vikram,tanaka  ,vikram.tanaka863@acmecorp.com,Female,07-22-1986,07 Jun 2017,,Marketing,Content Strategist,Active,Mumbai,65100.0,5.0,66.2,46.0,10 Jan 2025,+91-9926551301
+E1934,Arjun,Singh,arjun.singh934@acmecorp.com,Non-binary,n/a,11/10/2022,,Ops,Logistics Coordinator,Active,London,48700.0,3.0,65.6,7.0,2025-03-29,+91-9394192300
+E1929,Priya,Davis,priya.davis929@acmecorp.com,Male,1972-10-23,2021-04-21,,Finance,Financial Analyst,On Leave,New York,71400.0,5.0,62.4,5.0,13/04/2024,+91-9915667118
+E1133,Arjun,Menon,arjun.menon133@acmecorp.com,MALE,1984-07-29,2012-05-03,,Engineering,Senior Engineer,Active,London,82500.0,2.0,49.2,59.0,29/05/2025,+91-9775114457
+E1060,Fatima,Reddy,fatima.reddy60@acmecorp.com,m,27/08/1981,15/10/2013,,Finance,Finance Manager,Active,Mumbai,55600.0,3.0,89.6,Unknown,02/06/2024,+91-9496917817
+E1690,Fatima,Martinez,fatima.martinez690@acmecorp.com,Female,08-27-1985,2012-02-01,,ENGINEERING,QA Engineer,active,New York,NA,4.0,77.9,32.0,n/a,Unknown
+E1026,Arjun,Kim,arjun.kim26@acmecorp.com,F,18 Sep 1966,2012-08-23,,Sales,Account Manager,Active,Singapore,81100.0,3.0,84.1,70.0,15 Mar 2025,+91-9625723728
+E1100,Kavya,Reddy,kavya.reddy100@acmecorp.com,,02/07/1990,"October 16, 2020",,Customer Support,Customer Success Manager,Active,Mumbai,44600.0,4.0,74.3,4.0,2025-01-25,+91-9748533691
+E1531,Ethan,Sharma,ethan.sharma531@acmecorp.com,Male,1988-10-17,03/10/2013,,Fin,Finance Manager,Active,Singapore,79100.0,3.0,78.2,4.0,11 Feb 2024,+91-9973759190
+E1588,Fatima,Gupta,fatima.gupta588@acmecorp.com,MALE,1987-09-29,11/05/2022,,Engineering,Tech Lead,On Leave,London,96700.0,4.0,75.9,53.0,2024-08-13,+91-9439193511
+E1664,Priya,Singh,priya.singh664@acmecorp.com,male,19 Feb 1978,2023-07-05,,Engineering,Software Engineer,Active,Hyderabad,94500.0,6,82.2,63.0,20/03/2025,null
+E1776,Priya,Wang,PRIYA.WANG776@ACMECORP.COM,Male,28 Mar 1982,"December 29, 2015",,Marketing,Content Strategist,Active,Mumbai,64500.0,3.0,64.5,40.0,24 May 2024,+91-9698746854
+E1788,Rohan,Iyer,rohan.iyer788@acmecorp.com,,2015-06-01,2017-04-17,2024-12-31,operations,Operations Associate,Active,Hyderabad,57400.0,3.0,Unknown,39.0,20 Dec 2024,+91-9463153698
+E1520,Hiro,Martinez,hiro.martinez520@acmecorp.com,Male,1977-05-19,11-06-2014,,Operations,Operations Manager,Active,New York,59800.0,4.0,54.9,13.0,29 Apr 2025,+91-9785079600
+E1363,Carlos,Kumar,carlos.kumar363@acmecorp.com,Male,09-25-1981,26 Feb 2014,,Eng,Software Engineer,Active,Singapore,9500000.0,4.0,46.3,14.0,12-28-2024,+91-9306171341
+E1309,Rahul,Chen,rahul.chen309@acmecorp.com,Female,1996-02-03,2019-06-20,,Engg.,QA Engineer,Active,Hyderabad,143000.0,3.0,68.4,1.0,2024-06-19,+91-9168245899
+E1795,Layla,Chen,layla.chen795@acmecorp.com,Male,18/06/1989,08/12/2013,,Engineering,Tech Lead,Active,Hyderabad,74800.0,2.0,86.3,24.0,04/07/2024,+91-9690916677
+E1828,Ethan,Patel,ethan.patel828@acmecorp.com,female,"January 26, 1977",03/03/2018,,Customer Support,Support Lead,Active,London,56400.0,4.0,71.4,7.0,02-21-2024,+91-9174586926
+E1604,Rahul,Kim,rahul.kim604@acmecorp.com,M,14/10/1991,10-09-2018,,Customer Support,Customer Success Manager,Actv,Mumbai,45300.0,4.0,null,27.0,22/05/2025,+91-9837007653
+E1252,Hiro,Kim,hiro.kim252@acmecorp.com,f,16/08/1999,04-07-2021,,Sales,Sales Executive,Active,Singapore,78100.0,3.0,64.2,72.0,2024-08-29,+91-9860406020
+E1544,Rahul,silva  ,rahul.silva544@acmecorp.com,Male,27/11/1993,06 Feb 2015,,Engineering,Tech Lead,ACTIVE,hyderabad,71000.0,5.0,72.0,74.0,10 Mar 2025,+91-9462381613
+E1481,Carlos,Singh,carlos.singh481@acmecorp.com,Female,2000-12-30,2031-03-15,,Engineering,Tech Lead,Active,Mumbai,"96,600 USD",2.0,58.3,77.0,,+91-9145687975
+E1441,Rahul,Garcia,rahul.garcia441@acmecorp.com,Female,05-14-1990,14/07/2015,,Engineering,Software Engineer,Active,New York,113300.0,5.0,70.8,70.0,2024-08-13,+91-9752120649
+E1647,Rahul,Kim,rahul.kim647@acmecorp.com,M,1969-06-23,2015-07-07,2021-11-03,Sales,Sales Manager,terminated,New York,56800.0,4.0,80.3,47.0,16 Aug 2024,+91-9485550767
+E1476,James,Brown,james.brown476@acmecorp.com,Female,1986-02-28,"December 01, 2018",,Sales,Account Manager,Active,London,69600.0,4.0,66.8,33.0,26/12/2024,+91-9335292306
+E1022,  MIA ,Nair,mia.nair22@acmecorp.com,Female,1983-08-27,22/08/2017,,Customer Support,Support Lead,Active,Bengaluru,Unknown,Exceeds Expectations,n/a,51.0,07-04-2024,
+E1062,Sofia,Kim,sofia.kim62@acmecorp.com,FEMALE,17 Nov 1995,12 Jul 2023,,Marketing,Marketing Analyst,Active,Singapore,62300.0,4.0,80.5,78.0,04 May 2025,+91-9704809502
+E1148,Sophia,Davis,sophia.davis148@acmecorp.com,Male,09/11/1971,2014-08-07,2020-01-18,Sales,Sales Manager,Terminated,Mumbai,67300.0,3.0,79.8,44.0,05/06/2025,+91-9605583614
+E1483,Noah,Davis,noah.davis483@acmecorp.com,Female,01-07-1978,2022-05-12,,Engineering,Senior Engineer,Active,Hyderabad,58k,3.0,-,47.0,02-20-2025,+91-9790367371
+E1727,Aarav,Kumar,aarav.kumar727@acmecorp.com,Female,07/04/1969,2017-03-19,,HR,HR Generalist,Active,Hyderabad,56800.0,3.0,70.6,11.0,2024-01-09,+91-9468949988
+E1958,Mia,Rao,mia.rao958@acmecorp.com,F,1987-01-13,11-15-2023,,Sales,Account Manager,Active,Singapore,"77,800 USD",3.0,58.6,0.0,30/01/2024,+91-9859135597
+E1786,Hiro,Lopez,hiro.lopez786@acmecorp.com,MALE,31/03/1988,2019-09-14,,Operations,Unknown,Active,London,41500.0,3.0,85.6,50.0,2024-06-03,+91-9884780023
+E1257,Noah,Nair,noah.nair257@acmecorp.com,Male,27 Aug 1969,2019-06-20,,Engineering,QA Engineer,Active,Bengaluru,"86,000 USD",2.0,63.1,20.0,"February 09, 2024",+91-9547135656
+E1052,Emma,Silva,emma.silva52@acmecorp.com,M,10-08-1968,"February 09, 2016",,Operations,Operations Manager,Active,Bengaluru,67400.0,3.0,75.7,11.0,2024-05-04,
+E1242,Vikram,Khan,vikram.khan242@acmecorp.com,Male,1979-02-06,2014-05-27,,Engineering,Senior Engineer,ACTIVE,Singapore,97400.0,2.0,58.8,4.0,2024-08-19,+91-9698565548
+E1173,Priya,Davis,priya.davis173@acmecorp.com,null,1969-01-21,2017-05-05,,Cust. Support,Customer Success Manager,Active,London,47900.0,3.0,59.6,0.0,2024-02-17,+91-9787850128
+E1035,  FATIMA ,Davis,fatima.davis35@acmecorp.com,Female,1998-04-16,2020-04-21,,Engineering,Tech Lead,Active,hyderabad,76100.0,2.0,69.9,0.0,"May 24, 2025",+91-9918756901
+E1178,Kavya,Wilson,kavya.wilson178@acmecorp.com,Female,08 Mar 1979,2021-03-02,2024-12-31,Customer Support,Support Lead,Active,Mumbai,"48,100 USD",1.0,84.1,39.0,2024-07-05,+91-9405943244
+E1679,Sofia,Garcia,sofia.garcia679@acmecorp.com,Female,"October 12, 1985",02 Mar 2016,"October 09, 2018",Engineering,Senior Engineer,Terminated,Singapore,116k,5.0,87.3,61.0,"May 10, 2025",+91-9472902030
+E1738,Neha,garcia  ,NEHA.GARCIA738@ACMECORP.COM,Female,02-19-1975,05/01/2016,,Sales,Account Manager,Active,London,67300.0,3.0,76.8,63.0,"June 20, 2024",+91-9118379575
+E1120,  YUKI ,Garcia,yuki.garcia120@acmecorp.com,Male,"July 13, 1993",22 Oct 2016,,Marketing,Brand Manager,Active,Mumbai,78900.0,3.0,63.0,43.0,04 May 2025,+91-9817446156
+E1974,Omar,Reddy,omar.reddy974@acmecorp.com,Male,19 Jan 1971,2020-04-25,"December 23, 2023",Engineering,Software Engineer,Terminated,Bengaluru,"90,900 USD",-,68.2,43.0,Unknown,+91-9599830688
+E1275,Sophia,Garcia,sophia.garcia275@acmecorp.com,Female,1979-04-02,2017-06-16,,Sales,Account Manager,Active,London,81500.0,2.0,,1.0,2025-03-19,+91-9597310874
+E1044,Wei,rao  ,wei.rao44@acmecorp.com,Female,1972-08-30,2014-04-08,,Operations,,Active,Mumbai,55800.0,4.0,72.6,59.0,2024-10-09,+91-9755850381
+E1300,Liam,Kim,liam.kim300@acmecorp.com,Male,1990-12-28,2014-05-19,2024-12-31,Operations,Operations Associate,Active,London,45700.0,,88.8,49.0,04 Dec 2024,+91-9130038602
+E1836,James,Iyer,james.iyer836@acmecorp.com,Female,19/08/1976,2023-11-12,,Operations,Logistics Coordinator,Active,London,84900.0,5.0,73.8,44.0,,+91-9717822241
+E1076,Lucas,Martinez,lucas.martinez76@acmecorp.con,Female,19/02/1969,2013-06-01,,Engineering,Senior Engineer,Active,Singapore,107800.0,5.0,58.6,53.0,2024-08-24,+91-9979342633
+E1720,Olivia,Davis,olivia.davis720@acmecorp.com,f,26/05/1992,24 Dec 2023,2024-12-31,Sales,Account Manager,Terminated,Mumbai,96700.0,4.0,62.9,,2025-02-16,+91-9463158664
+E1368,Ethan,Iyer,ethan.iyer368@acmecorp.com,f,1986-10-11,04/04/2024,,Engineering,Software Engineer,Active,London,80000.0,4.0,50.1,57.0,2025-01-16,+91-9134572308
+E1906,Rohan,smith  ,rohan.smith906@acmecorp.com,Female,1990-03-22,19 Nov 2022,,Sales,Account Manager,Active,Mumbai,84100.0,4.0,81.2,25.0,null,+91-9242366376
+E1212,Vikram,Davis,vikram.davis212@acmecorp.con,female,21 Jan 1977,2016-07-23,,Engineering,QA Engineer,active,Bengaluru,97300.0,3.0,70.3,25.0,2024-02-26,+91-9351445005
+E1267,Ananya,Khan,ananya.khan267@acmecorp.com,male,27/12/1980,2022-05-18,,Engineering,QA Engineer,Active,Hyderabad,85900.0,3.0,68.8,79.0,N/A,+91-9998625982
+E1311,  SNEHA ,khan  ,sneha.khan311@acmecorp.com,Female,1979-07-01,26 Jan 2018,,Sales,Sales Executive,Active,New York,70900.0,5.0,66.6,48.0,2025-01-08,+91-9897037317
+E1728,Priya,Gupta,priya.gupta728@acmecorp.com,Male,25 Feb 1980,17/04/2016,,SALES,Account Manager,ACTIVE,London,"$95,300",Meets Expectations,78.5,9.0,21/10/2024,
+E1444,Sofia,Kumar,sofia.kumar444@acmecorp.com,Non-binary,1988-03-02,21/05/2022,,Engineering,QA Engineer,ACTIVE,Hyderabad,105600.0,3.0,74.5,74.0,16/02/2025,+91-9345650331
+E1503,Fatima,Johnson,fatima.johnson503@acmecorp.com,Male,27 Jun 1996,10/04/2024,,Sales,Sales Executive,Active,Bengaluru,67000.0,-,93.5,20.0,2024-05-22,+91-9439649174
+E1495,Emma,Davis,emma.davis495@acmecorp.com,Female,"August 13, 1982",12-10-2023,,Marketing,Marketing Analyst,Active,Mumbai,53k,-,55.8,66.0,21 Oct 2024,+91-9875227422
+E1033,Mia,lopez  ,mia.lopez33@acmecorp.com,male,1977-01-04,2020-01-21,,Engineering,QA Engineer,Active,bengaluru,76700.0,3.0,68.4,35.0,2024-08-23,+91-9963612167
+E1009,  HIRO ,Khan,hiro.khan9@acmecorp.com,Male,1988-08-02,2019-02-16,2009-01-01,sales,Account Manager,Terminated,London,47700.0,3.0,63.1,31.0,11 Mar 2025,+91-9848271449
+E1688,Aarav,Chen,aarav.chen688@acmecorp.com,Male,1976-12-04,"August 06, 2014",,Operations,Operations Manager,Active,,54200.0,3.0,81.9,24.0,2024-06-12,+91-9918144225
+E1160,  RAHUL ,Wilson,rahul.wilson160@acmecorp.com,Female,1998-05-15,2022-08-18,,Engineering,Tech Lead,Active,London,104900.0,3.0,68.9,Unknown,15/11/2024,+91-9130873697
+E1285,Kavya,Rao,kavya.rao285@acmecorp.com,Non-binary,1993-12-20,2017-02-14,,Sales,Sales Manager,Active,Singapore,60200.0,Meets Expectations,78.2,30.0,01-02-2024,+91-9447341336
+E1295,Mei,Iyer,,Female,30 Mar 1968,24/02/2017,,Customer Support,Customer Success Manager,Active,London,53400.0,3.0,68.1,53.0,"January 26, 2024",+91-9623349511
+E1616,Mia,Wang,mia.wang616@acmecorp.com,Male,1975-10-24,02/12/2019,,Operations,Logistics Coordinator,Active,Singapore,57600.0,3.0,89.2,79.0,2024-09-23,+91-9101809671
+E1824,Ava,Kumar,ava.kumar824@acmecorp.com,Female,1975-01-26,26/04/2015,,operations,Operations Manager,Active,Mumbai,62800.0,3.0,60.7,6.0,"August 12, 2024",+91-9960860431
+E1625,Priya,Patel,priya.patel625@acmecorp.com,Male,10/10/1985,"January 16, 2018",,Sales,Account Manager,Actv,New York,79800.0,4.0,64.4,50.0,13 Jan 2024,+91-9988876456
+E1277,Noah,Lopez,noah.lopez277@acmecorp.com,Female,1991-04-09,2022-07-29,,Sales,Sales Executive,Active,bengaluru,67600.0,4.0,80.2,14.0,04-05-2024,NA
+E1961,Vikram,Gupta,-,Female,1995-01-29,25 Apr 2019,,Sales Dept,Account Manager,Active,London,66500.0,Exceeds Expectations,64.1,57.0,2024-02-16,+91-9888686580
+E1603,Noah,Martinez,noah.martinez603acmecorp.com,Male,1996-11-13,2019-04-04,,Fin,Financial Analyst,Active,Bengaluru,76900.0,4.0,87.4,18.0,15/05/2025,
+E1484,Vikram,Brown,vikram.brown484@acmecorp.com,F,04-17-2000,2023-10-09,2024-10-22,Human Resources,Recruiter,Terminated,London,57800.0,3.0,88.8,64.0,09-12-2024,n/a
+E1496,Rahul,Gupta,rahul.gupta496@acmecorp.com,Male,25/07/1990,2019-12-19,,Sales,Sales Manager,Active,Singapore,81400.0,3.0,66.4,38.0,2024-01-17,+91-9436131910
+E1182,Aarav,Rao,aarav.rao182@acmecorp.com,Male,22/07/1990,"April 28, 2013",,Sales,Account Manager,active,Singapore,39600.0,Exceeds Expectations,57.5,4.0,2024-03-02,+91-9110025562
+E1827,Neha,johnson  ,neha.johnson827@acmecorp.com,Female,24/10/1972,2019-08-22,,Engineering,Tech Lead,Actv,London,133900.0,2.0,66.7,3.0,28 Mar 2024,+91-9876448603
+E1345,Neha,Patel,neha.patel345@acmecorp.com,M,10-03-1972,2015-02-07,,Ops,Operations Associate,Active,Bengaluru,"37,900 USD",2.0,64.1,59.0,N/A,+91-9344254813
+E1684,Vikram,Singh,vikram.singh684@acmecorp.com,Female,1980-08-23,2018-01-08,,Marketing,Content Strategist,Active,Singapore,57k,2.0,82.9,64.0,20 Oct 2024,+91-9202655850
+E1744,  VIKRAM ,Rao,vikram.rao744@acmecorp.com,Female,1968-09-27,26/04/2017,,Sales,,Active,Mumbai,83600.0,3.0,65.3,53.0,17/07/2024,+91-9943065683
+E1846,NOAH,Menon,NOAH.MENON846@ACMECORP.COM,FEMALE,1987-12-17,2021-03-31,,Sales,Sales Manager,active,Bengaluru,94400.0,3.0,58.2,65.0,2024-04-01,+91-9880406000
+E1036,Arjun,Smith,arjun.smith36@acmecorp.com,Male,27/08/1987,"September 04, 2018",2009-01-01,Engineering,QA Engineer,TERMINATED,Mumbai,100500.0,2.0,84.3,55.0,2024-03-11,+91-9729419950
+E1156,Sneha,Kim,sneha.kim156@acmecorp.com,Female,29/11/1995,02-19-2022,,Engineering,Senior Engineer,On Leave,Bengaluru,144800.0,,86.5,19.0,2024-10-08,+91-9365715044
+E1002,Hiro,Wilson,hiro.wilson2@acmecorp.com,Female,1969-03-25,13/02/2016,,Operations,Operations Manager,Active,Unknown,"$49,100",3.0,69.4,14.0,2024-08-31,+91-9299641104
+E1754,  RAHUL ,kim  ,rahul.kim754@acmecorp.com,Non-Binary,21 Aug 1990,2023-06-24,,Finance,Finance Manager,Active,London,60800.0,3.0,67.4,41.0,2024-09-22,+91-9876864287
+E1508,Wei,Silva,wei.silva508@acmecorp.com,Male,1982-07-02,2012-09-20,,Sales,Account Manager,Actv,Mumbai,USD 64600,4.0,69.9,n/a,10 Apr 2025,+91-9120201898
+E1497,  YUKI ,Reddy,yuki.reddy497@acmecorp.com,M,1990-03-21,21/04/2013,,Marketing,Brand Manager,Active,Singapore,"50,900 USD",2.0,62.4,31.0,10-31-2024,+91-9905494370
+E1308,Diego,Sharma,diego.sharma308@acmecorp.com,F,1984-08-20,2021-08-08,,Engineering,Senior Engineer,Active,bengaluru,79300.0,4.0,60.6,64.0,2025-04-29,+91-9234574307
+E1289,Carlos,Lopez,carlos.lopez289@acmecorp.com,Male,1965-07-01,2013-05-17,,Engineering,Senior Engineer,Active,Hyderabad,110300.0,3.0,,51.0,"July 01, 2024",+91-9140066737
+E1957,Kavya,Martinez,kavya.martinez957@acmecorp.com,Female,10 Dec 1970,08 Jan 2016,,Sales,Account Manager,Active,Singapore,62000.0,3.0,75.7,14.0,2024-08-15,+91-9280317620
+E1560,Liam,Johnson,liam.johnson560@acmecorp.com,Male,"May 27, 1995",2022-07-01,2025-06-30,Engineering,QA Engineer,Terminated,Singapore,95300.0,3.0,85.5,22.0,10-31-2024,+91-9864274737
+E1414,Sofia,lopez  ,sofia.lopez414@acmecorp.com,Male,1987-06-03,"December 26, 2023",,Human Resources,Recruiter,Actv,London,50100.0,4.0,86.5,40.0,14/03/2024,+91-9326835893
+E1421,Kavya,Lopez,kavya.lopez421@acmecorp.com,F,"May 12, 1988",2014-03-07,,Human Resources,HRBP,Active,Bengaluru,77900.0,Exceeds Expectations,67.8,61.0,12/03/2024,+91-9824765820
+E1141,Lucas,Khan,lucas.khan141@acmecorp.com,Male,20 Feb 1968,2012-01-19,,Sales,Sales Manager,Active,singapore,84300.0,,66.7,69.0,2024-03-20,+91-9847946178
+E1223,Hiro,Martinez,hiro.martinez223@acmecorp.com,male,1990-12-06,06-27-2017,17 Jun 2018,Customer Support,Support Lead,Terminated,New York,58600.0,2.0,58.8,65.0,06 Jan 2024,+91-9650671168
+E1864,  MIA ,Wang,mia.wang864@acmecorp.com,F,22/04/1992,17/08/2013,2024-12-31,Engg.,Software Engineer,Active,London,"$54,200",99,69.2,24.0,05-23-2025,+91-9489312564
+E1183,James,Tanaka,james.tanaka183@acmecorp.com,Male,"November 14, 1973",15 Nov 2013,2018-01-09,Engineering,QA Engineer,TERMINATED,Singapore,106100.0,2.0,61.3,35.0,2025-05-27,+91-9605183034
+E1843,Yuki,Khan,yuki.khan843@acmecorp.com,m,12/11/1980,2018-02-16,,Sales,Account Manager,Active,London,64500.0,1.0,62.8,13.0,2025-05-04,+91-9255883608
+E1999,Lucas,Brown,lucas.brown999@acmecorp.com,Female,11 Jan 1972,"January 25, 2021",,Engineering,QA Engineer,Active,Bengaluru,62200.0,2.0,78.5,11.0,2024-02-08,+91-9855499092
+E1978,  ANANYA ,Wang,ananya.wang978@acmecorp.com,Female,1977-03-28,2015-08-25,,Sales,Sales Executive,Active,London,82500.0,3.0,67.7,57.0,N/A,+91-9895302464
+E1672,  AARAV ,Garcia,aarav.garcia672@acmecorp.com,Male,1973-07-26,"February 04, 2020",,Customer Support,Customer Success Manager,Active,New York,44700.0,3.0,77.4,9.0,11/10/2024,+91-9592348481
+E1848,Ethan,Kim,ethan.kim848@acmecorp.com,Female,1990-06-23,2023-11-17,,Engineering,Senior Engineer,ACTIVE,New York,117100.0,4.0,N/A,5.0,29/01/2025,+91-9702345995
+E1511,Layla,Singh,layla.singh511@acmecorp.com,M,1999-03-31,2024-11-15,,Operations,Logistics Coordinator,Active,Singapore,54800.0,3.0,80.5,8.0,11/09/2024,+91-9173152891
+E1912,Noah,Garcia,noah.garcia912@acmecorp.com,Female,09/09/1970,2015-04-26,,Cust. Support,Support Lead,Active,Hyderabad,47000.0,1.0,58.6,35.0,2024-11-08,+91-9104499144
+E1731,Hiro,Johnson,hiro.johnson731@acmecorp.com,Male,1963-08-06,"January 05, 2012",,Human Resources,HR Manager,Active,mumbai,51600.0,3.0,68.4,1.0,2024-05-15,+91-9821355592
+E1611,Diego,Brown,diego.brown611@acmecorp.com,Female,1993-02-27,2023-12-30,,Finance,Finance Manager,Active,Hyderabad,53800.0,3.0,89.1,47.0,23 Apr 2024,+91-9988965966
+E1892,Omar,Singh,omar.singh892@acmecorp.com,Female,26/07/1985,2013-11-26,2019-09-14,Engineering,Senior Engineer,TERMINATED,New York,94400.0,4.0,68.2,55.0,2025-03-17,+91-9548373117
+E1747,Wei,Sharma,wei.sharma747@acmecorp.com,MALE,19 May 1975,24/03/2024,,Sales Dept,Sales Manager,Active,Mumbai,75500.0,3.0,83.4,78.0,2025-02-18,+91-9485695460
+E1970,Wei,Smith,wei.smith970acmecorp.com,Male,25 Aug 1988,2021-10-12,,engineering,QA Engineer,Active,London,69000.0,4.0,67.4,10.0,2024-04-03,+91-9371982878
+E1368,Ethan,Iyer,ethan.iyer368@acmecorp.com,f,1986-10-11,04/04/2024,,Engineering,Software Engineer,Active,London,80000.0,4.0,50.1,57.0,2025-01-16,+91-9134572308
+E1117,Omar,gupta  ,omar.gupta117@acmecorp.com,Male,13/06/1977,2021-10-03,,finance,Financial Analyst,Active,New York,85300.0,3.0,81.7,,2025-03-02,+91-9127158897
+E1853,Sneha,Taylor,sneha.taylor853@acmecorp.com,f,29 Sep 1996,10-25-2024,,Customer Support,Support Agent,Active,New York,48500.0,4.0,72.1,10.0,22 Aug 2024,+91-9437179984
+E1001,Olivia,Rao,olivia.rao1@acmecorp.com,Male,08 Feb 1985,09/01/2015,,Sales Dept,Sales Executive,Active,Hyderabad,60900.0,Unknown,62.6,43.0,05/05/2024,
+E1113,Carlos,menon  ,carlos.menon113@acmecorp.com,FEMALE,11 Jun 1990,15 Mar 2012,,MKTG,Brand Manager,Active,Bengaluru,65k,2.0,69.1,65.0,2024-07-02,+91-9660810464
+E1600,Neha,Johnson,neha.johnson600@acmecorp.com,Female,20/01/1984,08/10/2017,,Sales,Sales Manager,Active,New York,51800.0,3.0,46.2,26.0,01-13-2025,+91-9963812284
+E1686,Aarav,Reddy,aarav.reddy686@acmecorp.com,Non-Binary,1976-04-17,2024-06-08,,SALES,Sales Executive,On Leave,Singapore,58k,4.0,52.0,47.0,02 Jan 2024,+91-9588736231
+E1765,Rohan,Khan,rohan.khan765@acmecorp.com,Female,2001-05-09,29/08/2024,,Human Resources,HR Manager,Active,London,64600.0,,60.7,0.0,,+91-9529498365
+E1165,Sneha,garcia  ,sneha.garcia165@acmecorp.com,male,1989-04-15,2013-02-25,08 Apr 2016,Engineering,Tech Lead,Terminated,Bengaluru,114400.0,5.0,98.2,2.0,2024-11-25,+91-9798758720
+E1967,Vikram,Lopez,vikram.lopez967@acmecorp.com,Male,11/04/1972,2014-09-23,,Engineering,Software Engineer,Active,London,85100.0,,64.7,10.0,01 Oct 2024,+91-9269701813
+E1071,OLIVIA,Chen,OLIVIA.CHEN71@ACMECORP.COM,Male,1986-12-20,2015-10-26,2019-12-29,Sales,Account Manager,Terminated,Singapore,73900.0,2.0,NA,51.0,2024-10-27,+91-9728249704
+E1184,Diego,Menon,diego.menon184@acmecorp.com,Male,,"January 01, 2018",,Operations,Operations Manager,Active,London,42400.0,2.0,73.5,4.0,01 Jan 2025,+91-9622706656
+E1677,Ethan,Nair,ethan.nair677@acmecorp.com,Male,23/03/2000,03/08/2022,,Sales,Sales Manager,Active,Hyderabad,USD 80700,4.0,79.7,21.0,07 May 2025,+91-9604827019
+E1959,Ethan,Brown,ethan.brown959@acmecorp.com,M,22/10/1980,2019-02-17,11 Jan 2025,sales,Account Manager,Terminated,Bengaluru,40700.0,4.0,74.0,57.0,2024-05-21,+91-9915277018
+E1372,Omar,kim  ,omar.kim372@acmecorp.com,Female,04-26-1986,"January 23, 2023",,Engineering,Software Engineer,Active,Singapore,75900.0,5.0,82.4,4.0,27 Jun 2024,+91-9164477388
+E1274,Olivia,Kim,olivia.kim274acmecorp.com,Female,1988-05-12,2014-04-21,,Finance,Accountant,on leave,London,65300.0,Poor,58.4,51.0,2024-12-01,+91-9519370251
+E1704,Hiro,Kim,hiro.kim704@acmecorp.com,male,"September 02, 1984",2022-12-12,,Engineering,Software Engineer,Active,Mumbai,105300.0,5.0,65.1,46.0,2025-01-06,+91-9802915246
+E1000,Diego,Patel,diego.patel0@acmecorp.com,m,04/09/1984,"February 13, 2021",,Operations,Logistics Coordinator,Actv,Hyderabad,"68,100 USD",,89.5,43.0,n/a,+91-9326295684
+E1566,Lucas,Taylor,lucas.taylor566@acmecorp.con,f,1974-07-22,2023-01-17,,Operations,Logistics Coordinator,Active,Mumbai,"$63,900",4.0,67.0,76.0,2025-03-13,+91-9263928309
+E1887,Emma,Menon,emma.menon887@acmecorp.com,Female,18/03/1964,26/02/2012,,Engineering,Software Engineer,Active,Bengaluru,"$83,200",3.0,71.5,49.0,2024-03-27,+91-9707389100
+E1540,Sneha,Chen,sneha.chen540@acmecorp.com,Female,null,2016-01-31,,Customer Support,Support Agent,active,Hyderabad,44100.0,4.0,82.7,7.0,2024-02-01,+91-9950507501
+E1500,Mei,lopez  ,mei.lopez500@acmecorp.com,Female,19 Jul 1966,2012-05-07,,Finance,Finance Manager,Active,singapore,74100.0,2.0,59.8,1.0,2024-06-14,+91-9165706364
+E1718,Kavya,Nair,NA,Female,1995-10-24,2017-08-17,,finance,Financial Analyst,Active,New York,79800.0,2.0,89.5,5.0,"May 08, 2025",+91-9565079716
+E1383,Neha,Tanaka,neha.tanaka383@acmecorp.com,M,1984-12-07,2018-01-31,,Sales,Account Manager,Active,London,USD 51100,3.0,,18.0,13/06/2024,+91-9193897265
+E1405,Mia,Johnson,mia.johnson405@acmecorp.com,Female,1986-10-23,15/07/2018,,Customer Support,Customer Success Manager,Active,Hyderabad,49400.0,2.0,92.2,48.0,05 Nov 2024,+91-9396680596
+E1561,Yuki,Wang,yuki.wang561@acmecorp.com,F,1987-06-10,31/12/2022,,Engineering,Senior Engineer,Active,New York,81500.0,4.0,91.1,28.0,2024-01-09,+91-9222296655
+E1862,Noah,Brown,noah.brown862@acmecorp.com,F,2015-06-01,"September 02, 2021",,Operations,Logistics Coordinator,Active,Singapore,69900.0,4.0,71.7,42.0,2024-03-12,+91-9574908153
+E1020,Carlos,Sharma,carlos.sharma20@acmecorp.com,Male,12-29-1988,16/10/2015,,Operations,Operations Associate,Active,Hyderabad,62700.0,2.0,67.3,16.0,02/06/2024,+91-9833859089
+E1805,Hiro,Brown,hiro.brown805@acmecorp.com,m,1976-08-27,2015-03-04,,Engineering,Tech Lead,Active,Bengaluru,108500.0,3.0,64.5,,29/01/2024,+91-9352911235
+E1176,Layla,Taylor,layla.taylor176@acmecorp.com,Female,1996-10-13,"October 14, 2018",,Sales Dept,Sales Executive,Active,Bengaluru,47800.0,3.0,70.4,58.0,2025-06-17,+91-9352497020
+E1335,Hiro,Reddy,hiro.reddy335@acmecorp.com,Female,1994-12-02,2023-02-02,"June 30, 2025",MKTG,Content Strategist,Terminated,London,61200.0,4.0,89.0,20.0,2024-09-12,+91-9964470871
+E1379,Lucas,wang  ,lucas.wang379@acmecorp.com,m,15/11/1982,2022-07-21,,Fin,Financial Analyst,Active,Mumbai,60300.0,3.0,72.5,17.0,26/09/2024,+91-9734359209
+E1545,Fatima,Singh,fatima.singh545@acmecorp.com,Female,12-19-1980,12-03-2020,,Sales,Account Manager,Active,London,"84,100 USD",4.0,66.2,65.0,11 Jan 2024,+91-9636364464
+E1171,Omar,Menon,omar.menon171@acmecorp.com,Male,1998-11-30,2031-03-15,"June 30, 2025",Sales,Sales Manager,Term,New York,59500.0,3.0,83.3,11.0,01-25-2024,+91-9862402475
+E1104,Emma,Nair,emma.nair104@acmecorp.com,M,"May 30, 1970",11/03/2018,,Operations,Logistics Coordinator,Active,New York,48200.0,3.0,70.6,71.0,2025-02-27,?
+E1519,Mei,Silva,mei.silva519@acmecorp.com,Female,26 Oct 1970,08-19-2012,,Operations,,Actv,Mumbai,"$63,100",Meets Expectations,53.7,41.0,2024-12-30,+91-9378852139
+E1830,Mia,Wilson,mia.wilson830@acmecorp.com,Female,10 May 1983,"June 12, 2016",,Marketing,Brand Manager,Active,london,70200.0,4.0,82.4,27.0,09-20-2024,+91-9568037695
+E1507,  EMMA ,Menon,emma.menon507@acmecorp.com,Non-binary,06-09-1977,09/10/2020,,Operations,Operations Manager,Active,London,57100.0,1.0,65.1,28.0,29 Oct 2024,+91-9362470920
+E1152,Layla,Iyer,layla.iyer152@acmecorp.com,female,1990-08-29,2023-02-07,,Engineering,Tech Lead,Active,Mumbai,94300.0,3.0,73.2,44.0,2025-02-01,n/a
+E1618,Sneha,Rao,sneha.rao618@acmecorp.com,Male,09 Nov 1997,"May 31, 2023",,engineering,QA Engineer,Active,Mumbai,58100.0,3.0,73.2,40.0,23 Jun 2025,+91-9973352945
+E1413,  WEI ,Reddy,wei.reddy413@acmecorp.com,f,1990-01-07,08-27-2018,,Customer Support,Support Lead,Active,Bengaluru,37700.0,3.0,88.6,69.0,,+91-9752168226
+E1622,Liam,johnson  ,liam.johnson622@acmecorp.com,MALE,09-13-1997,25/01/2024,,Customer Support,Support Agent,Active,London,38000.0,5.0,86.2,29.0,"February 11, 2025",+91-9599551837
+E1872,Noah,Chen,noah.chen872@acmecorp.com,F,"December 21, 2001",2024-01-31,,Customer Support,Customer Success Manager,Active,,50300.0,3.0,60.9,42.0,04/06/2025,+91-9916707727
+E1858,Mia,Kim,mia.kim858@acmecorp.com,female,1978-07-17,"November 11, 2024",,ENGINEERING,QA Engineer,Active,Bengaluru,133200.0,1.0,63.1,67.0,2024-02-29,+91-9366674136
+E1641,Vikram,Taylor,vikram.taylor641@acmecorp.com,f,08-06-1989,18/11/2020,2022-01-31,Operations,Operations Manager,TERMINATED,London,40100.0,5.0,77.3,71.0,26 Jan 2025,+91-9327213070
+E1258,Kavya,Brown,kavya.brown258@acmecorp.com,Female,1992-01-26,22 Sep 2015,12/07/2017,Human Resources,HR Generalist,Terminated,Singapore,68800.0,3.0,82.6,28.0,23/08/2024,+91-9386842616
+E1834,Emma,Brown,emma.brown834@acmecorp.com,Female,"September 17, 1992",07-02-2019,2024-12-31,Finance,Financial Analyst,active,Singapore,87100.0,4.0,?,79.0,12 Jan 2025,+91-9691575055
+E1662,Noah,Khan,noah.khan662@acmecorp.com,FEMALE,05/12/1981,2016-10-24,,Engineering,Software Engineer,Active,New York,81200.0,2.0,73.2,60.0,06-09-2024,+91-9431026410
+E1337,Layla,Taylor,layla.taylor337@acmecorp.com,male,28/07/1978,2013-12-29,,Fin,Finance Manager,Active,bengaluru,70100.0,4.0,-,52.0,2024-06-06,+91-9934048238
+E1398,Neha,garcia  ,neha.garcia398@acmecorp.com,Female,04/03/1973,2022-09-30,,Sales,Sales Executive,Active,Mumbai,75000.0,3.0,71.2,75.0,28/05/2024,+91-9784348527
+E1605,Carlos,Reddy,carlos.reddy605@acmecorp.com,F,1973-03-30,02 Sep 2015,,Ops,Logistics Coordinator,Active,hyderabad,56200.0,2.0,45.1,16.0,23/03/2024,+91-9540976952
+E1480,Kavya,Tanaka,kavya.tanaka480@acmecorp.com,Female,1978-09-27,15/05/2019,,Sales,Account Manager,Active,Mumbai,"$53,900",3.0,67.4,40.0,24/05/2024,+91-9606937748
+E1917,Rahul,Menon,rahul.menon917@acmecorp.com,Female,23/02/1976,2013-08-31,,ENGINEERING,Tech Lead,Active,Hyderabad,83k,4.0,78.9,31.0,n/a,+91-9946342484
+E1006,Fatima,Smith,fatima.smith6@acmecorp.com,f,1983-06-05,2031-03-15,,Ops,Operations Manager,Active,Mumbai,,4.0,77.4,18.0,15/08/2024,+91-9397175785
+E1875,Rahul,Garcia,rahul.garcia875@acmecorp.com,Female,"February 18, 1984",02/02/2022,,Customer Support,Support Lead,On Leave,Hyderabad,49k,Exceeds Expectations,81.7,71.0,null,+91-9255461383
+E1659,Aarav,Khan,aarav.khan659@acmecorp.com,Female,01 Aug 1990,2015-03-10,2024-12-31,Sales,Sales Executive,Active,Hyderabad,79700.0,2.0,86.8,63.0,"August 17, 2024",+91-9406582292
+E1472,Emma,reddy  ,emma.reddy472@acmecorp.com,Male,1999-06-07,2024-04-15,,Engineering,Senior Engineer,Active,Singapore,80200.0,Unknown,95.2,33.0,2024-12-17,+91-9232355012
+E1789,Aarav,Davis,aarav.davis789@acmecorp.con,Male,1988-06-11,2023-12-27,2024-12-31,marketing,Brand Manager,Active,Singapore,78600.0,Exceeds Expectations,70.3,11.0,2024-08-24,+91-9385563848
+E1256,Lucas,Smith,lucas.smith256@acmecorp.con,Male,N/A,19/11/2024,,Operations,Logistics Coordinator,On Leave,Singapore,51900.0,3.0,75.0,,24/11/2024,+91-9198733015
+E1968,Fatima,Patel,fatima.patel968@acmecorp.com,Male,1992-05-20,02-06-2023,,marketing,Brand Manager,Active,Bengaluru,64800.0,2.0,91.1,5.0,2025-02-19,+91-9264761191
+E1952,Rahul,silva  ,rahul.silva952@acmecorp.com,Female,22 Dec 1989,2019-11-08,,Engineering,Tech Lead,Active,Bengaluru,65900.0,3.0,82.4,55.0,26/10/2024,+91-9408427263

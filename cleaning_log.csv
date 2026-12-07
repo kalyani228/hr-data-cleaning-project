@@ -1,0 +1,43 @@
+step,field,issue,records_affected,action
+2,ALL,"placeholder strings (N/A, -, ?, null, '', Unknown)",480,converted to true null
+3,first_name,leading/trailing spaces or inconsistent case,143,trimmed + Title Case
+3,last_name,leading/trailing spaces or inconsistent case,123,trimmed + Title Case
+4,department,non-standard labels / spelling variants,252,mapped to controlled vocabulary
+4,gender,non-standard labels / spelling variants,303,mapped to controlled vocabulary
+4,employment_status,non-standard labels / spelling variants,163,mapped to controlled vocabulary
+4,location,non-standard labels / spelling variants,79,mapped to controlled vocabulary
+5,date_of_birth,mixed date formats (5 patterns),543,parsed to datetime64
+5,hire_date,mixed date formats (5 patterns),548,parsed to datetime64
+5,termination_date,mixed date formats (5 patterns),73,parsed to datetime64
+5,last_review_date,mixed date formats (5 patterns),556,parsed to datetime64
+6,salary_usd,"text formats ($, commas, 'k', USD)",197,converted to float USD
+6,performance_rating,text labels instead of 1-5 scale,58,mapped to numeric 1-5
+6,engagement/training,numeric values stored as text,1974,cast to numeric
+7,email,malformed (missing '@' or '.con' typo),51,repaired 51; unrecoverable set to null
+8,ROW,exact duplicate records (after standardisation),45,dropped (kept first)
+8,employee_id,same ID with conflicting content (post exact-dedupe),0,kept most-complete row
+9,salary_usd,zero or negative salary,7,set to null + flagged
+9,salary_usd,extreme outlier (> Q3 + 3xIQR in dept),3,set to null + flagged
+9,performance_rating,outside valid scale 1-5,14,set to null + flagged
+9,engagement_score,outside 0-100,0,set to null + flagged
+9,training_hours,negative hours,0,set to null
+9,hire_date,hire date in the future,15,set to null + flagged
+9,date_of_birth,implies age < 16 (today/at hire) or > 75 at hire,12,set to null + flagged
+9,termination_date,termination before hire date,10,set to null + flagged
+9,termination_date,termination date on non-terminated employee,18,removed; status treated as source of truth
+9,termination_date,terminated employee with no termination date,10,left null + flagged
+9,last_review_date,review before hire date,20,set to null + flagged
+10,engagement_score,missing values,60,imputed with department median + *_imputed flag
+10,training_hours,missing values,50,imputed with department median + *_imputed flag
+10,gender,missing values,40,filled with 'Not Specified'
+10,location,missing values,30,filled with 'Unknown'
+10,job_title,missing values,20,filled with 'Unknown'
+10,department,missing values,0,filled with 'Unknown'
+10,salary_usd,missing values,40,left null (compensation: imputing would bias pay analysis)
+10,performance_rating,missing values,84,left null (outcome variable: imputing would fabricate performance)
+10,hire_date,missing values,15,left null (key date: cannot be inferred)
+10,date_of_birth,missing values,22,left null (personal data: cannot be inferred)
+10,email,missing values,20,left null (identifier: cannot be inferred)
+10,phone,missing values,80,left null (identifier: cannot be inferred)
+10,last_review_date,missing values,70,left null (event date: cannot be inferred)
+11,DERIVED,"created age, tenure_years, tenure_band, is_active, dq_flags, needs_review",1000,added
